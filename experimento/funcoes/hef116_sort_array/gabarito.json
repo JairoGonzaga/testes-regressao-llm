@@ -1,0 +1,189 @@
+{
+ "regras": [
+  {
+   "id": "R1",
+   "testavel": true,
+   "resumo": "docstring"
+  }
+ ],
+ "casos": [
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     [
+      1,
+      5,
+      2,
+      3,
+      4
+     ]
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": [
+     1,
+     2,
+     4,
+     3,
+     5
+    ]
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     [
+      -2,
+      -3,
+      -4,
+      -5,
+      -6
+     ]
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": [
+     -4,
+     -2,
+     -6,
+     -5,
+     -3
+    ]
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     [
+      1,
+      0,
+      2,
+      3,
+      4
+     ]
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": [
+     0,
+     1,
+     2,
+     4,
+     3
+    ]
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     [
+      2,
+      5,
+      77,
+      4,
+      5,
+      3,
+      5,
+      7,
+      2,
+      3,
+      4
+     ]
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": [
+     2,
+     2,
+     4,
+     4,
+     3,
+     3,
+     5,
+     5,
+     5,
+     7,
+     77
+    ]
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     [
+      3,
+      6,
+      44,
+      12,
+      32,
+      5
+     ]
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": [
+     32,
+     3,
+     5,
+     6,
+     12,
+     44
+    ]
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     []
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": []
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     [
+      2,
+      4,
+      8,
+      16,
+      32
+     ]
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": [
+     2,
+     4,
+     8,
+     16,
+     32
+    ]
+   }
+  }
+ ],
+ "fronteiras": []
+}

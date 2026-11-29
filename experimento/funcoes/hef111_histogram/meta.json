@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "histogram",
+  "assinatura": "def histogram(test)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/111 (bigcode/humanevalpack, licença MIT); bug humano: value misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

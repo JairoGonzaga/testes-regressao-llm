@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "count_up_to",
+  "assinatura": "def count_up_to(n)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/96 (bigcode/humanevalpack, licença MIT); bug humano: variable misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

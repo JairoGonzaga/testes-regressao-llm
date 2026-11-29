@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "has_close_elements",
+  "assinatura": "def has_close_elements(numbers: List[float], threshold: float) -> bool",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/0 (bigcode/humanevalpack, licença MIT); bug humano: missing logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "how_many_times",
+  "assinatura": "def how_many_times(string: str, substring: str) -> int",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/18 (bigcode/humanevalpack, licença MIT); bug humano: value misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

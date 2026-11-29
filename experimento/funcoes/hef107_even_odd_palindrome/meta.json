@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "even_odd_palindrome",
+  "assinatura": "def even_odd_palindrome(n)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/107 (bigcode/humanevalpack, licença MIT); bug humano: value misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

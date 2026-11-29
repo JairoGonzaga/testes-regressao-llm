@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "any_int",
+  "assinatura": "def any_int(x, y, z)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/92 (bigcode/humanevalpack, licença MIT); bug humano: missing logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

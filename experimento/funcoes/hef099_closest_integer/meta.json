@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "closest_integer",
+  "assinatura": "def closest_integer(value)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/99 (bigcode/humanevalpack, licença MIT); bug humano: function misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

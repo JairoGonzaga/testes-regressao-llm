@@ -1,0 +1,98 @@
+{
+ "m001": {
+  "linha": 17,
+  "descricao": "'txt' → 'XXtxtXX'"
+ },
+ "m002": {
+  "linha": 17,
+  "descricao": "'exe' → 'XXexeXX'"
+ },
+ "m003": {
+  "linha": 17,
+  "descricao": "'dll' → 'XXdllXX'"
+ },
+ "m004": {
+  "linha": 18,
+  "descricao": "'.' → 'XX.XX'"
+ },
+ "m005": {
+  "linha": 19,
+  "descricao": "2 → 3"
+ },
+ "m006": {
+  "linha": 19,
+  "descricao": "!= → =="
+ },
+ "m007": {
+  "linha": 20,
+  "descricao": "'No' → 'XXNoXX'"
+ },
+ "m008": {
+  "linha": 21,
+  "descricao": "1 → 2"
+ },
+ "m009": {
+  "linha": 21,
+  "descricao": "in → not in"
+ },
+ "m010": {
+  "linha": 21,
+  "descricao": "remove not"
+ },
+ "m011": {
+  "linha": 22,
+  "descricao": "'No' → 'XXNoXX'"
+ },
+ "m012": {
+  "linha": 23,
+  "descricao": "0 → 1"
+ },
+ "m013": {
+  "linha": 23,
+  "descricao": "0 → 1"
+ },
+ "m014": {
+  "linha": 23,
+  "descricao": "== → !="
+ },
+ "m015": {
+  "linha": 24,
+  "descricao": "'No' → 'XXNoXX'"
+ },
+ "m016": {
+  "linha": 25,
+  "descricao": "0 → 1"
+ },
+ "m017": {
+  "linha": 25,
+  "descricao": "0 → 1"
+ },
+ "m018": {
+  "linha": 25,
+  "descricao": "remove not"
+ },
+ "m019": {
+  "linha": 26,
+  "descricao": "'No' → 'XXNoXX'"
+ },
+ "m020": {
+  "linha": 27,
+  "descricao": "0 → 1"
+ },
+ "m021": {
+  "linha": 28,
+  "descricao": "3 → 4"
+ },
+ "m022": {
+  "linha": 28,
+  "descricao": "> → >="
+ },
+ "m023": {
+  "linha": 29,
+  "descricao": "'No' → 'XXNoXX'"
+ },
+ "m024": {
+  "linha": 30,
+  "descricao": "'Yes' → 'XXYesXX'"
+ }
+}

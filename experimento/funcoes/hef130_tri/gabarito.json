@@ -1,0 +1,225 @@
+{
+ "regras": [
+  {
+   "id": "R1",
+   "testavel": true,
+   "resumo": "docstring"
+  }
+ ],
+ "casos": [
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     3
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": [
+     1,
+     3,
+     2.0,
+     8.0
+    ]
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     4
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": [
+     1,
+     3,
+     2.0,
+     8.0,
+     3.0
+    ]
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     5
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": [
+     1,
+     3,
+     2.0,
+     8.0,
+     3.0,
+     15.0
+    ]
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     6
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": [
+     1,
+     3,
+     2.0,
+     8.0,
+     3.0,
+     15.0,
+     4.0
+    ]
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     7
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": [
+     1,
+     3,
+     2.0,
+     8.0,
+     3.0,
+     15.0,
+     4.0,
+     24.0
+    ]
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     8
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": [
+     1,
+     3,
+     2.0,
+     8.0,
+     3.0,
+     15.0,
+     4.0,
+     24.0,
+     5.0
+    ]
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     9
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": [
+     1,
+     3,
+     2.0,
+     8.0,
+     3.0,
+     15.0,
+     4.0,
+     24.0,
+     5.0,
+     35.0
+    ]
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     20
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": [
+     1,
+     3,
+     2.0,
+     8.0,
+     3.0,
+     15.0,
+     4.0,
+     24.0,
+     5.0,
+     35.0,
+     6.0,
+     48.0,
+     7.0,
+     63.0,
+     8.0,
+     80.0,
+     9.0,
+     99.0,
+     10.0,
+     120.0,
+     11.0
+    ]
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     0
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": [
+     1
+    ]
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     1
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": [
+     1,
+     3
+    ]
+   }
+  }
+ ],
+ "fronteiras": []
+}

@@ -1,0 +1,14 @@
+{
+ "m001": {
+  "linha": 16,
+  "descricao": "' ' → 'XX XX'"
+ },
+ "m002": {
+  "linha": 16,
+  "descricao": "'' → 'XXXX'"
+ },
+ "m003": {
+  "linha": 16,
+  "descricao": "' ' → 'XX XX'"
+ }
+}

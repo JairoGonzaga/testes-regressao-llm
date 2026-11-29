@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "count_nums",
+  "assinatura": "def count_nums(arr)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/108 (bigcode/humanevalpack, licença MIT); bug humano: excess logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

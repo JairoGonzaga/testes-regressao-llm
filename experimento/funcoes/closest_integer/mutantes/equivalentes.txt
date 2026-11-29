@@ -1,0 +1,3 @@
+m012  # num > 0 vs >= 0: com sufixo '.5' num nunca é 0
+m014  # len(value) >= 0: string vazia fora do escopo (float('') já falha antes)
+m015  # ramo res = 0 inalcançável

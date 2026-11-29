@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "sort_third",
+  "assinatura": "def sort_third(l: list)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/33 (bigcode/humanevalpack, licença MIT); bug humano: missing logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "minSubArraySum",
+  "assinatura": "def minSubArraySum(nums)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/114 (bigcode/humanevalpack, licença MIT); bug humano: function misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

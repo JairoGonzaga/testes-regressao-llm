@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "get_positive",
+  "assinatura": "def get_positive(l: list)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/30 (bigcode/humanevalpack, licença MIT); bug humano: operator misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

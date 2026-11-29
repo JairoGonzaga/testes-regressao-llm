@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "same_chars",
+  "assinatura": "def same_chars(s0: str, s1: str)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/54 (bigcode/humanevalpack, licença MIT); bug humano: missing logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

@@ -1,0 +1,7 @@
+# Mutantes equivalentes (confirmados por teste diferencial: 30000 entradas aleatórias sem divergência). Um nome por linha; '#' inicia comentário.
+m005  # só muda o texto da mensagem de StatisticsError; regras.md não especifica mensagem
+m008  # só muda o texto da mensagem de StatisticsError; regras.md não especifica mensagem
+m029  # clamp j<1 -> j<2: quando j==1 o resultado do clamp já é 1
+m030  # clamp j<1 -> j<=1: quando j==1 o resultado do clamp já é 1
+m032  # clamp j>ld-1 -> j>ld-2: quando j==ld-1 o resultado do clamp já é ld-1
+m034  # clamp j>ld-1 -> j>=ld-1: quando j==ld-1 o resultado do clamp já é ld-1

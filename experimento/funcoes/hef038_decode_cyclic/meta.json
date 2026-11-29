@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "decode_cyclic",
+  "assinatura": "def decode_cyclic(s: str)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/38 (bigcode/humanevalpack, licença MIT); bug humano: missing logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

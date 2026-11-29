@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "maximum",
+  "assinatura": "def maximum(arr, k)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/120 (bigcode/humanevalpack, licença MIT); bug humano: excess logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

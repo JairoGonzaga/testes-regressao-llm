@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "sort_array",
+  "assinatura": "def sort_array(arr)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/116 (bigcode/humanevalpack, licença MIT); bug humano: variable misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

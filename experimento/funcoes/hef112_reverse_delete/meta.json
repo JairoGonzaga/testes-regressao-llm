@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "reverse_delete",
+  "assinatura": "def reverse_delete(s,c)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/112 (bigcode/humanevalpack, licença MIT); bug humano: operator misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

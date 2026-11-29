@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "flip_case",
+  "assinatura": "def flip_case(string: str) -> str",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/27 (bigcode/humanevalpack, licença MIT); bug humano: function misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

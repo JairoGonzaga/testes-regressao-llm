@@ -1,0 +1,299 @@
+{
+ "regras": [
+  {
+   "id": "R1",
+   "testavel": true,
+   "resumo": "todas minúsculas"
+  },
+  {
+   "id": "R2",
+   "testavel": true,
+   "resumo": "todas maiúsculas"
+  },
+  {
+   "id": "R3",
+   "testavel": true,
+   "resumo": "chave não string"
+  },
+  {
+   "id": "R4",
+   "testavel": true,
+   "resumo": "mistura ou nem/nem"
+  },
+  {
+   "id": "R5",
+   "testavel": true,
+   "resumo": "vazio: False"
+  }
+ ],
+ "casos": [
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     {
+      "p": "pineapple",
+      "b": "banana"
+     }
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": true
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     {
+      "fruit": "Orange",
+      "taste": "Sweet"
+     }
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": true
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     {
+      "a1": 1,
+      "b2": 2
+     }
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": true
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     {
+      "a": 1
+     }
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": true
+   }
+  },
+  {
+   "regra": "R2",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     {
+      "STATE": "NC",
+      "ZIP": "12345"
+     }
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": true
+   }
+  },
+  {
+   "regra": "R2",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     {
+      "A": 1
+     }
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": true
+   }
+  },
+  {
+   "regra": "R2",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     {
+      "AB": 1,
+      "C": 2,
+      "D1": 3
+     }
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": true
+   }
+  },
+  {
+   "regra": "R3",
+   "tipo": "invalida",
+   "entrada": {
+    "args": [
+     {
+      "$expr": "{'p': 'pineapple', 5: 'banana', 'a': 'apple'}"
+     }
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": false
+   }
+  },
+  {
+   "regra": "R3",
+   "tipo": "invalida",
+   "entrada": {
+    "args": [
+     {
+      "$expr": "{1: 'a'}"
+     }
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": false
+   }
+  },
+  {
+   "regra": "R3",
+   "tipo": "invalida",
+   "entrada": {
+    "args": [
+     {
+      "$expr": "{'a': 1, 'b': 2, 3: 3}"
+     }
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": false
+   }
+  },
+  {
+   "regra": "R4",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     {
+      "p": "pineapple",
+      "A": "banana",
+      "B": "banana"
+     }
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": false
+   }
+  },
+  {
+   "regra": "R4",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     {
+      "Name": "John",
+      "Age": "36",
+      "City": "Houston"
+     }
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": false
+   }
+  },
+  {
+   "regra": "R4",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     {
+      "a": 1,
+      "b": 2,
+      "C": 3
+     }
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": false
+   }
+  },
+  {
+   "regra": "R4",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     {
+      "A": 1,
+      "B": 2,
+      "c": 3
+     }
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": false
+   }
+  },
+  {
+   "regra": "R4",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     {
+      "123": 1
+     }
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": false
+   }
+  },
+  {
+   "regra": "R4",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     {
+      "a": 1,
+      "12": 2
+     }
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": false
+   }
+  },
+  {
+   "regra": "R5",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     {}
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": false
+   }
+  }
+ ]
+}

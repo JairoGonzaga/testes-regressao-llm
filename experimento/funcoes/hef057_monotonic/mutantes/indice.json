@@ -1,0 +1,26 @@
+{
+ "m001": {
+  "linha": 13,
+  "descricao": "== → !="
+ },
+ "m002": {
+  "linha": 13,
+  "descricao": "True → False"
+ },
+ "m003": {
+  "linha": 13,
+  "descricao": "== → !="
+ },
+ "m004": {
+  "linha": 13,
+  "descricao": "or → and"
+ },
+ "m005": {
+  "linha": 14,
+  "descricao": "True → False"
+ },
+ "m006": {
+  "linha": 15,
+  "descricao": "False → True"
+ }
+}

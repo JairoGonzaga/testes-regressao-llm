@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "get_row",
+  "assinatura": "def get_row(lst, x)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/87 (bigcode/humanevalpack, licença MIT); bug humano: variable misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

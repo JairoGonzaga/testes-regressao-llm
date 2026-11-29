@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "mean_absolute_deviation",
+  "assinatura": "def mean_absolute_deviation(numbers: List[float]) -> float",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/4 (bigcode/humanevalpack, licença MIT); bug humano: variable misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

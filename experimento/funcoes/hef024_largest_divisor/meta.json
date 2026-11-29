@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "largest_divisor",
+  "assinatura": "def largest_divisor(n: int) -> int",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/24 (bigcode/humanevalpack, licença MIT); bug humano: operator misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

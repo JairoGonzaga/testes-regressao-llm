@@ -1,0 +1,77 @@
+{
+ "regras": [
+  {
+   "id": "R1",
+   "testavel": true,
+   "resumo": "docstring"
+  }
+ ],
+ "casos": [
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     1000
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "1"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     150
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "110"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     147
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "1100"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     333
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "1001"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     963
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "10010"
+   }
+  }
+ ],
+ "fronteiras": []
+}

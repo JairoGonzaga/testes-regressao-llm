@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "rounded_avg",
+  "assinatura": "def rounded_avg(n, m)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/103 (bigcode/humanevalpack, licença MIT); bug humano: value misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

@@ -1,0 +1,2 @@
+m007  # 'mixed' renomeado: estado só é comparado com 'upper'/'lower'
+m021  # idem

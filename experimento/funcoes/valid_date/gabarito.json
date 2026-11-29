@@ -1,0 +1,595 @@
+{
+ "regras": [
+  {
+   "id": "R1",
+   "testavel": true,
+   "resumo": "formato mm-dd-yyyy"
+  },
+  {
+   "id": "R2",
+   "testavel": true,
+   "resumo": "mês 1..12"
+  },
+  {
+   "id": "R3",
+   "testavel": true,
+   "resumo": "meses de 31 dias"
+  },
+  {
+   "id": "R4",
+   "testavel": true,
+   "resumo": "meses de 30 dias"
+  },
+  {
+   "id": "R5",
+   "testavel": true,
+   "resumo": "fevereiro até 29"
+  },
+  {
+   "id": "R6",
+   "testavel": true,
+   "resumo": "válida: True"
+  }
+ ],
+ "casos": [
+  {
+   "regra": "R1",
+   "tipo": "invalida",
+   "entrada": {
+    "args": [
+     ""
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": false
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "invalida",
+   "entrada": {
+    "args": [
+     "06/04/2020"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": false
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "invalida",
+   "entrada": {
+    "args": [
+     "04122003"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": false
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "invalida",
+   "entrada": {
+    "args": [
+     "20030412"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": false
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "invalida",
+   "entrada": {
+    "args": [
+     "2003-04"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": false
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "invalida",
+   "entrada": {
+    "args": [
+     "04-2003"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": false
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "invalida",
+   "entrada": {
+    "args": [
+     "ab-cd-efgh"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": false
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "invalida",
+   "entrada": {
+    "args": [
+     "01-01-2020-01"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": false
+   }
+  },
+  {
+   "regra": "R2",
+   "tipo": "invalida",
+   "entrada": {
+    "args": [
+     "15-01-2012"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": false
+   }
+  },
+  {
+   "regra": "R2",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     "00-10-2020"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": false
+   }
+  },
+  {
+   "regra": "R2",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     "13-01-2000"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": false
+   }
+  },
+  {
+   "regra": "R2",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     "12-31-1999"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": true
+   }
+  },
+  {
+   "regra": "R2",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     "01-01-2007"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": true
+   }
+  },
+  {
+   "regra": "R2",
+   "tipo": "invalida",
+   "entrada": {
+    "args": [
+     "2003-04-12"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": false
+   }
+  },
+  {
+   "regra": "R2",
+   "tipo": "invalida",
+   "entrada": {
+    "args": [
+     "21-31-2000"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": false
+   }
+  },
+  {
+   "regra": "R3",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "03-11-2000"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": true
+   }
+  },
+  {
+   "regra": "R3",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     "01-31-2020"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": true
+   }
+  },
+  {
+   "regra": "R3",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     "03-32-2011"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": false
+   }
+  },
+  {
+   "regra": "R3",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     "07-00-2010"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": false
+   }
+  },
+  {
+   "regra": "R3",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "12-30-2020"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": true
+   }
+  },
+  {
+   "regra": "R3",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     "08-31-2001"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": true
+   }
+  },
+  {
+   "regra": "R3",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "10-01-2000"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": true
+   }
+  },
+  {
+   "regra": "R4",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     "04-30-2020"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": true
+   }
+  },
+  {
+   "regra": "R4",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     "04-31-3000"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": false
+   }
+  },
+  {
+   "regra": "R4",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "06-04-2020"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": true
+   }
+  },
+  {
+   "regra": "R4",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     "04-0-2040"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": false
+   }
+  },
+  {
+   "regra": "R4",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     "09-31-2021"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": false
+   }
+  },
+  {
+   "regra": "R4",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     "11-30-2000"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": true
+   }
+  },
+  {
+   "regra": "R4",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "06-06-2005"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": true
+   }
+  },
+  {
+   "regra": "R4",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "04-12-2003"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": true
+   }
+  },
+  {
+   "regra": "R5",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     "02-29-2001"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": true
+   }
+  },
+  {
+   "regra": "R5",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     "02-30-2020"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": false
+   }
+  },
+  {
+   "regra": "R5",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     "02-00-2020"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": false
+   }
+  },
+  {
+   "regra": "R5",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "02-28-2020"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": true
+   }
+  },
+  {
+   "regra": "R5",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     "02-01-2020"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": true
+   }
+  },
+  {
+   "regra": "R3",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     "01-32-2020"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": false
+   }
+  },
+  {
+   "regra": "R3",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     "05-00-2016"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": false
+   }
+  },
+  {
+   "regra": "R3",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     "08-32-2004"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": false
+   }
+  },
+  {
+   "regra": "R3",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     "10-00-2068"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": false
+   }
+  },
+  {
+   "regra": "R3",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     "12-32-2045"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": false
+   }
+  },
+  {
+   "regra": "R4",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     "06-31-2020"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": false
+   }
+  },
+  {
+   "regra": "R4",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     "11-01-2094"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": true
+   }
+  },
+  {
+   "regra": "R6",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "05-17-1987"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": true
+   }
+  }
+ ]
+}

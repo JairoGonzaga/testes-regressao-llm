@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "search",
+  "assinatura": "def search(lst)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/69 (bigcode/humanevalpack, licença MIT); bug humano: value misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

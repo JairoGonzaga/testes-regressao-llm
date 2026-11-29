@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "can_arrange",
+  "assinatura": "def can_arrange(arr)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/135 (bigcode/humanevalpack, licença MIT); bug humano: excess logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

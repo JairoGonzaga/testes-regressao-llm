@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "next_smallest",
+  "assinatura": "def next_smallest(lst)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/90 (bigcode/humanevalpack, licença MIT); bug humano: value misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

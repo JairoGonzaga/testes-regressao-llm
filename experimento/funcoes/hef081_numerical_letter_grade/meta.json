@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "numerical_letter_grade",
+  "assinatura": "def numerical_letter_grade(grades)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/81 (bigcode/humanevalpack, licença MIT); bug humano: excess logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

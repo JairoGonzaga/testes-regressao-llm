@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "median",
+  "assinatura": "def median(l: list)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/47 (bigcode/humanevalpack, licença MIT); bug humano: value misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

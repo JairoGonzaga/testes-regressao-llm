@@ -1,0 +1,70 @@
+{
+ "m001": {
+  "linha": 16,
+  "descricao": "0 → 1"
+ },
+ "m002": {
+  "linha": 17,
+  "descricao": "0 → 1"
+ },
+ "m003": {
+  "linha": 19,
+  "descricao": "2 → 3"
+ },
+ "m004": {
+  "linha": 19,
+  "descricao": "% → //"
+ },
+ "m005": {
+  "linha": 19,
+  "descricao": "1 → 2"
+ },
+ "m006": {
+  "linha": 19,
+  "descricao": "== → !="
+ },
+ "m007": {
+  "linha": 20,
+  "descricao": "1 → 2"
+ },
+ "m008": {
+  "linha": 20,
+  "descricao": "+ → -"
+ },
+ "m009": {
+  "linha": 22,
+  "descricao": "2 → 3"
+ },
+ "m010": {
+  "linha": 22,
+  "descricao": "% → //"
+ },
+ "m011": {
+  "linha": 22,
+  "descricao": "0 → 1"
+ },
+ "m012": {
+  "linha": 22,
+  "descricao": "== → !="
+ },
+ "m013": {
+  "linha": 23,
+  "descricao": "1 → 2"
+ },
+ "m014": {
+  "linha": 23,
+  "descricao": "+ → -"
+ },
+ "m015": {
+  "linha": 24,
+  "descricao": ">= → >"
+ },
+ "m016": {
+  "linha": 25,
+  "descricao": "'YES' → 'XXYESXX'"
+ },
+ "m017": {
+  "linha": 26,
+  "descricao": "'NO' → 'XXNOXX'"
+ }
+}

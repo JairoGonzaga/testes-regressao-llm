@@ -1,0 +1,6 @@
+# DEFEITO HUMANO (HumanEvalFix Python/159, bug_type: excess logic)
+def eat(number, need, remaining):
+    if(need <= remaining):
+        return [ number + need , number + remaining-need ]
+    else:
+        return [ number + need + remaining , 0]

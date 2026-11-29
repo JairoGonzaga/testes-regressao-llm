@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "by_length",
+  "assinatura": "def by_length(arr)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/105 (bigcode/humanevalpack, licença MIT); bug humano: missing logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

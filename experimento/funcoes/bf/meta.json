@@ -1,0 +1,7 @@
+{
+  "nome_funcao": "bf",
+  "assinatura": "def bf(planet1, planet2) -> tuple",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/148 (bigcode/humanevalpack, licença MIT); bug humano: value misuse",
+  "piloto": false
+}

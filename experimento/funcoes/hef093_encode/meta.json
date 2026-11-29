@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "encode",
+  "assinatura": "def encode(message)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/93 (bigcode/humanevalpack, licença MIT); bug humano: missing logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

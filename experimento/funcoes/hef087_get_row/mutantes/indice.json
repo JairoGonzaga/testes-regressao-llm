@@ -1,0 +1,18 @@
+{
+ "m001": {
+  "linha": 23,
+  "descricao": "== → !="
+ },
+ "m002": {
+  "linha": 24,
+  "descricao": "1 → 2"
+ },
+ "m003": {
+  "linha": 24,
+  "descricao": "True → False"
+ },
+ "m004": {
+  "linha": 24,
+  "descricao": "0 → 1"
+ }
+}

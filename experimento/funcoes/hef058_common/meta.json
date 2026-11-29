@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "common",
+  "assinatura": "def common(l1: list, l2: list)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/58 (bigcode/humanevalpack, licença MIT); bug humano: missing logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

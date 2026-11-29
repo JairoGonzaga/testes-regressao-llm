@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "pairs_sum_to_zero",
+  "assinatura": "def pairs_sum_to_zero(l)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/43 (bigcode/humanevalpack, licença MIT); bug humano: value misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

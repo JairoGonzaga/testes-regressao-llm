@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "unique",
+  "assinatura": "def unique(l: list)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/34 (bigcode/humanevalpack, licença MIT); bug humano: missing logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

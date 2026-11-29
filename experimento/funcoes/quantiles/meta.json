@@ -1,0 +1,7 @@
+{
+  "nome_funcao": "quantiles",
+  "assinatura": "def quantiles(data, *, n=4, method=\"exclusive\") -> list",
+  "excecoes": ["StatisticsError"],
+  "origem": "CPython 3.12 — Lib/statistics.py (licença PSF)",
+  "piloto": false
+}

@@ -1,0 +1,298 @@
+{
+ "regras": [
+  {
+   "id": "R1",
+   "testavel": true,
+   "resumo": "nomes e ordem"
+  },
+  {
+   "id": "R2",
+   "testavel": true,
+   "resumo": "tupla dos planetas entre"
+  },
+  {
+   "id": "R3",
+   "testavel": true,
+   "resumo": "vizinhos ou iguais: ()"
+  },
+  {
+   "id": "R4",
+   "testavel": true,
+   "resumo": "nome inválido: ()"
+  }
+ ],
+ "casos": [
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "Mercury",
+     "Neptune"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": {
+     "$expr": "('Venus', 'Earth', 'Mars', 'Jupiter', 'Saturn', 'Uranus')"
+    }
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "Neptune",
+     "Mercury"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": {
+     "$expr": "('Venus', 'Earth', 'Mars', 'Jupiter', 'Saturn', 'Uranus')"
+    }
+   }
+  },
+  {
+   "regra": "R2",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "Jupiter",
+     "Neptune"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": {
+     "$expr": "('Saturn', 'Uranus')"
+    }
+   }
+  },
+  {
+   "regra": "R2",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "Earth",
+     "Mercury"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": {
+     "$expr": "('Venus',)"
+    }
+   }
+  },
+  {
+   "regra": "R2",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "Mercury",
+     "Uranus"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": {
+     "$expr": "('Venus', 'Earth', 'Mars', 'Jupiter', 'Saturn')"
+    }
+   }
+  },
+  {
+   "regra": "R2",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "Neptune",
+     "Venus"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": {
+     "$expr": "('Earth', 'Mars', 'Jupiter', 'Saturn', 'Uranus')"
+    }
+   }
+  },
+  {
+   "regra": "R2",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     "Venus",
+     "Mars"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": {
+     "$expr": "('Earth',)"
+    }
+   }
+  },
+  {
+   "regra": "R2",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     "Mars",
+     "Venus"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": {
+     "$expr": "('Earth',)"
+    }
+   }
+  },
+  {
+   "regra": "R3",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     "Earth",
+     "Earth"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": {
+     "$expr": "()"
+    }
+   }
+  },
+  {
+   "regra": "R3",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     "Mars",
+     "Earth"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": {
+     "$expr": "()"
+    }
+   }
+  },
+  {
+   "regra": "R3",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     "Earth",
+     "Mars"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": {
+     "$expr": "()"
+    }
+   }
+  },
+  {
+   "regra": "R3",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     "Uranus",
+     "Neptune"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": {
+     "$expr": "()"
+    }
+   }
+  },
+  {
+   "regra": "R4",
+   "tipo": "invalida",
+   "entrada": {
+    "args": [
+     "Jupiter",
+     "Makemake"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": {
+     "$expr": "()"
+    }
+   }
+  },
+  {
+   "regra": "R4",
+   "tipo": "invalida",
+   "entrada": {
+    "args": [
+     "Pluto",
+     "Earth"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": {
+     "$expr": "()"
+    }
+   }
+  },
+  {
+   "regra": "R4",
+   "tipo": "invalida",
+   "entrada": {
+    "args": [
+     "earth",
+     "Mars"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": {
+     "$expr": "()"
+    }
+   }
+  },
+  {
+   "regra": "R4",
+   "tipo": "invalida",
+   "entrada": {
+    "args": [
+     "",
+     "Venus"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": {
+     "$expr": "()"
+    }
+   }
+  },
+  {
+   "regra": "R4",
+   "tipo": "invalida",
+   "entrada": {
+    "args": [
+     "Mercury",
+     "Jupyter"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": {
+     "$expr": "()"
+    }
+   }
+  }
+ ]
+}

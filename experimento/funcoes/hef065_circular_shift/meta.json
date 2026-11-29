@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "circular_shift",
+  "assinatura": "def circular_shift(x, shift)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/65 (bigcode/humanevalpack, licença MIT); bug humano: variable misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

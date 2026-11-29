@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "iscube",
+  "assinatura": "def iscube(a)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/77 (bigcode/humanevalpack, licença MIT); bug humano: missing logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

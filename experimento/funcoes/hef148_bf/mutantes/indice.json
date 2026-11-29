@@ -1,0 +1,70 @@
+{
+ "m001": {
+  "linha": 19,
+  "descricao": "'Mercury' → 'XXMercuryXX'"
+ },
+ "m002": {
+  "linha": 19,
+  "descricao": "'Venus' → 'XXVenusXX'"
+ },
+ "m003": {
+  "linha": 19,
+  "descricao": "'Earth' → 'XXEarthXX'"
+ },
+ "m004": {
+  "linha": 19,
+  "descricao": "'Mars' → 'XXMarsXX'"
+ },
+ "m005": {
+  "linha": 19,
+  "descricao": "'Jupiter' → 'XXJupiterXX'"
+ },
+ "m006": {
+  "linha": 19,
+  "descricao": "'Saturn' → 'XXSaturnXX'"
+ },
+ "m007": {
+  "linha": 19,
+  "descricao": "'Uranus' → 'XXUranusXX'"
+ },
+ "m008": {
+  "linha": 19,
+  "descricao": "'Neptune' → 'XXNeptuneXX'"
+ },
+ "m009": {
+  "linha": 20,
+  "descricao": "not in → in"
+ },
+ "m010": {
+  "linha": 20,
+  "descricao": "not in → in"
+ },
+ "m011": {
+  "linha": 20,
+  "descricao": "== → !="
+ },
+ "m012": {
+  "linha": 20,
+  "descricao": "or → and"
+ },
+ "m013": {
+  "linha": 24,
+  "descricao": "< → <="
+ },
+ "m014": {
+  "linha": 25,
+  "descricao": "1 → 2"
+ },
+ "m015": {
+  "linha": 25,
+  "descricao": "+ → -"
+ },
+ "m016": {
+  "linha": 27,
+  "descricao": "1 → 2"
+ },
+ "m017": {
+  "linha": 27,
+  "descricao": "+ → -"
+ }
+}

@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "get_max_triples",
+  "assinatura": "def get_max_triples(n)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/147 (bigcode/humanevalpack, licença MIT); bug humano: missing logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

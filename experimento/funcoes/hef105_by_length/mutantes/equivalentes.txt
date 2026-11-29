@@ -1,0 +1,6 @@
+# AUTOMÁTICO: mutantes que o gabarito (teste oficial do HumanEvalFix) não mata.
+# Não inspecionados à mão — o mutation score destas tarefas é RELATIVO AO GABARITO.
+m006
+m007
+m015
+m016

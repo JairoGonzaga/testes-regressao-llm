@@ -1,0 +1,822 @@
+[
+ [
+  "hef000_has_close_elements",
+  "OK",
+  "7 casos (7 únicos), bug detectado por 3, 5 mutantes"
+ ],
+ [
+  "hef001_separate_paren_groups",
+  "OK",
+  "4 casos (4 únicos), bug detectado por 4, 12 mutantes"
+ ],
+ [
+  "hef002_truncate_number",
+  "OK",
+  "3 casos (3 únicos), bug detectado por 3, 1 mutantes"
+ ],
+ [
+  "hef003_below_zero",
+  "OK",
+  "6 casos (6 únicos), bug detectado por 4, 6 mutantes"
+ ],
+ [
+  "hef004_mean_absolute_deviation",
+  "OK",
+  "3 casos (3 únicos), bug detectado por 3, 3 mutantes"
+ ],
+ [
+  "hef005_intersperse",
+  "OK",
+  "3 casos (3 únicos), bug detectado por 2, 3 mutantes"
+ ],
+ [
+  "hef006_parse_nested_parens",
+  "OK",
+  "3 casos (3 únicos), bug detectado por 3, 9 mutantes"
+ ],
+ [
+  "hef007_filter_by_substring",
+  "OK",
+  "4 casos (4 únicos), bug detectado por 3, 1 mutantes"
+ ],
+ [
+  "hef008_sum_product",
+  "OK",
+  "5 casos (5 únicos), bug detectado por 4, 4 mutantes"
+ ],
+ [
+  "hef009_rolling_max",
+  "OK",
+  "4 casos (4 únicos), bug detectado por 2, 1 mutantes"
+ ],
+ [
+  "hef010_make_palindrome",
+  "ERRO",
+  "TimeoutExpired(['C:\\\\Users\\\\jairo\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\\\python.exe', '-P', '-E', '-X', 'u"
+ ],
+ [
+  "hef011_string_xor",
+  "OK",
+  "3 casos (3 únicos), bug detectado por 3, 4 mutantes"
+ ],
+ [
+  "hef012_longest",
+  "OK",
+  "3 casos (3 únicos), bug detectado por 2, 2 mutantes"
+ ],
+ [
+  "hef013_greatest_common_divisor",
+  "OK",
+  "4 casos (4 únicos), bug detectado por 4, 1 mutantes"
+ ],
+ [
+  "hef014_all_prefixes",
+  "OK",
+  "3 casos (3 únicos), bug detectado por 2, 2 mutantes"
+ ],
+ [
+  "hef015_string_sequence",
+  "OK",
+  "3 casos (3 únicos), bug detectado por 3, 3 mutantes"
+ ],
+ [
+  "hef016_count_distinct_characters",
+  "OK",
+  "5 casos (5 únicos), bug detectado por 3, 0 mutantes"
+ ],
+ [
+  "hef017_parse_music",
+  "OK",
+  "5 casos (5 únicos), bug detectado por 3, 7 mutantes"
+ ],
+ [
+  "hef018_how_many_times",
+  "OK",
+  "4 casos (4 únicos), bug detectado por 2, 8 mutantes"
+ ],
+ [
+  "hef019_sort_numbers",
+  "OK",
+  "5 casos (5 únicos), bug detectado por 2, 22 mutantes"
+ ],
+ [
+  "hef020_find_closest_elements",
+  "OK",
+  "5 casos (5 únicos), bug detectado por 5, 5 mutantes"
+ ],
+ [
+  "hef021_rescale_to_unit",
+  "OK",
+  "5 casos (5 únicos), bug detectado por 5, 3 mutantes"
+ ],
+ [
+  "hef022_filter_integers",
+  "OK",
+  "3 casos (3 únicos), bug detectado por 2, 0 mutantes"
+ ],
+ [
+  "hef023_strlen",
+  "OK",
+  "3 casos (3 únicos), bug detectado por 3, 0 mutantes"
+ ],
+ [
+  "hef024_largest_divisor",
+  "OK",
+  "5 casos (5 únicos), bug detectado por 5, 3 mutantes"
+ ],
+ [
+  "hef025_factorize",
+  "OK",
+  "8 casos (8 únicos), bug detectado por 8, 12 mutantes"
+ ],
+ [
+  "hef026_remove_duplicates",
+  "OK",
+  "3 casos (3 únicos), bug detectado por 2, 2 mutantes"
+ ],
+ [
+  "hef027_flip_case",
+  "OK",
+  "3 casos (3 únicos), bug detectado por 2, 0 mutantes"
+ ],
+ [
+  "hef028_concatenate",
+  "OK",
+  "3 casos (3 únicos), bug detectado por 2, 1 mutantes"
+ ],
+ [
+  "hef029_filter_by_prefix",
+  "OK",
+  "2 casos (2 únicos), bug detectado por 1, 0 mutantes"
+ ],
+ [
+  "hef030_get_positive",
+  "OK",
+  "4 casos (4 únicos), bug detectado por 3, 2 mutantes"
+ ],
+ [
+  "hef031_is_prime",
+  "OK",
+  "12 casos (12 únicos), bug detectado por 7, 11 mutantes"
+ ],
+ [
+  "hef032_find_zero",
+  "OK",
+  "33 casos (99 únicos), bug detectado por 96, 13 mutantes"
+ ],
+ [
+  "hef033_sort_third",
+  "OK",
+  "7 casos (7 únicos), bug detectado por 6, 2 mutantes"
+ ],
+ [
+  "hef034_unique",
+  "OK",
+  "1 casos (1 únicos), bug detectado por 1, 0 mutantes"
+ ],
+ [
+  "hef035_max_element",
+  "OK",
+  "2 casos (2 únicos), bug detectado por 2, 2 mutantes"
+ ],
+ [
+  "hef036_fizz_buzz",
+  "OK",
+  "8 casos (8 únicos), bug detectado por 7, 14 mutantes"
+ ],
+ [
+  "hef037_sort_even",
+  "OK",
+  "3 casos (3 únicos), bug detectado por 2, 5 mutantes"
+ ],
+ [
+  "hef038_decode_cyclic",
+  "OK",
+  "30 casos (100 únicos), bug detectado por 100, 16 mutantes"
+ ],
+ [
+  "hef039_prime_fib",
+  "OK",
+  "10 casos (10 únicos), bug detectado por 7, 25 mutantes"
+ ],
+ [
+  "hef040_triples_sum_to_zero",
+  "OK",
+  "9 casos (9 únicos), bug detectado por 2, 10 mutantes"
+ ],
+ [
+  "hef041_car_race_collision",
+  "OK",
+  "5 casos (5 únicos), bug detectado por 5, 2 mutantes"
+ ],
+ [
+  "hef042_incr_list",
+  "OK",
+  "3 casos (3 únicos), bug detectado por 2, 2 mutantes"
+ ],
+ [
+  "hef043_pairs_sum_to_zero",
+  "OK",
+  "9 casos (9 únicos), bug detectado por 1, 7 mutantes"
+ ],
+ [
+  "hef044_change_base",
+  "OK",
+  "12 casos (12 únicos), bug detectado por 6, 6 mutantes"
+ ],
+ [
+  "hef045_triangle_area",
+  "OK",
+  "3 casos (3 únicos), bug detectado por 3, 2 mutantes"
+ ],
+ [
+  "hef046_fib4",
+  "OK",
+  "4 casos (4 únicos), bug detectado por 4, 18 mutantes"
+ ],
+ [
+  "hef047_median",
+  "OK",
+  "5 casos (5 únicos), bug detectado por 2, 14 mutantes"
+ ],
+ [
+  "hef048_is_palindrome",
+  "OK",
+  "7 casos (7 únicos), bug detectado por 6, 6 mutantes"
+ ],
+ [
+  "hef049_modp",
+  "OK",
+  "7 casos (7 únicos), bug detectado por 7, 4 mutantes"
+ ],
+ [
+  "hef050_decode_shift",
+  "OK",
+  "30 casos (100 únicos), bug detectado por 100, 18 mutantes"
+ ],
+ [
+  "hef051_remove_vowels",
+  "OK",
+  "7 casos (7 únicos), bug detectado por 1, 7 mutantes"
+ ],
+ [
+  "hef052_below_threshold",
+  "OK",
+  "6 casos (6 únicos), bug detectado por 6, 3 mutantes"
+ ],
+ [
+  "hef053_add",
+  "OK",
+  "30 casos (105 únicos), bug detectado por 105, 1 mutantes"
+ ],
+ [
+  "hef054_same_chars",
+  "OK",
+  "7 casos (7 únicos), bug detectado por 3, 1 mutantes"
+ ],
+ [
+  "hef055_fib",
+  "OK",
+  "5 casos (5 únicos), bug detectado por 4, 11 mutantes"
+ ],
+ [
+  "hef056_correct_bracketing",
+  "OK",
+  "12 casos (12 únicos), bug detectado por 4, 12 mutantes"
+ ],
+ [
+  "hef057_monotonic",
+  "OK",
+  "8 casos (8 únicos), bug detectado por 8, 6 mutantes"
+ ],
+ [
+  "hef058_common",
+  "OK",
+  "4 casos (4 únicos), bug detectado por 3, 1 mutantes"
+ ],
+ [
+  "hef059_largest_prime_factor",
+  "OK",
+  "5 casos (5 únicos), bug detectado por 5, 19 mutantes"
+ ],
+ [
+  "hef060_sum_to_n",
+  "OK",
+  "5 casos (5 únicos), bug detectado por 5, 2 mutantes"
+ ],
+ [
+  "hef061_correct_bracketing",
+  "OK",
+  "12 casos (12 únicos), bug detectado por 5, 12 mutantes"
+ ],
+ [
+  "hef062_derivative",
+  "OK",
+  "5 casos (5 únicos), bug detectado por 5, 2 mutantes"
+ ],
+ [
+  "hef063_fibfib",
+  "OK",
+  "7 casos (7 únicos), bug detectado por 7, 17 mutantes"
+ ],
+ [
+  "hef064_vowels_count",
+  "OK",
+  "7 casos (7 únicos), bug detectado por 2, 12 mutantes"
+ ],
+ [
+  "hef065_circular_shift",
+  "OK",
+  "5 casos (5 únicos), bug detectado por 2, 5 mutantes"
+ ],
+ [
+  "hef066_digitSum",
+  "OK",
+  "8 casos (8 únicos), bug detectado por 7, 4 mutantes"
+ ],
+ [
+  "hef067_fruit_distribution",
+  "OK",
+  "7 casos (7 únicos), bug detectado por 7, 2 mutantes"
+ ],
+ [
+  "hef068_pluck",
+  "OK",
+  "8 casos (8 únicos), bug detectado por 6, 7 mutantes"
+ ],
+ [
+  "hef069_search",
+  "OK",
+  "25 casos (25 únicos), bug detectado por 5, 9 mutantes"
+ ],
+ [
+  "hef070_strange_sort_list",
+  "OK",
+  "9 casos (9 únicos), bug detectado por 6, 3 mutantes"
+ ],
+ [
+  "hef071_triangle_area",
+  "OK",
+  "9 casos (9 únicos), bug detectado por 5, 20 mutantes"
+ ],
+ [
+  "hef072_will_it_fly",
+  "OK",
+  "6 casos (6 únicos), bug detectado por 3, 13 mutantes"
+ ],
+ [
+  "hef073_smallest_change",
+  "OK",
+  "8 casos (8 únicos), bug detectado por 4, 9 mutantes"
+ ],
+ [
+  "hef074_total_match",
+  "OK",
+  "9 casos (9 únicos), bug detectado por 8, 5 mutantes"
+ ],
+ [
+  "hef075_is_multiply_prime",
+  "OK",
+  "10 casos (10 únicos), bug detectado por 10, 20 mutantes"
+ ],
+ [
+  "hef076_is_simple_power",
+  "ERRO",
+  "TimeoutExpired(['C:\\\\Users\\\\jairo\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\\\python.exe', '-P', '-E', '-X', 'u"
+ ],
+ [
+  "hef077_iscube",
+  "OK",
+  "8 casos (8 únicos), bug detectado por 2, 6 mutantes"
+ ],
+ [
+  "hef078_hex_key",
+  "OK",
+  "7 casos (7 únicos), bug detectado por 7, 11 mutantes"
+ ],
+ [
+  "hef079_decimal_to_binary",
+  "OK",
+  "4 casos (4 únicos), bug detectado por 4, 5 mutantes"
+ ],
+ [
+  "hef080_is_happy",
+  "OK",
+  "8 casos (8 únicos), bug detectado por 3, 19 mutantes"
+ ],
+ [
+  "hef081_numerical_letter_grade",
+  "OK",
+  "6 casos (6 únicos), bug detectado por 2, 25 mutantes"
+ ],
+ [
+  "hef082_prime_length",
+  "OK",
+  "16 casos (16 únicos), bug detectado por 1, 12 mutantes"
+ ],
+ [
+  "hef083_starts_one_ends",
+  "OK",
+  "5 casos (5 únicos), bug detectado por 4, 9 mutantes"
+ ],
+ [
+  "hef084_solve",
+  "OK",
+  "5 casos (5 únicos), bug detectado por 5, 1 mutantes"
+ ],
+ [
+  "hef085_add",
+  "OK",
+  "4 casos (4 únicos), bug detectado por 3, 6 mutantes"
+ ],
+ [
+  "hef086_anti_shuffle",
+  "OK",
+  "7 casos (7 únicos), bug detectado por 2, 3 mutantes"
+ ],
+ [
+  "hef087_get_row",
+  "OK",
+  "6 casos (6 únicos), bug detectado por 3, 4 mutantes"
+ ],
+ [
+  "hef088_sort_array",
+  "OK",
+  "7 casos (7 únicos), bug detectado por 5, 9 mutantes"
+ ],
+ [
+  "hef089_encrypt",
+  "OK",
+  "8 casos (8 únicos), bug detectado por 3, 11 mutantes"
+ ],
+ [
+  "hef090_next_smallest",
+  "OK",
+  "6 casos (6 únicos), bug detectado por 1, 3 mutantes"
+ ],
+ [
+  "hef091_is_bored",
+  "OK",
+  "6 casos (6 únicos), bug detectado por 2, 5 mutantes"
+ ],
+ [
+  "hef092_any_int",
+  "OK",
+  "10 casos (10 únicos), bug detectado por 1, 11 mutantes"
+ ],
+ [
+  "hef093_encode",
+  "OK",
+  "5 casos (5 únicos), bug detectado por 3, 5 mutantes"
+ ],
+ [
+  "hef094_skjkasdkd",
+  "OK",
+  "9 casos (9 únicos), bug detectado por 9, 16 mutantes"
+ ],
+ [
+  "hef095_check_dict_case",
+  "OK",
+  "7 casos (7 únicos), bug detectado por 1, 26 mutantes"
+ ],
+ [
+  "hef096_count_up_to",
+  "OK",
+  "10 casos (10 únicos), bug detectado por 8, 7 mutantes"
+ ],
+ [
+  "hef097_multiply",
+  "OK",
+  "8 casos (8 únicos), bug detectado por 5, 5 mutantes"
+ ],
+ [
+  "hef098_count_upper",
+  "OK",
+  "7 casos (7 únicos), bug detectado por 3, 7 mutantes"
+ ],
+ [
+  "hef099_closest_integer",
+  "OK",
+  "5 casos (5 únicos), bug detectado por 2, 15 mutantes"
+ ],
+ [
+  "hef100_make_a_pile",
+  "OK",
+  "5 casos (5 únicos), bug detectado por 5, 3 mutantes"
+ ],
+ [
+  "hef101_words_string",
+  "OK",
+  "6 casos (6 únicos), bug detectado por 5, 5 mutantes"
+ ],
+ [
+  "hef102_choose_num",
+  "OK",
+  "8 casos (8 únicos), bug detectado por 2, 10 mutantes"
+ ],
+ [
+  "hef103_rounded_avg",
+  "OK",
+  "12 casos (12 únicos), bug detectado por 10, 10 mutantes"
+ ],
+ [
+  "hef104_unique_digits",
+  "OK",
+  "4 casos (4 únicos), bug detectado por 3, 4 mutantes"
+ ],
+ [
+  "hef105_by_length",
+  "OK",
+  "5 casos (5 únicos), bug detectado por 3, 19 mutantes"
+ ],
+ [
+  "hef106_f",
+  "OK",
+  "4 casos (4 únicos), bug detectado por 3, 19 mutantes"
+ ],
+ [
+  "hef107_even_odd_palindrome",
+  "OK",
+  "8 casos (8 únicos), bug detectado por 3, 21 mutantes"
+ ],
+ [
+  "hef108_count_nums",
+  "OK",
+  "8 casos (8 únicos), bug detectado por 6, 11 mutantes"
+ ],
+ [
+  "hef109_move_one_ball",
+  "OK",
+  "5 casos (5 únicos), bug detectado por 2, 8 mutantes"
+ ],
+ [
+  "hef110_exchange",
+  "OK",
+  "7 casos (7 únicos), bug detectado por 4, 17 mutantes"
+ ],
+ [
+  "hef111_histogram",
+  "OK",
+  "7 casos (7 únicos), bug detectado por 1, 9 mutantes"
+ ],
+ [
+  "hef112_reverse_delete",
+  "OK",
+  "9 casos (9 únicos), bug detectado por 9, 4 mutantes"
+ ],
+ [
+  "hef113_odd_count",
+  "OK",
+  "3 casos (3 únicos), bug detectado por 3, 17 mutantes"
+ ],
+ [
+  "hef114_minSubArraySum",
+  "OK",
+  "12 casos (12 únicos), bug detectado por 11, 8 mutantes"
+ ],
+ [
+  "hef115_max_fill",
+  "OK",
+  "5 casos (5 únicos), bug detectado por 2, 2 mutantes"
+ ],
+ [
+  "hef116_sort_array",
+  "OK",
+  "7 casos (7 únicos), bug detectado por 5, 2 mutantes"
+ ],
+ [
+  "hef117_select_words",
+  "OK",
+  "7 casos (7 únicos), bug detectado por 6, 11 mutantes"
+ ],
+ [
+  "hef118_get_closest_vowel",
+  "OK",
+  "13 casos (13 únicos), bug detectado por 7, 26 mutantes"
+ ],
+ [
+  "hef119_match_parens",
+  "OK",
+  "12 casos (12 únicos), bug detectado por 12, 23 mutantes"
+ ],
+ [
+  "hef120_maximum",
+  "OK",
+  "11 casos (11 únicos), bug detectado por 10, 2 mutantes"
+ ],
+ [
+  "hef121_solution",
+  "OK",
+  "7 casos (7 únicos), bug detectado por 6, 9 mutantes"
+ ],
+ [
+  "hef122_add_elements",
+  "OK",
+  "5 casos (5 únicos), bug detectado por 4, 2 mutantes"
+ ],
+ [
+  "hef123_get_odd_collatz",
+  "ERRO",
+  "TimeoutExpired(['C:\\\\Users\\\\jairo\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\\\python.exe', '-P', '-E', '-X', 'u"
+ ],
+ [
+  "hef124_valid_date",
+  "OK",
+  "16 casos (16 únicos), bug detectado por 1, 45 mutantes"
+ ],
+ [
+  "hef125_split_words",
+  "OK",
+  "8 casos (8 únicos), bug detectado por 1, 11 mutantes"
+ ],
+ [
+  "hef126_is_sorted",
+  "OK",
+  "13 casos (13 únicos), bug detectado por 2, 12 mutantes"
+ ],
+ [
+  "hef127_intersection",
+  "OK",
+  "8 casos (8 únicos), bug detectado por 2, 25 mutantes"
+ ],
+ [
+  "hef128_prod_signs",
+  "OK",
+  "8 casos (8 únicos), bug detectado por 5, 9 mutantes"
+ ],
+ [
+  "hef129_minPath",
+  "OK",
+  "11 casos (11 únicos), bug detectado por 10, 28 mutantes"
+ ],
+ [
+  "hef130_tri",
+  "OK",
+  "10 casos (10 únicos), bug detectado por 8, 26 mutantes"
+ ],
+ [
+  "hef131_digits",
+  "OK",
+  "7 casos (7 únicos), bug detectado por 3, 12 mutantes"
+ ],
+ [
+  "hef132_is_nested",
+  "OK",
+  "14 casos (14 únicos), bug detectado por 5, 13 mutantes"
+ ],
+ [
+  "hef133_sum_squares",
+  "OK",
+  "12 casos (12 únicos), bug detectado por 11, 4 mutantes"
+ ],
+ [
+  "hef134_check_if_last_char_is_a_letter",
+  "OK",
+  "10 casos (10 únicos), bug detectado por 2, 11 mutantes"
+ ],
+ [
+  "hef135_can_arrange",
+  "OK",
+  "5 casos (5 únicos), bug detectado por 4, 8 mutantes"
+ ],
+ [
+  "hef136_largest_smallest_integers",
+  "OK",
+  "11 casos (11 únicos), bug detectado por 9, 4 mutantes"
+ ],
+ [
+  "hef137_compare_one",
+  "OK",
+  "8 casos (8 únicos), bug detectado por 1, 6 mutantes"
+ ],
+ [
+  "hef138_is_equal_to_sum_even",
+  "OK",
+  "8 casos (8 únicos), bug detectado por 3, 7 mutantes"
+ ],
+ [
+  "hef139_special_factorial",
+  "OK",
+  "4 casos (4 únicos), bug detectado por 3, 7 mutantes"
+ ],
+ [
+  "hef140_fix_spaces",
+  "OK",
+  "5 casos (5 únicos), bug detectado por 1, 40 mutantes"
+ ],
+ [
+  "hef141_file_name_check",
+  "OK",
+  "26 casos (26 únicos), bug detectado por 4, 24 mutantes"
+ ],
+ [
+  "hef142_sum_squares",
+  "OK",
+  "11 casos (11 únicos), bug detectado por 6, 17 mutantes"
+ ],
+ [
+  "hef143_words_in_sentence",
+  "OK",
+  "7 casos (7 únicos), bug detectado por 2, 15 mutantes"
+ ],
+ [
+  "hef144_simplify",
+  "OK",
+  "12 casos (12 únicos), bug detectado por 1, 9 mutantes"
+ ],
+ [
+  "hef145_order_by_points",
+  "OK",
+  "6 casos (6 únicos), bug detectado por 2, 9 mutantes"
+ ],
+ [
+  "hef146_specialFilter",
+  "OK",
+  "7 casos (7 únicos), bug detectado por 2, 15 mutantes"
+ ],
+ [
+  "hef147_get_max_triples",
+  "OK",
+  "4 casos (4 únicos), bug detectado por 1, 18 mutantes"
+ ],
+ [
+  "hef148_bf",
+  "OK",
+  "7 casos (7 únicos), bug detectado por 3, 17 mutantes"
+ ],
+ [
+  "hef149_sorted_list_sum",
+  "OK",
+  "7 casos (7 únicos), bug detectado por 1, 4 mutantes"
+ ],
+ [
+  "hef150_x_or_y",
+  "OK",
+  "10 casos (10 únicos), bug detectado por 4, 6 mutantes"
+ ],
+ [
+  "hef151_double_the_difference",
+  "OK",
+  "7 casos (7 únicos), bug detectado por 2, 11 mutantes"
+ ],
+ [
+  "hef152_compare",
+  "OK",
+  "5 casos (5 únicos), bug detectado por 4, 1 mutantes"
+ ],
+ [
+  "hef153_Strongest_Extension",
+  "OK",
+  "9 casos (9 únicos), bug detectado por 9, 13 mutantes"
+ ],
+ [
+  "hef154_cycpattern_check",
+  "OK",
+  "6 casos (6 únicos), bug detectado por 2, 11 mutantes"
+ ],
+ [
+  "hef155_even_odd_count",
+  "OK",
+  "8 casos (8 únicos), bug detectado por 6, 10 mutantes"
+ ],
+ [
+  "hef156_int_to_mini_roman",
+  "ERRO",
+  "TimeoutExpired(['C:\\\\Users\\\\jairo\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\\\python.exe', '-P', '-E', '-X', 'u"
+ ],
+ [
+  "hef157_right_angle_triangle",
+  "OK",
+  "11 casos (11 únicos), bug detectado por 1, 16 mutantes"
+ ],
+ [
+  "hef158_find_max",
+  "OK",
+  "10 casos (10 únicos), bug detectado por 4, 1 mutantes"
+ ],
+ [
+  "hef159_eat",
+  "OK",
+  "6 casos (6 únicos), bug detectado por 6, 5 mutantes"
+ ],
+ [
+  "hef160_do_algebra",
+  "ERRO",
+  "TimeoutExpired(['C:\\\\Users\\\\jairo\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\\\python.exe', '-P', '-E', '-X', 'u"
+ ],
+ [
+  "hef161_solve",
+  "OK",
+  "8 casos (8 únicos), bug detectado por 6, 10 mutantes"
+ ],
+ [
+  "hef162_string_to_md5",
+  "OK",
+  "4 casos (4 únicos), bug detectado por 3, 1 mutantes"
+ ],
+ [
+  "hef163_generate_integers",
+  "OK",
+  "4 casos (4 únicos), bug detectado por 3, 8 mutantes"
+ ]
+]

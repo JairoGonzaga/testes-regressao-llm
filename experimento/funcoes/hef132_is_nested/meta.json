@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "is_nested",
+  "assinatura": "def is_nested(string)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/132 (bigcode/humanevalpack, licença MIT); bug humano: value misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

@@ -1,0 +1,22 @@
+{
+ "m001": {
+  "linha": 15,
+  "descricao": "'db' → 'XXdbXX'"
+ },
+ "m002": {
+  "linha": 15,
+  "descricao": "2 → 3"
+ },
+ "m003": {
+  "linha": 15,
+  "descricao": "+ → -"
+ },
+ "m004": {
+  "linha": 15,
+  "descricao": "'db' → 'XXdbXX'"
+ },
+ "m005": {
+  "linha": 15,
+  "descricao": "+ → -"
+ }
+}

@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "intersection",
+  "assinatura": "def intersection(interval1, interval2)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/127 (bigcode/humanevalpack, licença MIT); bug humano: missing logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

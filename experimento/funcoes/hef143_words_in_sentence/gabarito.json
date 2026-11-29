@@ -1,0 +1,103 @@
+{
+ "regras": [
+  {
+   "id": "R1",
+   "testavel": true,
+   "resumo": "docstring"
+  }
+ ],
+ "casos": [
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "This is a test"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "is"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "Hi I am Hussein"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "Hi am Hussein"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "lets go for swimming"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "go for"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "there is no place available here"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "there is no place"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "go for it"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "go for it"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "here"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": ""
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "here is"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "is"
+   }
+  }
+ ],
+ "fronteiras": []
+}

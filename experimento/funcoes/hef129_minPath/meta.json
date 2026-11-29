@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "minPath",
+  "assinatura": "def minPath(grid, k)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/129 (bigcode/humanevalpack, licença MIT); bug humano: value misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

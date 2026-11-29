@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# saídas do pytest geradas na avaliação (refeitas por rodada_geral.py --avaliar)
+pytest/
+
+# segredos e ambiente local
+.env
+*.key
+com_chave_*.ps1
+
+# respostas do provedor "arquivo" e logs
+experimento/respostas_manuais/
+*.log
+logs/
+
+# sistema
+.DS_Store
+Thumbs.db

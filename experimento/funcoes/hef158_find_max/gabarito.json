@@ -1,0 +1,185 @@
+{
+ "regras": [
+  {
+   "id": "R1",
+   "testavel": true,
+   "resumo": "docstring"
+  }
+ ],
+ "casos": [
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     [
+      "name",
+      "of",
+      "string"
+     ]
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "string"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     [
+      "we",
+      "are",
+      "gonna",
+      "rock"
+     ]
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "gonna"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     [
+      "we",
+      "are",
+      "a",
+      "mad",
+      "nation"
+     ]
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "nation"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     [
+      "this",
+      "is",
+      "a",
+      "prrk"
+     ]
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "this"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     [
+      "name",
+      "enam",
+      "game"
+     ]
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "enam"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     [
+      "aaaaaaa",
+      "bb",
+      "cc"
+     ]
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "aaaaaaa"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     [
+      "abc",
+      "cba"
+     ]
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "abc"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     [
+      "play",
+      "this",
+      "game",
+      "of",
+      "footbott"
+     ]
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "footbott"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     [
+      "b"
+     ]
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "b"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     [
+      "play",
+      "play",
+      "play"
+     ]
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "play"
+   }
+  }
+ ],
+ "fronteiras": []
+}

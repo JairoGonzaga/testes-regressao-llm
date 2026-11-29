@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "largest_smallest_integers",
+  "assinatura": "def largest_smallest_integers(lst)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/136 (bigcode/humanevalpack, licença MIT); bug humano: excess logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

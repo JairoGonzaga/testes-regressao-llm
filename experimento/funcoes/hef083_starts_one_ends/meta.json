@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "starts_one_ends",
+  "assinatura": "def starts_one_ends(n)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/83 (bigcode/humanevalpack, licença MIT); bug humano: excess logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

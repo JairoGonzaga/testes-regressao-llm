@@ -1,0 +1,15 @@
+# DEFEITO HUMANO (HumanEvalFix Python/5, bug_type: missing logic)
+from typing import List
+
+
+def intersperse(numbers: List[int], delimeter: int) -> List[int]:
+    if not numbers:
+        return []
+
+    result = []
+
+    for n in numbers[:-1]:
+        result.append(n)
+        result.append(delimeter)
+
+    return result

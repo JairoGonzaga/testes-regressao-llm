@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "below_threshold",
+  "assinatura": "def below_threshold(l: list, t: int)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/52 (bigcode/humanevalpack, licença MIT); bug humano: operator misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

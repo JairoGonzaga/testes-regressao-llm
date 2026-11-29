@@ -1,0 +1,421 @@
+{
+ "regras": [
+  {
+   "id": "R1",
+   "testavel": true,
+   "resumo": "Yes/No"
+  },
+  {
+   "id": "R2",
+   "testavel": true,
+   "resumo": "exatamente um ponto"
+  },
+  {
+   "id": "R3",
+   "testavel": true,
+   "resumo": "começa com letra latina"
+  },
+  {
+   "id": "R4",
+   "testavel": true,
+   "resumo": "extensão txt/exe/dll"
+  },
+  {
+   "id": "R5",
+   "testavel": true,
+   "resumo": "no máximo 3 dígitos"
+  }
+ ],
+ "casos": [
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "example.txt"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "Yes"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "K.dll"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "Yes"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "this_is_valid.txt"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "Yes"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "no_one#knows.dll"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "Yes"
+   }
+  },
+  {
+   "regra": "R2",
+   "tipo": "invalida",
+   "entrada": {
+    "args": [
+     "final132"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "No"
+   }
+  },
+  {
+   "regra": "R2",
+   "tipo": "invalida",
+   "entrada": {
+    "args": [
+     "all.exe.txt"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "No"
+   }
+  },
+  {
+   "regra": "R2",
+   "tipo": "invalida",
+   "entrada": {
+    "args": [
+     "final..txt"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "No"
+   }
+  },
+  {
+   "regra": "R2",
+   "tipo": "invalida",
+   "entrada": {
+    "args": [
+     "this_is_12valid.6exe4.txt"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "No"
+   }
+  },
+  {
+   "regra": "R2",
+   "tipo": "invalida",
+   "entrada": {
+    "args": [
+     "a.b.exe"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "No"
+   }
+  },
+  {
+   "regra": "R3",
+   "tipo": "invalida",
+   "entrada": {
+    "args": [
+     ".txt"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "No"
+   }
+  },
+  {
+   "regra": "R3",
+   "tipo": "invalida",
+   "entrada": {
+    "args": [
+     "1example.dll"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "No"
+   }
+  },
+  {
+   "regra": "R3",
+   "tipo": "invalida",
+   "entrada": {
+    "args": [
+     "_Y.txt"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "No"
+   }
+  },
+  {
+   "regra": "R3",
+   "tipo": "invalida",
+   "entrada": {
+    "args": [
+     "?aREYA.exe"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "No"
+   }
+  },
+  {
+   "regra": "R3",
+   "tipo": "invalida",
+   "entrada": {
+    "args": [
+     "/this_is_valid.dll"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "No"
+   }
+  },
+  {
+   "regra": "R3",
+   "tipo": "invalida",
+   "entrada": {
+    "args": [
+     "1I563_Yes3.exe"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "No"
+   }
+  },
+  {
+   "regra": "R3",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     "z.exe"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "Yes"
+   }
+  },
+  {
+   "regra": "R3",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     "Z.txt"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "Yes"
+   }
+  },
+  {
+   "regra": "R4",
+   "tipo": "invalida",
+   "entrada": {
+    "args": [
+     "s1sdf3.asd"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "No"
+   }
+  },
+  {
+   "regra": "R4",
+   "tipo": "invalida",
+   "entrada": {
+    "args": [
+     "this_is_valid.wow"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "No"
+   }
+  },
+  {
+   "regra": "R4",
+   "tipo": "invalida",
+   "entrada": {
+    "args": [
+     "this_is_valid.txtexe"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "No"
+   }
+  },
+  {
+   "regra": "R4",
+   "tipo": "invalida",
+   "entrada": {
+    "args": [
+     "I563_Yes3.txtt"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "No"
+   }
+  },
+  {
+   "regra": "R4",
+   "tipo": "invalida",
+   "entrada": {
+    "args": [
+     "s."
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "No"
+   }
+  },
+  {
+   "regra": "R4",
+   "tipo": "invalida",
+   "entrada": {
+    "args": [
+     "a.TXT"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "No"
+   }
+  },
+  {
+   "regra": "R4",
+   "tipo": "invalida",
+   "entrada": {
+    "args": [
+     "a.ex"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "No"
+   }
+  },
+  {
+   "regra": "R5",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     "MY16FILE3.exe"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "Yes"
+   }
+  },
+  {
+   "regra": "R5",
+   "tipo": "invalida",
+   "entrada": {
+    "args": [
+     "His12FILE94.exe"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "No"
+   }
+  },
+  {
+   "regra": "R5",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     "I563_No.exe"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "Yes"
+   }
+  },
+  {
+   "regra": "R5",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "Is3youfault.txt"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "Yes"
+   }
+  },
+  {
+   "regra": "R5",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     "a1b2c3d4.dll"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "No"
+   }
+  },
+  {
+   "regra": "R5",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     "a123.txt"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "Yes"
+   }
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "sorted_list_sum",
+  "assinatura": "def sorted_list_sum(lst)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/149 (bigcode/humanevalpack, licença MIT); bug humano: missing logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

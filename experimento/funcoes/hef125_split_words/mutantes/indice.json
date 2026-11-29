@@ -1,0 +1,46 @@
+{
+ "m001": {
+  "linha": 13,
+  "descricao": "' ' → 'XX XX'"
+ },
+ "m002": {
+  "linha": 13,
+  "descricao": "in → not in"
+ },
+ "m003": {
+  "linha": 15,
+  "descricao": "',' → 'XX,XX'"
+ },
+ "m004": {
+  "linha": 15,
+  "descricao": "in → not in"
+ },
+ "m005": {
+  "linha": 16,
+  "descricao": "',' → 'XX,XX'"
+ },
+ "m006": {
+  "linha": 16,
+  "descricao": "' ' → 'XX XX'"
+ },
+ "m007": {
+  "linha": 18,
+  "descricao": "2 → 3"
+ },
+ "m008": {
+  "linha": 18,
+  "descricao": "% → //"
+ },
+ "m009": {
+  "linha": 18,
+  "descricao": "0 → 1"
+ },
+ "m010": {
+  "linha": 18,
+  "descricao": "== → !="
+ },
+ "m011": {
+  "linha": 18,
+  "descricao": "and → or"
+ }
+}

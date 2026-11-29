@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "sort_even",
+  "assinatura": "def sort_even(l: list)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/37 (bigcode/humanevalpack, licença MIT); bug humano: variable misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

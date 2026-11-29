@@ -1,0 +1,62 @@
+"""Rodada geral: A, B e B2 com deepseek-flash (sem raciocínio) nas tarefas HEF de TESTE
+(as aprovadas em poc_real/tarefas_teste.json — nenhuma usada para ajustar B2), em paralelo.
+
+Uso: python -X utf8 rodada_geral.py <poc_real> <saida> <repeticoes> <processos>
+     (modo interno) --avaliar <k> <n>
+Fase 1: geração (rodar_deepseek.py por fatia de tarefas). Fase 2: avaliação (referência, defeito,
+mutantes) de cada execução sem resultado.json, também em fatias.
+"""
+import json
+import subprocess
+import sys
+import zlib
+from pathlib import Path
+
+AQUI = Path(__file__).resolve().parent
+RAIZ, SAIDA = Path(sys.argv[1]).resolve(), sys.argv[2]
+
+
+def avaliar_fatia(k, n):
+    sys.path.insert(0, str(RAIZ))
+    import os
+    os.chdir(RAIZ)
+    from nucleo import funcoes as fn
+    from nucleo.avaliacao import avaliar, salvar
+    for pasta in sorted((RAIZ / SAIDA).iterdir()):
+        if not (pasta / "meta.json").exists() or (pasta / "resultado.json").exists():
+            continue
+        if zlib.crc32(pasta.name.encode()) % n != k:
+            continue
+        meta = json.loads((pasta / "meta.json").read_text(encoding="utf-8"))
+        if meta.get("status") != "ok" or not (pasta / "test_gerado.py").exists():
+            continue
+        try:
+            r = avaliar(fn.carregar(meta["funcao"]), pasta / "test_gerado.py", pasta_saida=pasta / "pytest")
+            salvar(r, pasta / "resultado.json")
+            print(pasta.name, "ok" if r["utilizavel"] else r["motivo"], flush=True)
+        except Exception as e:  # noqa: BLE001
+            print(pasta.name, "ERRO", repr(e)[:200], flush=True)
+
+
+def main():
+    rep, n = sys.argv[3], int(sys.argv[4])
+    tarefas = json.loads((RAIZ / "tarefas_teste.json").read_text(encoding="utf-8"))["aprovadas"]
+    fatias = [tarefas[i::n] for i in range(n)]
+    print(f"{len(tarefas)} tarefas × A,B,B2 × {rep} repetições, {n} processos", flush=True)
+    procs = [subprocess.Popen([sys.executable, "-X", "utf8", str(AQUI / "rodar_deepseek.py"), str(RAIZ), SAIDA,
+                               ",".join(f), rep, "--condicoes", "A,B,B2"],
+                              stdout=open(AQUI / f"geral_gerar_{i}.log", "w", encoding="utf-8"),
+                              stderr=subprocess.STDOUT) for i, f in enumerate(fatias) if f]
+    print("geração:", [p.wait() for p in procs], flush=True)
+    procs = [subprocess.Popen([sys.executable, "-X", "utf8", __file__, str(RAIZ), SAIDA, "--avaliar", str(i), str(n)],
+                              stdout=open(AQUI / f"geral_avaliar_{i}.log", "w", encoding="utf-8"),
+                              stderr=subprocess.STDOUT) for i in range(n)]
+    print("avaliação:", [p.wait() for p in procs], flush=True)
+
+
+if __name__ == "__main__":
+    if "--avaliar" in sys.argv:
+        i = sys.argv.index("--avaliar")
+        avaliar_fatia(int(sys.argv[i + 1]), int(sys.argv[i + 2]))
+    else:
+        main()

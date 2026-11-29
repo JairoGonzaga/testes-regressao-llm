@@ -1,0 +1,8 @@
+# DEFEITO HUMANO (HumanEvalFix Python/78, bug_type: value misuse)
+def hex_key(num):
+    primes = ('2', '3', '5', '7', 'B', 'D')
+    total = 1
+    for i in range(0, len(num)):
+        if num[i] in primes:
+            total += 1
+    return total

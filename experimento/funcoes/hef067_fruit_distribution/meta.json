@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "fruit_distribution",
+  "assinatura": "def fruit_distribution(s,n)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/67 (bigcode/humanevalpack, licença MIT); bug humano: value misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

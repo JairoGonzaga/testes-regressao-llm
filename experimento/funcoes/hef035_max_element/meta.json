@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "max_element",
+  "assinatura": "def max_element(l: list)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/35 (bigcode/humanevalpack, licença MIT); bug humano: operator misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

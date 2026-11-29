@@ -1,0 +1,26 @@
+{
+ "m001": {
+  "linha": 16,
+  "descricao": "',' → 'XX,XX'"
+ },
+ "m002": {
+  "linha": 16,
+  "descricao": "'.' → 'XX.XX'"
+ },
+ "m003": {
+  "linha": 17,
+  "descricao": "',' → 'XX,XX'"
+ },
+ "m004": {
+  "linha": 17,
+  "descricao": "'.' → 'XX.XX'"
+ },
+ "m005": {
+  "linha": 18,
+  "descricao": "== → !="
+ },
+ "m006": {
+  "linha": 19,
+  "descricao": "> → >="
+ }
+}

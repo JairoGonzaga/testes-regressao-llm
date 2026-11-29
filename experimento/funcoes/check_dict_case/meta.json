@@ -1,0 +1,7 @@
+{
+  "nome_funcao": "check_dict_case",
+  "assinatura": "def check_dict_case(dict) -> bool",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/95 (bigcode/humanevalpack, licença MIT); bug humano: operator misuse",
+  "piloto": false
+}

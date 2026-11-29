@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "string_sequence",
+  "assinatura": "def string_sequence(n: int) -> str",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/15 (bigcode/humanevalpack, licença MIT); bug humano: value misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

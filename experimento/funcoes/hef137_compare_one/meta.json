@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "compare_one",
+  "assinatura": "def compare_one(a, b)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/137 (bigcode/humanevalpack, licença MIT); bug humano: excess logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

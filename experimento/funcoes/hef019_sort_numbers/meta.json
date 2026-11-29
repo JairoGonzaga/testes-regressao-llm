@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "sort_numbers",
+  "assinatura": "def sort_numbers(numbers: str) -> str",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/19 (bigcode/humanevalpack, licença MIT); bug humano: missing logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "parse_music",
+  "assinatura": "def parse_music(music_string: str) -> List[int]",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/17 (bigcode/humanevalpack, licença MIT); bug humano: value misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "max_fill",
+  "assinatura": "def max_fill(grid, capacity):\n    import math",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/115 (bigcode/humanevalpack, licença MIT); bug humano: function misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

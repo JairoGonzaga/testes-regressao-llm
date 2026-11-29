@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "remove_duplicates",
+  "assinatura": "def remove_duplicates(numbers: List[int]) -> List[int]",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/26 (bigcode/humanevalpack, licença MIT); bug humano: operator misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

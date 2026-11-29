@@ -1,0 +1,14 @@
+{
+ "m001": {
+  "linha": 10,
+  "descricao": "% → //"
+ },
+ "m002": {
+  "linha": 10,
+  "descricao": "0 → 1"
+ },
+ "m003": {
+  "linha": 10,
+  "descricao": "== → !="
+ }
+}

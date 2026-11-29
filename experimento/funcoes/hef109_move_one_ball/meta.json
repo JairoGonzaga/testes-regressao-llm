@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "move_one_ball",
+  "assinatura": "def move_one_ball(arr)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/109 (bigcode/humanevalpack, licença MIT); bug humano: variable misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

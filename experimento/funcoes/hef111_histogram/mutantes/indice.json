@@ -1,0 +1,38 @@
+{
+ "m001": {
+  "linha": 17,
+  "descricao": "' ' → 'XX XX'"
+ },
+ "m002": {
+  "linha": 18,
+  "descricao": "0 → 1"
+ },
+ "m003": {
+  "linha": 21,
+  "descricao": "> → >="
+ },
+ "m004": {
+  "linha": 21,
+  "descricao": "'' → 'XXXX'"
+ },
+ "m005": {
+  "linha": 21,
+  "descricao": "!= → =="
+ },
+ "m006": {
+  "linha": 21,
+  "descricao": "and → or"
+ },
+ "m007": {
+  "linha": 23,
+  "descricao": "0 → 1"
+ },
+ "m008": {
+  "linha": 23,
+  "descricao": "> → >="
+ },
+ "m009": {
+  "linha": 25,
+  "descricao": "== → !="
+ }
+}

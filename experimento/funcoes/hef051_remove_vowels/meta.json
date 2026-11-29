@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "remove_vowels",
+  "assinatura": "def remove_vowels(text)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/51 (bigcode/humanevalpack, licença MIT); bug humano: excess logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "is_happy",
+  "assinatura": "def is_happy(s)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/80 (bigcode/humanevalpack, licença MIT); bug humano: operator misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

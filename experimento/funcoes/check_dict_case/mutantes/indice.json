@@ -1,0 +1,106 @@
+{
+ "m001": {
+  "linha": 5,
+  "descricao": "0 → 1"
+ },
+ "m002": {
+  "linha": 5,
+  "descricao": "== → !="
+ },
+ "m003": {
+  "linha": 6,
+  "descricao": "False → True"
+ },
+ "m004": {
+  "linha": 8,
+  "descricao": "'start' → 'XXstartXX'"
+ },
+ "m005": {
+  "linha": 11,
+  "descricao": "False → True"
+ },
+ "m006": {
+  "linha": 11,
+  "descricao": "== → !="
+ },
+ "m007": {
+  "linha": 12,
+  "descricao": "'mixed' → 'XXmixedXX'"
+ },
+ "m008": {
+  "linha": 14,
+  "descricao": "'start' → 'XXstartXX'"
+ },
+ "m009": {
+  "linha": 14,
+  "descricao": "== → !="
+ },
+ "m010": {
+  "linha": 16,
+  "descricao": "'upper' → 'XXupperXX'"
+ },
+ "m011": {
+  "linha": 18,
+  "descricao": "'lower' → 'XXlowerXX'"
+ },
+ "m012": {
+  "linha": 21,
+  "descricao": "'upper' → 'XXupperXX'"
+ },
+ "m013": {
+  "linha": 21,
+  "descricao": "== → !="
+ },
+ "m014": {
+  "linha": 21,
+  "descricao": "remove not"
+ },
+ "m015": {
+  "linha": 21,
+  "descricao": "and → or"
+ },
+ "m016": {
+  "linha": 21,
+  "descricao": "'lower' → 'XXlowerXX'"
+ },
+ "m017": {
+  "linha": 21,
+  "descricao": "== → !="
+ },
+ "m018": {
+  "linha": 21,
+  "descricao": "remove not"
+ },
+ "m019": {
+  "linha": 21,
+  "descricao": "and → or"
+ },
+ "m020": {
+  "linha": 21,
+  "descricao": "or → and"
+ },
+ "m021": {
+  "linha": 22,
+  "descricao": "'mixed' → 'XXmixedXX'"
+ },
+ "m022": {
+  "linha": 26,
+  "descricao": "'upper' → 'XXupperXX'"
+ },
+ "m023": {
+  "linha": 26,
+  "descricao": "== → !="
+ },
+ "m024": {
+  "linha": 26,
+  "descricao": "'lower' → 'XXlowerXX'"
+ },
+ "m025": {
+  "linha": 26,
+  "descricao": "== → !="
+ },
+ "m026": {
+  "linha": 26,
+  "descricao": "or → and"
+ }
+}

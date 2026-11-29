@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "correct_bracketing",
+  "assinatura": "def correct_bracketing(brackets: str)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/61 (bigcode/humanevalpack, licença MIT); bug humano: operator misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

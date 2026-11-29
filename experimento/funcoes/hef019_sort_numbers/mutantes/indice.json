@@ -1,0 +1,90 @@
+{
+ "m001": {
+  "linha": 13,
+  "descricao": "'zero' → 'XXzeroXX'"
+ },
+ "m002": {
+  "linha": 14,
+  "descricao": "'one' → 'XXoneXX'"
+ },
+ "m003": {
+  "linha": 15,
+  "descricao": "'two' → 'XXtwoXX'"
+ },
+ "m004": {
+  "linha": 16,
+  "descricao": "'three' → 'XXthreeXX'"
+ },
+ "m005": {
+  "linha": 17,
+  "descricao": "'four' → 'XXfourXX'"
+ },
+ "m006": {
+  "linha": 18,
+  "descricao": "'five' → 'XXfiveXX'"
+ },
+ "m007": {
+  "linha": 19,
+  "descricao": "'six' → 'XXsixXX'"
+ },
+ "m008": {
+  "linha": 20,
+  "descricao": "'seven' → 'XXsevenXX'"
+ },
+ "m009": {
+  "linha": 21,
+  "descricao": "'eight' → 'XXeightXX'"
+ },
+ "m010": {
+  "linha": 22,
+  "descricao": "'nine' → 'XXnineXX'"
+ },
+ "m011": {
+  "linha": 13,
+  "descricao": "0 → 1"
+ },
+ "m012": {
+  "linha": 14,
+  "descricao": "1 → 2"
+ },
+ "m013": {
+  "linha": 15,
+  "descricao": "2 → 3"
+ },
+ "m014": {
+  "linha": 16,
+  "descricao": "3 → 4"
+ },
+ "m015": {
+  "linha": 17,
+  "descricao": "4 → 5"
+ },
+ "m016": {
+  "linha": 18,
+  "descricao": "5 → 6"
+ },
+ "m017": {
+  "linha": 19,
+  "descricao": "6 → 7"
+ },
+ "m018": {
+  "linha": 20,
+  "descricao": "7 → 8"
+ },
+ "m019": {
+  "linha": 21,
+  "descricao": "8 → 9"
+ },
+ "m020": {
+  "linha": 22,
+  "descricao": "9 → 10"
+ },
+ "m021": {
+  "linha": 24,
+  "descricao": "' ' → 'XX XX'"
+ },
+ "m022": {
+  "linha": 24,
+  "descricao": "' ' → 'XX XX'"
+ }
+}

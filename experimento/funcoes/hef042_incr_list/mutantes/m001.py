@@ -1,0 +1,11 @@
+# MUTANTE m001 — linha 11 da referência: 1 → 2
+"""Referência: canonical_solution de HumanEvalFix Python/42 (licença MIT)."""
+
+def incr_list(l: list):
+    """Return list with elements incremented by 1.
+    >>> incr_list([1, 2, 3])
+    [2, 3, 4]
+    >>> incr_list([5, 3, 5, 2, 3, 3, 9, 0, 123])
+    [6, 4, 6, 3, 4, 4, 10, 1, 124]
+    """
+    return [e + 2 for e in l]

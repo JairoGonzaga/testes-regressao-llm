@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "find_closest_elements",
+  "assinatura": "def find_closest_elements(numbers: List[float]) -> Tuple[float, float]",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/20 (bigcode/humanevalpack, licença MIT); bug humano: operator misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

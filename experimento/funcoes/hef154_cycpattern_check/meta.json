@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "cycpattern_check",
+  "assinatura": "def cycpattern_check(a , b)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/154 (bigcode/humanevalpack, licença MIT); bug humano: value misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

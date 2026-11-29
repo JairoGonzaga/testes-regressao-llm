@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "will_it_fly",
+  "assinatura": "def will_it_fly(q,w)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/72 (bigcode/humanevalpack, licença MIT); bug humano: operator misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

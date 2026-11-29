@@ -1,0 +1,7 @@
+# Mutantes que o gabarito NÃO mata. Inspecione cada um: se for equivalente
+# (comportamento idêntico ao original para qualquer entrada dentro das regras),
+# copie o nome para equivalentes.txt.
+m002   linha 19 da referência: 1 → 2
+m004   linha 19 da referência: <= → <
+m008   linha 22 da referência: // → /
+m011   linha 26 da referência: 1 → 2

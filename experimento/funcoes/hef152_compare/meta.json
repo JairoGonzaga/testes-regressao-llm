@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "compare",
+  "assinatura": "def compare(game,guess)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/152 (bigcode/humanevalpack, licença MIT); bug humano: excess logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

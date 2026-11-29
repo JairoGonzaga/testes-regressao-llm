@@ -1,0 +1,180 @@
+{
+ "regras": [
+  {
+   "id": "R1",
+   "testavel": true,
+   "resumo": "docstring"
+  }
+ ],
+ "casos": [
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     1,
+     5
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "0b11"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     7,
+     13
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "0b1010"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     964,
+     977
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "0b1111001010"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     996,
+     997
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "0b1111100100"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     560,
+     851
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "0b1011000010"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     185,
+     546
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "0b101101110"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     362,
+     496
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "0b110101101"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     350,
+     902
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "0b1001110010"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     197,
+     233
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "0b11010111"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     5,
+     5
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "0b101"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     7,
+     5
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": -1
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     5,
+     1
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": -1
+   }
+  }
+ ],
+ "fronteiras": []
+}

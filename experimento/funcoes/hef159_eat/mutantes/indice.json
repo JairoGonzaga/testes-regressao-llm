@@ -1,0 +1,22 @@
+{
+ "m001": {
+  "linha": 32,
+  "descricao": "<= → <"
+ },
+ "m002": {
+  "linha": 33,
+  "descricao": "+ → -"
+ },
+ "m003": {
+  "linha": 33,
+  "descricao": "- → +"
+ },
+ "m004": {
+  "linha": 35,
+  "descricao": "+ → -"
+ },
+ "m005": {
+  "linha": 35,
+  "descricao": "0 → 1"
+ }
+}

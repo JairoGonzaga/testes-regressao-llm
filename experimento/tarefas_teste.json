@@ -1,0 +1,1348 @@
+{
+ "aprovadas": [
+  "hef000_has_close_elements",
+  "hef001_separate_paren_groups",
+  "hef002_truncate_number",
+  "hef003_below_zero",
+  "hef004_mean_absolute_deviation",
+  "hef005_intersperse",
+  "hef006_parse_nested_parens",
+  "hef007_filter_by_substring",
+  "hef008_sum_product",
+  "hef009_rolling_max",
+  "hef011_string_xor",
+  "hef012_longest",
+  "hef013_greatest_common_divisor",
+  "hef014_all_prefixes",
+  "hef015_string_sequence",
+  "hef016_count_distinct_characters",
+  "hef017_parse_music",
+  "hef018_how_many_times",
+  "hef019_sort_numbers",
+  "hef020_find_closest_elements",
+  "hef021_rescale_to_unit",
+  "hef022_filter_integers",
+  "hef023_strlen",
+  "hef024_largest_divisor",
+  "hef025_factorize",
+  "hef026_remove_duplicates",
+  "hef027_flip_case",
+  "hef028_concatenate",
+  "hef029_filter_by_prefix",
+  "hef030_get_positive",
+  "hef031_is_prime",
+  "hef032_find_zero",
+  "hef033_sort_third",
+  "hef034_unique",
+  "hef035_max_element",
+  "hef036_fizz_buzz",
+  "hef037_sort_even",
+  "hef038_decode_cyclic",
+  "hef039_prime_fib",
+  "hef040_triples_sum_to_zero",
+  "hef041_car_race_collision",
+  "hef042_incr_list",
+  "hef043_pairs_sum_to_zero",
+  "hef044_change_base",
+  "hef045_triangle_area",
+  "hef046_fib4",
+  "hef047_median",
+  "hef048_is_palindrome",
+  "hef049_modp",
+  "hef050_decode_shift",
+  "hef051_remove_vowels",
+  "hef052_below_threshold",
+  "hef053_add",
+  "hef054_same_chars",
+  "hef055_fib",
+  "hef056_correct_bracketing",
+  "hef057_monotonic",
+  "hef058_common",
+  "hef059_largest_prime_factor",
+  "hef060_sum_to_n",
+  "hef061_correct_bracketing",
+  "hef062_derivative",
+  "hef063_fibfib",
+  "hef064_vowels_count",
+  "hef065_circular_shift",
+  "hef066_digitSum",
+  "hef067_fruit_distribution",
+  "hef069_search",
+  "hef070_strange_sort_list",
+  "hef071_triangle_area",
+  "hef072_will_it_fly",
+  "hef073_smallest_change",
+  "hef074_total_match",
+  "hef075_is_multiply_prime",
+  "hef077_iscube",
+  "hef079_decimal_to_binary",
+  "hef080_is_happy",
+  "hef082_prime_length",
+  "hef083_starts_one_ends",
+  "hef084_solve",
+  "hef085_add",
+  "hef086_anti_shuffle",
+  "hef087_get_row",
+  "hef088_sort_array",
+  "hef089_encrypt",
+  "hef090_next_smallest",
+  "hef091_is_bored",
+  "hef092_any_int",
+  "hef093_encode",
+  "hef094_skjkasdkd",
+  "hef096_count_up_to",
+  "hef097_multiply",
+  "hef098_count_upper",
+  "hef100_make_a_pile",
+  "hef101_words_string",
+  "hef102_choose_num",
+  "hef103_rounded_avg",
+  "hef104_unique_digits",
+  "hef105_by_length",
+  "hef106_f",
+  "hef107_even_odd_palindrome",
+  "hef108_count_nums",
+  "hef109_move_one_ball",
+  "hef110_exchange",
+  "hef111_histogram",
+  "hef112_reverse_delete",
+  "hef113_odd_count",
+  "hef114_minSubArraySum",
+  "hef115_max_fill",
+  "hef116_sort_array",
+  "hef117_select_words",
+  "hef118_get_closest_vowel",
+  "hef119_match_parens",
+  "hef120_maximum",
+  "hef121_solution",
+  "hef122_add_elements",
+  "hef125_split_words",
+  "hef127_intersection",
+  "hef128_prod_signs",
+  "hef129_minPath",
+  "hef130_tri",
+  "hef131_digits",
+  "hef132_is_nested",
+  "hef133_sum_squares",
+  "hef134_check_if_last_char_is_a_letter",
+  "hef135_can_arrange",
+  "hef136_largest_smallest_integers",
+  "hef137_compare_one",
+  "hef138_is_equal_to_sum_even",
+  "hef139_special_factorial",
+  "hef140_fix_spaces",
+  "hef142_sum_squares",
+  "hef143_words_in_sentence",
+  "hef145_order_by_points",
+  "hef146_specialFilter",
+  "hef147_get_max_triples",
+  "hef149_sorted_list_sum",
+  "hef150_x_or_y",
+  "hef151_double_the_difference",
+  "hef152_compare",
+  "hef153_Strongest_Extension",
+  "hef154_cycpattern_check",
+  "hef155_even_odd_count",
+  "hef157_right_angle_triangle",
+  "hef158_find_max",
+  "hef159_eat",
+  "hef161_solve",
+  "hef162_string_to_md5",
+  "hef163_generate_integers"
+ ],
+ "tabela": [
+  {
+   "tarefa": "hef000_has_close_elements",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 5,
+   "equivalentes": 1,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef001_separate_paren_groups",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 12,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef002_truncate_number",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 1,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef003_below_zero",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 6,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef004_mean_absolute_deviation",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 3,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef005_intersperse",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 3,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef006_parse_nested_parens",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 9,
+   "equivalentes": 1,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef007_filter_by_substring",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 1,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef008_sum_product",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 4,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef009_rolling_max",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 1,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef011_string_xor",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 4,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef012_longest",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 2,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef013_greatest_common_divisor",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 1,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef014_all_prefixes",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 2,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef015_string_sequence",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 3,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef016_count_distinct_characters",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 0,
+   "equivalentes": 0,
+   "aprovada": false
+  },
+  {
+   "tarefa": "hef017_parse_music",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 7,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef018_how_many_times",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 8,
+   "equivalentes": 2,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef019_sort_numbers",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 22,
+   "equivalentes": 3,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef020_find_closest_elements",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 5,
+   "equivalentes": 2,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef021_rescale_to_unit",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 3,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef022_filter_integers",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 0,
+   "equivalentes": 0,
+   "aprovada": false
+  },
+  {
+   "tarefa": "hef023_strlen",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 0,
+   "equivalentes": 0,
+   "aprovada": false
+  },
+  {
+   "tarefa": "hef024_largest_divisor",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 3,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef025_factorize",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 12,
+   "equivalentes": 4,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef026_remove_duplicates",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 2,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef027_flip_case",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 0,
+   "equivalentes": 0,
+   "aprovada": false
+  },
+  {
+   "tarefa": "hef028_concatenate",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 1,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef029_filter_by_prefix",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 0,
+   "equivalentes": 0,
+   "aprovada": false
+  },
+  {
+   "tarefa": "hef030_get_positive",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 2,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef031_is_prime",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 11,
+   "equivalentes": 2,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef032_find_zero",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 13,
+   "equivalentes": 3,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef033_sort_third",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 2,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef034_unique",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 0,
+   "equivalentes": 0,
+   "aprovada": false
+  },
+  {
+   "tarefa": "hef035_max_element",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 2,
+   "equivalentes": 2,
+   "aprovada": false
+  },
+  {
+   "tarefa": "hef036_fizz_buzz",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 14,
+   "equivalentes": 1,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef037_sort_even",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 5,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef038_decode_cyclic",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 16,
+   "equivalentes": 1,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef039_prime_fib",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 25,
+   "equivalentes": 4,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef040_triples_sum_to_zero",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 10,
+   "equivalentes": 3,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef041_car_race_collision",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 2,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef042_incr_list",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 2,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef043_pairs_sum_to_zero",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 7,
+   "equivalentes": 1,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef044_change_base",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 6,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef045_triangle_area",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 2,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef046_fib4",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 18,
+   "equivalentes": 2,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef047_median",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 14,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef048_is_palindrome",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 6,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef049_modp",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 4,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef050_decode_shift",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 18,
+   "equivalentes": 9,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef051_remove_vowels",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 7,
+   "equivalentes": 1,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef052_below_threshold",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 3,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef053_add",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 1,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef054_same_chars",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 1,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef055_fib",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 11,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef056_correct_bracketing",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 12,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef057_monotonic",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 6,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef058_common",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 1,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef059_largest_prime_factor",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 19,
+   "equivalentes": 9,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef060_sum_to_n",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 2,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef061_correct_bracketing",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 12,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef062_derivative",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 2,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef063_fibfib",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 17,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef064_vowels_count",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 12,
+   "equivalentes": 2,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef065_circular_shift",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 5,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef066_digitSum",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 4,
+   "equivalentes": 1,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef067_fruit_distribution",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 2,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef069_search",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 9,
+   "equivalentes": 1,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef070_strange_sort_list",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 3,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef071_triangle_area",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 20,
+   "equivalentes": 2,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef072_will_it_fly",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 13,
+   "equivalentes": 3,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef073_smallest_change",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 9,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef074_total_match",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 5,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef075_is_multiply_prime",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 20,
+   "equivalentes": 4,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef077_iscube",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 6,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef079_decimal_to_binary",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 5,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef080_is_happy",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 19,
+   "equivalentes": 1,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef082_prime_length",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 12,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef083_starts_one_ends",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 9,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef084_solve",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 1,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef085_add",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 6,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef086_anti_shuffle",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 3,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef087_get_row",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 4,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef088_sort_array",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 9,
+   "equivalentes": 1,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef089_encrypt",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 11,
+   "equivalentes": 1,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef090_next_smallest",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 3,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef091_is_bored",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 5,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef092_any_int",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 11,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef093_encode",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 5,
+   "equivalentes": 1,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef094_skjkasdkd",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 16,
+   "equivalentes": 4,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef096_count_up_to",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 7,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef097_multiply",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 5,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef098_count_upper",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 7,
+   "equivalentes": 1,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef100_make_a_pile",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 3,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef101_words_string",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 5,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef102_choose_num",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 10,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef103_rounded_avg",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 10,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef104_unique_digits",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 4,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef105_by_length",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 19,
+   "equivalentes": 4,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef106_f",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 19,
+   "equivalentes": 1,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef107_even_odd_palindrome",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 21,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef108_count_nums",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 11,
+   "equivalentes": 4,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef109_move_one_ball",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 8,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef110_exchange",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 17,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef111_histogram",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 9,
+   "equivalentes": 2,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef112_reverse_delete",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 4,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef113_odd_count",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 17,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef114_minSubArraySum",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 8,
+   "equivalentes": 2,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef115_max_fill",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 2,
+   "equivalentes": 1,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef116_sort_array",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 2,
+   "equivalentes": 1,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef117_select_words",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 11,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef118_get_closest_vowel",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 26,
+   "equivalentes": 5,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef119_match_parens",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 23,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef120_maximum",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 2,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef121_solution",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 9,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef122_add_elements",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 2,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef125_split_words",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 11,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef127_intersection",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 25,
+   "equivalentes": 11,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef128_prod_signs",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 9,
+   "equivalentes": 2,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef129_minPath",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 28,
+   "equivalentes": 3,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef130_tri",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 26,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef131_digits",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 12,
+   "equivalentes": 2,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef132_is_nested",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 13,
+   "equivalentes": 1,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef133_sum_squares",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 4,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef134_check_if_last_char_is_a_letter",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 11,
+   "equivalentes": 2,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef135_can_arrange",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 8,
+   "equivalentes": 2,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef136_largest_smallest_integers",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 4,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef137_compare_one",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 6,
+   "equivalentes": 1,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef138_is_equal_to_sum_even",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 7,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef139_special_factorial",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 7,
+   "equivalentes": 1,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef140_fix_spaces",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 40,
+   "equivalentes": 6,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef142_sum_squares",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 17,
+   "equivalentes": 1,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef143_words_in_sentence",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 15,
+   "equivalentes": 3,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef145_order_by_points",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 9,
+   "equivalentes": 3,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef146_specialFilter",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 15,
+   "equivalentes": 2,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef147_get_max_triples",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 18,
+   "equivalentes": 3,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef149_sorted_list_sum",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 4,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef150_x_or_y",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 6,
+   "equivalentes": 1,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef151_double_the_difference",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 11,
+   "equivalentes": 1,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef152_compare",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 1,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef153_Strongest_Extension",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 13,
+   "equivalentes": 1,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef154_cycpattern_check",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 11,
+   "equivalentes": 4,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef155_even_odd_count",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 10,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef157_right_angle_triangle",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 16,
+   "equivalentes": 4,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef158_find_max",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 1,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef159_eat",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 5,
+   "equivalentes": 1,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef161_solve",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 10,
+   "equivalentes": 1,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef162_string_to_md5",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 1,
+   "equivalentes": 0,
+   "aprovada": true
+  },
+  {
+   "tarefa": "hef163_generate_integers",
+   "ref_ok": true,
+   "defeito_detectado": true,
+   "mutantes": 8,
+   "equivalentes": 2,
+   "aprovada": true
+  }
+ ],
+ "criterio": "gabarito passa na referência e detecta o bug humano; tarefas sem mutante não equivalente entram, mas ficam fora da média de mutation score"
+}

@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "parse_nested_parens",
+  "assinatura": "def parse_nested_parens(paren_string: str) -> List[int]",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/6 (bigcode/humanevalpack, licença MIT); bug humano: variable misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

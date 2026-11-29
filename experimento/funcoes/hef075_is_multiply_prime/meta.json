@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "is_multiply_prime",
+  "assinatura": "def is_multiply_prime(a)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/75 (bigcode/humanevalpack, licença MIT); bug humano: value misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

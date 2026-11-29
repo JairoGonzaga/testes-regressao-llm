@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "prod_signs",
+  "assinatura": "def prod_signs(arr)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/128 (bigcode/humanevalpack, licença MIT); bug humano: excess logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

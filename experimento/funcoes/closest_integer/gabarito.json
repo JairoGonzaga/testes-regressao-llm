@@ -1,0 +1,320 @@
+{
+ "regras": [
+  {
+   "id": "R1",
+   "testavel": true,
+   "resumo": "inteiro mais próximo"
+  },
+  {
+   "id": "R2",
+   "testavel": true,
+   "resumo": "meio: longe do zero"
+  },
+  {
+   "id": "R3",
+   "testavel": true,
+   "resumo": "retorna int"
+  }
+ ],
+ "casos": [
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "15.3"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": 15
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "15.7"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": 16
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "-15.3"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": -15
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "-2.75"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": -3
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "0.2"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": 0
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "-0.4"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": 0
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     "7.49"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": 7
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     "7.51"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": 8
+   }
+  },
+  {
+   "regra": "R2",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     "14.5"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": 15
+   }
+  },
+  {
+   "regra": "R2",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     "-15.5"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": -16
+   }
+  },
+  {
+   "regra": "R2",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     "-14.5"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": -15
+   }
+  },
+  {
+   "regra": "R2",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     "0.5"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": 1
+   }
+  },
+  {
+   "regra": "R2",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     "-0.5"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": -1
+   }
+  },
+  {
+   "regra": "R2",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     "2.50"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": 3
+   }
+  },
+  {
+   "regra": "R2",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     "2.5"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": 3
+   }
+  },
+  {
+   "regra": "R2",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     "4.5"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": 5
+   }
+  },
+  {
+   "regra": "R2",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     "-3.500"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": -4
+   }
+  },
+  {
+   "regra": "R3",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "10"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": 10
+   }
+  },
+  {
+   "regra": "R3",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "0"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": 0
+   }
+  },
+  {
+   "regra": "R3",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "-7"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": -7
+   }
+  },
+  {
+   "regra": "R3",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "3.0"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": 3
+   }
+  },
+  {
+   "regra": "R3",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "100"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": 100
+   }
+  },
+  {
+   "regra": "R3",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     "4"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": 4
+   }
+  }
+ ]
+}

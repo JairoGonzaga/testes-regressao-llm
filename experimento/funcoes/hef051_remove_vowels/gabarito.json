@@ -1,0 +1,103 @@
+{
+ "regras": [
+  {
+   "id": "R1",
+   "testavel": true,
+   "resumo": "docstring"
+  }
+ ],
+ "casos": [
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "ybcd"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "ybcd"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     ""
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": ""
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "abcdef\nghijklm"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "bcdf\nghjklm"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "fedcba"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "fdcb"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "eeeee"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": ""
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "acBAA"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "cB"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "EcBOO"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "cB"
+   }
+  }
+ ],
+ "fronteiras": []
+}

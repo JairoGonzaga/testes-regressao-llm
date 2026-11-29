@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "decimal_to_binary",
+  "assinatura": "def decimal_to_binary(decimal)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/79 (bigcode/humanevalpack, licença MIT); bug humano: missing logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

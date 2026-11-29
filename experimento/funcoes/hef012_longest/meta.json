@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "longest",
+  "assinatura": "def longest(strings: List[str]) -> Optional[str]",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/12 (bigcode/humanevalpack, licença MIT); bug humano: operator misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

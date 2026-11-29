@@ -1,0 +1,14 @@
+{
+ "m001": {
+  "linha": 12,
+  "descricao": ">= → >"
+ },
+ "m002": {
+  "linha": 13,
+  "descricao": "False → True"
+ },
+ "m003": {
+  "linha": 14,
+  "descricao": "True → False"
+ }
+}

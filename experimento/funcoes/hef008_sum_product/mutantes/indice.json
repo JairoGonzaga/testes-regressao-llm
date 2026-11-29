@@ -1,0 +1,18 @@
+{
+ "m001": {
+  "linha": 13,
+  "descricao": "0 → 1"
+ },
+ "m002": {
+  "linha": 14,
+  "descricao": "1 → 2"
+ },
+ "m003": {
+  "linha": 17,
+  "descricao": "+ → -"
+ },
+ "m004": {
+  "linha": 18,
+  "descricao": "* → /"
+ }
+}

@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "digits",
+  "assinatura": "def digits(n)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/131 (bigcode/humanevalpack, licença MIT); bug humano: excess logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

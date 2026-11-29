@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "double_the_difference",
+  "assinatura": "def double_the_difference(lst)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/151 (bigcode/humanevalpack, licença MIT); bug humano: missing logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

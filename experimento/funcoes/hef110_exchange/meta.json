@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "exchange",
+  "assinatura": "def exchange(lst1, lst2)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/110 (bigcode/humanevalpack, licença MIT); bug humano: variable misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

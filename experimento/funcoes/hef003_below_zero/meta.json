@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "below_zero",
+  "assinatura": "def below_zero(operations: List[int]) -> bool",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/3 (bigcode/humanevalpack, licença MIT); bug humano: operator misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

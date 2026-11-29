@@ -1,0 +1,181 @@
+{
+ "regras": [
+  {
+   "id": "R1",
+   "testavel": true,
+   "resumo": "docstring"
+  }
+ ],
+ "casos": [
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "Watashi",
+     [
+      "tEN",
+      "niNE",
+      "eIGHt8OKe"
+     ]
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "Watashi.eIGHt8OKe"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "Boku123",
+     [
+      "nani",
+      "NazeDa",
+      "YEs.WeCaNe",
+      "32145tggg"
+     ]
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "Boku123.YEs.WeCaNe"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "__YESIMHERE",
+     [
+      "t",
+      "eMptY",
+      "nothing",
+      "zeR00",
+      "NuLl__",
+      "123NoooneB321"
+     ]
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "__YESIMHERE.NuLl__"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "K",
+     [
+      "Ta",
+      "TAR",
+      "t234An",
+      "cosSo"
+     ]
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "K.TAR"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "__HAHA",
+     [
+      "Tab",
+      "123",
+      "781345",
+      "-_-"
+     ]
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "__HAHA.123"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "YameRore",
+     [
+      "HhAas",
+      "okIWILL123",
+      "WorkOut",
+      "Fails",
+      "-_-"
+     ]
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "YameRore.okIWILL123"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "finNNalLLly",
+     [
+      "Die",
+      "NowW",
+      "Wow",
+      "WoW"
+     ]
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "finNNalLLly.WoW"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "_",
+     [
+      "Bb",
+      "91245"
+     ]
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "_.Bb"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "Sp",
+     [
+      "671235",
+      "Bb"
+     ]
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "Sp.671235"
+   }
+  }
+ ],
+ "fronteiras": []
+}

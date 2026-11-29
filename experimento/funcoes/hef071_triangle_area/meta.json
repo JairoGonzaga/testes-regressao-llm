@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "triangle_area",
+  "assinatura": "def triangle_area(a, b, c)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/71 (bigcode/humanevalpack, licença MIT); bug humano: missing logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

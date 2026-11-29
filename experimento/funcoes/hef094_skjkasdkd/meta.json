@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "skjkasdkd",
+  "assinatura": "def skjkasdkd(lst)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/94 (bigcode/humanevalpack, licença MIT); bug humano: operator misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

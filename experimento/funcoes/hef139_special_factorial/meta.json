@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "special_factorial",
+  "assinatura": "def special_factorial(n)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/139 (bigcode/humanevalpack, licença MIT); bug humano: excess logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

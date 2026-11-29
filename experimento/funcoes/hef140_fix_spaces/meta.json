@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "fix_spaces",
+  "assinatura": "def fix_spaces(text)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/140 (bigcode/humanevalpack, licença MIT); bug humano: excess logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

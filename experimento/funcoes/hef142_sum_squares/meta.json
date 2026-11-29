@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "sum_squares",
+  "assinatura": "def sum_squares(lst)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/142 (bigcode/humanevalpack, licença MIT); bug humano: missing logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

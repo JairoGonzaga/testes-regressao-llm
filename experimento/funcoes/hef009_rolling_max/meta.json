@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "rolling_max",
+  "assinatura": "def rolling_max(numbers: List[int]) -> List[int]",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/9 (bigcode/humanevalpack, licença MIT); bug humano: variable misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

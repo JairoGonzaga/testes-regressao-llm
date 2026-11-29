@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "find_zero",
+  "assinatura": "def find_zero(xs: list)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/32 (bigcode/humanevalpack, licença MIT); bug humano: variable misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

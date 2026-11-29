@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "total_match",
+  "assinatura": "def total_match(lst1, lst2)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/74 (bigcode/humanevalpack, licença MIT); bug humano: variable misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

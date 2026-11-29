@@ -1,0 +1,117 @@
+{
+ "regras": [
+  {
+   "id": "R1",
+   "testavel": true,
+   "resumo": "docstring"
+  }
+ ],
+ "casos": [
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "Hi, my name is John"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": [
+     "Hi",
+     "my",
+     "name",
+     "is",
+     "John"
+    ]
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "One, two, three, four, five, six"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": [
+     "One",
+     "two",
+     "three",
+     "four",
+     "five",
+     "six"
+    ]
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "Hi, my name"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": [
+     "Hi",
+     "my",
+     "name"
+    ]
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "One,, two, three, four, five, six,"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": [
+     "One",
+     "two",
+     "three",
+     "four",
+     "five",
+     "six"
+    ]
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "ahmed     , gamal"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": [
+     "ahmed",
+     "gamal"
+    ]
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     ""
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": []
+   }
+  }
+ ],
+ "fronteiras": []
+}

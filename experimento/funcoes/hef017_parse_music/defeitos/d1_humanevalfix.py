@@ -1,0 +1,7 @@
+# DEFEITO HUMANO (HumanEvalFix Python/17, bug_type: value misuse)
+from typing import List
+
+
+def parse_music(music_string: str) -> List[int]:
+    note_map = {'o': 3, 'o|': 2, '.|': 1}
+    return [note_map[x] for x in music_string.split(' ') if x]

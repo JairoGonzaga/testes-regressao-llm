@@ -1,0 +1,11 @@
+# geração (API da Anthropic)
+anthropic>=0.40
+# avaliação dos testes gerados
+pytest>=8.0
+pytest-cov>=5.0
+# análise
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
+# opcional: provedor "openai" em experimento/nucleo/llm.py
+# openai>=1.40

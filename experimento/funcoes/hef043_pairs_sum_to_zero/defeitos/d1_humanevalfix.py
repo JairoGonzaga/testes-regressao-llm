@@ -1,0 +1,7 @@
+# DEFEITO HUMANO (HumanEvalFix Python/43, bug_type: value misuse)
+def pairs_sum_to_zero(l):
+    for i, l1 in enumerate(l):
+        for j in range(i, len(l)):
+            if l1 + l[j] == 0:
+                return True
+    return False

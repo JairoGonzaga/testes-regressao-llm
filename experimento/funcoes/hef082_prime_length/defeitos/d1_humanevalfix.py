@@ -1,0 +1,9 @@
+# DEFEITO HUMANO (HumanEvalFix Python/82, bug_type: value misuse)
+def prime_length(string):
+    l = len(string)
+    if l == 0 or l == 1:
+        return False
+    for i in range(3, l):
+        if l % i == 0:
+            return False
+    return True

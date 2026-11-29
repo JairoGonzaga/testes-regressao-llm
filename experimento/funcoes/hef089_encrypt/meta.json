@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "encrypt",
+  "assinatura": "def encrypt(s)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/89 (bigcode/humanevalpack, licença MIT); bug humano: value misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

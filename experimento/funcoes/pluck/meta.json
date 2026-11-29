@@ -1,0 +1,7 @@
+{
+  "nome_funcao": "pluck",
+  "assinatura": "def pluck(arr) -> list",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/68 (bigcode/humanevalpack, licença MIT); bug humano: variable misuse",
+  "piloto": false
+}

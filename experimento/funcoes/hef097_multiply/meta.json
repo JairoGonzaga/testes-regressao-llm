@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "multiply",
+  "assinatura": "def multiply(a, b)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/97 (bigcode/humanevalpack, licença MIT); bug humano: excess logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "prime_fib",
+  "assinatura": "def prime_fib(n: int)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/39 (bigcode/humanevalpack, licença MIT); bug humano: value misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "largest_prime_factor",
+  "assinatura": "def largest_prime_factor(n: int)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/59 (bigcode/humanevalpack, licença MIT); bug humano: variable misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

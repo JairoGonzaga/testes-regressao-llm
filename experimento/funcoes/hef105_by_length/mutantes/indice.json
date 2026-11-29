@@ -1,0 +1,78 @@
+{
+ "m001": {
+  "linha": 26,
+  "descricao": "1 → 2"
+ },
+ "m002": {
+  "linha": 27,
+  "descricao": "2 → 3"
+ },
+ "m003": {
+  "linha": 28,
+  "descricao": "3 → 4"
+ },
+ "m004": {
+  "linha": 29,
+  "descricao": "4 → 5"
+ },
+ "m005": {
+  "linha": 30,
+  "descricao": "5 → 6"
+ },
+ "m006": {
+  "linha": 31,
+  "descricao": "6 → 7"
+ },
+ "m007": {
+  "linha": 32,
+  "descricao": "7 → 8"
+ },
+ "m008": {
+  "linha": 33,
+  "descricao": "8 → 9"
+ },
+ "m009": {
+  "linha": 34,
+  "descricao": "9 → 10"
+ },
+ "m010": {
+  "linha": 26,
+  "descricao": "'One' → 'XXOneXX'"
+ },
+ "m011": {
+  "linha": 27,
+  "descricao": "'Two' → 'XXTwoXX'"
+ },
+ "m012": {
+  "linha": 28,
+  "descricao": "'Three' → 'XXThreeXX'"
+ },
+ "m013": {
+  "linha": 29,
+  "descricao": "'Four' → 'XXFourXX'"
+ },
+ "m014": {
+  "linha": 30,
+  "descricao": "'Five' → 'XXFiveXX'"
+ },
+ "m015": {
+  "linha": 31,
+  "descricao": "'Six' → 'XXSixXX'"
+ },
+ "m016": {
+  "linha": 32,
+  "descricao": "'Seven' → 'XXSevenXX'"
+ },
+ "m017": {
+  "linha": 33,
+  "descricao": "'Eight' → 'XXEightXX'"
+ },
+ "m018": {
+  "linha": 34,
+  "descricao": "'Nine' → 'XXNineXX'"
+ },
+ "m019": {
+  "linha": 36,
+  "descricao": "True → False"
+ }
+}

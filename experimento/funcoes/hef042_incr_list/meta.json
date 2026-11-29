@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "incr_list",
+  "assinatura": "def incr_list(l: list)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/42 (bigcode/humanevalpack, licença MIT); bug humano: value misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

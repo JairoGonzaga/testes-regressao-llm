@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "select_words",
+  "assinatura": "def select_words(s, n)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/117 (bigcode/humanevalpack, licença MIT); bug humano: operator misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

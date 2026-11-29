@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "solution",
+  "assinatura": "def solution(lst)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/121 (bigcode/humanevalpack, licença MIT); bug humano: value misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

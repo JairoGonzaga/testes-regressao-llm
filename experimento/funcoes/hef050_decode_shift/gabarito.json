@@ -1,0 +1,402 @@
+{
+ "regras": [
+  {
+   "id": "R1",
+   "testavel": true,
+   "resumo": "docstring"
+  }
+ ],
+ "casos": [
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "xzlbdhynylpurte"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "sugwyctitgkpmoz"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "eunhbjuwmqxxwrmoxnxe"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "zpicweprhlssrmhjsisz"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "vtbqpjbwestzyqkosse"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "qowlkewrznoutlfjnnz"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "epvgwimjspndeduz"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "zkqbrdhenkiyzypu"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "bdkbsaxxrroiygcsghy"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "wyfwnvssmmjdtbxnbct"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "gqaxptamyjumsrnixsc"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "blvskovhtephnmidsnx"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "joslyjbbudtsrxevsg"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "ejngtewwpyonmszqnb"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "wkkhrnccypgawvwzee"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "rffcmixxtkbvrqruzz"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "ktcucsvbinlnihz"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "foxpxnqwdigidcu"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "mezmnyguatyqrusy"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "hzuhitbpvotlmpnt"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "blojjxxptkso"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "wgjeesskofnj"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "tnjxkusufoniwub"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "oiesfpnpajidrpw"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "sscqfgokjryxvrdzkmg"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "nnxlabjfemtsqmyufhb"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "gfjgijpzzkqghs"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "baebdekuuflbcn"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "ftkbuzvkagglnkyx"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "aofwpuqfvbbgifts"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "fggcjtroltguezfumbz"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "abbxeomjgobpzuaphwu"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "qqqxspiictmntq"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "lllsnkddxohiol"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "rlxysxugpu"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "mgstnspbkp"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "sbsorkaabeyotczztf"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "nwnjmfvvwztjoxuuoa"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "ghxmeqambgerws"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "bcshzlvhwbzmrn"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "wokcoijsupycovuoej"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "rjfxjdenpktxjqpjze"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "ujecdjwfupvezjmjk"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "pezxyerapkqzuehef"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "ridfskvemlcqbr"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "mdyanfqzhgxlwm"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "zmgwewzysgcikrq"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "uhbrzrutnbxdfml"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "pfqymhfaolvrkfgx"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "kalthcavjgqmfabs"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "xjuxtojdbcqjewbovc"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "sepsojeywxlezrwjqx"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "spqdvhmyxrysfd"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "nklyqchtsmtnay"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "qlngsnsciazfx"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "lgibninxdvuas"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "bnkvgmtquxlv"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "wifqbholpsgq"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "xpnwufeaupczpxpecn"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "skirpazvpkxukskzxi"
+   }
+  }
+ ],
+ "fronteiras": []
+}

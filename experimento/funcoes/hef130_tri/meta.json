@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "tri",
+  "assinatura": "def tri(n)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/130 (bigcode/humanevalpack, licença MIT); bug humano: excess logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

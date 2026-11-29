@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "fib4",
+  "assinatura": "def fib4(n: int)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/46 (bigcode/humanevalpack, licença MIT); bug humano: value misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "is_prime",
+  "assinatura": "def is_prime(n)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/31 (bigcode/humanevalpack, licença MIT); bug humano: value misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

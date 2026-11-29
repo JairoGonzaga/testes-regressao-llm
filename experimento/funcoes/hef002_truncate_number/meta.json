@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "truncate_number",
+  "assinatura": "def truncate_number(number: float) -> float",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/2 (bigcode/humanevalpack, licença MIT); bug humano: excess logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

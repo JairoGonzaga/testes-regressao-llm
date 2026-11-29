@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "count_distinct_characters",
+  "assinatura": "def count_distinct_characters(string: str) -> int",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/16 (bigcode/humanevalpack, licença MIT); bug humano: missing logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

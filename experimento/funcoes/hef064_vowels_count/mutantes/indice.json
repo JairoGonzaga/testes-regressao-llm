@@ -1,0 +1,50 @@
+{
+ "m001": {
+  "linha": 3,
+  "descricao": "'\\nAdd more test cases.\\n' → 'XX\\nAdd more test cases.\\nXX'"
+ },
+ "m002": {
+  "linha": 19,
+  "descricao": "'aeiouAEIOU' → 'XXaeiouAEIOUXX'"
+ },
+ "m003": {
+  "linha": 20,
+  "descricao": "in → not in"
+ },
+ "m004": {
+  "linha": 21,
+  "descricao": "1 → 2"
+ },
+ "m005": {
+  "linha": 21,
+  "descricao": "'y' → 'XXyXX'"
+ },
+ "m006": {
+  "linha": 21,
+  "descricao": "== → !="
+ },
+ "m007": {
+  "linha": 21,
+  "descricao": "1 → 2"
+ },
+ "m008": {
+  "linha": 21,
+  "descricao": "'Y' → 'XXYXX'"
+ },
+ "m009": {
+  "linha": 21,
+  "descricao": "== → !="
+ },
+ "m010": {
+  "linha": 21,
+  "descricao": "or → and"
+ },
+ "m011": {
+  "linha": 22,
+  "descricao": "1 → 2"
+ },
+ "m012": {
+  "linha": 22,
+  "descricao": "+ → -"
+ }
+}

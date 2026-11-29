@@ -1,0 +1,50 @@
+{
+ "m001": {
+  "linha": 5,
+  "descricao": "0 → 1"
+ },
+ "m002": {
+  "linha": 7,
+  "descricao": "1 → 2"
+ },
+ "m003": {
+  "linha": 7,
+  "descricao": "+ → -"
+ },
+ "m004": {
+  "linha": 8,
+  "descricao": "2 → 3"
+ },
+ "m005": {
+  "linha": 8,
+  "descricao": "> → >="
+ },
+ "m006": {
+  "linha": 9,
+  "descricao": "False → True"
+ },
+ "m007": {
+  "linha": 10,
+  "descricao": "1 → 2"
+ },
+ "m008": {
+  "linha": 10,
+  "descricao": "- → +"
+ },
+ "m009": {
+  "linha": 10,
+  "descricao": "<= → <"
+ },
+ "m010": {
+  "linha": 10,
+  "descricao": "1 → 2"
+ },
+ "m011": {
+  "linha": 11,
+  "descricao": "True → False"
+ },
+ "m012": {
+  "linha": 13,
+  "descricao": "False → True"
+ }
+}

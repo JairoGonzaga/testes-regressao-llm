@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "find_max",
+  "assinatura": "def find_max(words)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/158 (bigcode/humanevalpack, licença MIT); bug humano: missing logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

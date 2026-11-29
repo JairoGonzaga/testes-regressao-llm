@@ -1,0 +1,102 @@
+{
+ "m001": {
+  "linha": 7,
+  "descricao": "== → !="
+ },
+ "m002": {
+  "linha": 8,
+  "descricao": "'A+' → 'XXA+XX'"
+ },
+ "m003": {
+  "linha": 9,
+  "descricao": "> → >="
+ },
+ "m004": {
+  "linha": 10,
+  "descricao": "'A' → 'XXAXX'"
+ },
+ "m005": {
+  "linha": 11,
+  "descricao": "> → >="
+ },
+ "m006": {
+  "linha": 12,
+  "descricao": "'A-' → 'XXA-XX'"
+ },
+ "m007": {
+  "linha": 13,
+  "descricao": "> → >="
+ },
+ "m008": {
+  "linha": 14,
+  "descricao": "'B+' → 'XXB+XX'"
+ },
+ "m009": {
+  "linha": 15,
+  "descricao": "> → >="
+ },
+ "m010": {
+  "linha": 16,
+  "descricao": "'B' → 'XXBXX'"
+ },
+ "m011": {
+  "linha": 17,
+  "descricao": "> → >="
+ },
+ "m012": {
+  "linha": 18,
+  "descricao": "'B-' → 'XXB-XX'"
+ },
+ "m013": {
+  "linha": 19,
+  "descricao": "> → >="
+ },
+ "m014": {
+  "linha": 20,
+  "descricao": "'C+' → 'XXC+XX'"
+ },
+ "m015": {
+  "linha": 21,
+  "descricao": "> → >="
+ },
+ "m016": {
+  "linha": 22,
+  "descricao": "'C' → 'XXCXX'"
+ },
+ "m017": {
+  "linha": 23,
+  "descricao": "> → >="
+ },
+ "m018": {
+  "linha": 24,
+  "descricao": "'C-' → 'XXC-XX'"
+ },
+ "m019": {
+  "linha": 25,
+  "descricao": "> → >="
+ },
+ "m020": {
+  "linha": 26,
+  "descricao": "'D+' → 'XXD+XX'"
+ },
+ "m021": {
+  "linha": 27,
+  "descricao": "> → >="
+ },
+ "m022": {
+  "linha": 28,
+  "descricao": "'D' → 'XXDXX'"
+ },
+ "m023": {
+  "linha": 29,
+  "descricao": "> → >="
+ },
+ "m024": {
+  "linha": 30,
+  "descricao": "'D-' → 'XXD-XX'"
+ },
+ "m025": {
+  "linha": 32,
+  "descricao": "'E' → 'XXEXX'"
+ }
+}

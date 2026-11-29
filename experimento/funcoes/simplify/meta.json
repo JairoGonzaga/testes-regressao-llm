@@ -1,0 +1,7 @@
+{
+  "nome_funcao": "simplify",
+  "assinatura": "def simplify(x, n) -> bool",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/144 (bigcode/humanevalpack, licença MIT); bug humano: excess logic",
+  "piloto": false
+}

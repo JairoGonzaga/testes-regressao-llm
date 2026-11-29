@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "filter_integers",
+  "assinatura": "def filter_integers(values: List[Any]) -> List[int]",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/22 (bigcode/humanevalpack, licença MIT); bug humano: variable misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

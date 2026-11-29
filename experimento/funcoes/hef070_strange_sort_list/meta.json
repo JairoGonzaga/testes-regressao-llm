@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "strange_sort_list",
+  "assinatura": "def strange_sort_list(lst)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/70 (bigcode/humanevalpack, licença MIT); bug humano: operator misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

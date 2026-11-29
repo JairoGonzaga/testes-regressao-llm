@@ -1,0 +1,299 @@
+{
+ "regras": [
+  {
+   "id": "R1",
+   "testavel": true,
+   "resumo": "um conceito por GPA"
+  },
+  {
+   "id": "R2",
+   "testavel": true,
+   "resumo": "4.0 = A+"
+  },
+  {
+   "id": "R3",
+   "testavel": true,
+   "resumo": "faixas com limite exclusivo"
+  },
+  {
+   "id": "R4",
+   "testavel": true,
+   "resumo": "0.0 = E"
+  }
+ ],
+ "casos": [
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     [
+      4.0,
+      3,
+      1.7,
+      2,
+      3.5
+     ]
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": [
+     "A+",
+     "B",
+     "C-",
+     "C",
+     "A-"
+    ]
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     []
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": []
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     [
+      1,
+      0.3,
+      1.5,
+      2.8,
+      3.3
+     ]
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": [
+     "D",
+     "D-",
+     "C-",
+     "B",
+     "B+"
+    ]
+   }
+  },
+  {
+   "regra": "R2",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     [
+      4.0
+     ]
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": [
+     "A+"
+    ]
+   }
+  },
+  {
+   "regra": "R2",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     [
+      4
+     ]
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": [
+     "A+"
+    ]
+   }
+  },
+  {
+   "regra": "R3",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     [
+      1.2
+     ]
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": [
+     "D+"
+    ]
+   }
+  },
+  {
+   "regra": "R3",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     [
+      0.5
+     ]
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": [
+     "D-"
+    ]
+   }
+  },
+  {
+   "regra": "R3",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     [
+      3.9
+     ]
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": [
+     "A"
+    ]
+   }
+  },
+  {
+   "regra": "R3",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     [
+      3.7,
+      3.3,
+      3.0,
+      2.7,
+      2.3,
+      2.0,
+      1.7,
+      1.3,
+      1.0,
+      0.7
+     ]
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": [
+     "A-",
+     "B+",
+     "B",
+     "B-",
+     "C+",
+     "C",
+     "C-",
+     "D+",
+     "D",
+     "D-"
+    ]
+   }
+  },
+  {
+   "regra": "R3",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     [
+      3.8,
+      3.4,
+      3.1,
+      2.8,
+      2.4,
+      2.1,
+      1.8,
+      1.4,
+      1.1,
+      0.8,
+      0.1
+     ]
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": [
+     "A",
+     "A-",
+     "B+",
+     "B",
+     "B-",
+     "C+",
+     "C",
+     "C-",
+     "D+",
+     "D",
+     "D-"
+    ]
+   }
+  },
+  {
+   "regra": "R3",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     [
+      3.99
+     ]
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": [
+     "A"
+    ]
+   }
+  },
+  {
+   "regra": "R4",
+   "tipo": "fronteira",
+   "entrada": {
+    "args": [
+     [
+      0.0
+     ]
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": [
+     "E"
+    ]
+   }
+  },
+  {
+   "regra": "R4",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     [
+      0,
+      0.7
+     ]
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": [
+     "E",
+     "D-"
+    ]
+   }
+  }
+ ]
+}

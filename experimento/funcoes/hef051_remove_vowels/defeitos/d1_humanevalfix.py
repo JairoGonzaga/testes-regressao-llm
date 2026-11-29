@@ -1,0 +1,3 @@
+# DEFEITO HUMANO (HumanEvalFix Python/51, bug_type: excess logic)
+def remove_vowels(text):
+    return "".join([s for s in text if s.lower() not in ["a", "e", "i", "o", "u", "w", "y"]])

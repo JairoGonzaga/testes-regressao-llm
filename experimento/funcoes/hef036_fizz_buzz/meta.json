@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "fizz_buzz",
+  "assinatura": "def fizz_buzz(n: int)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/36 (bigcode/humanevalpack, licença MIT); bug humano: operator misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

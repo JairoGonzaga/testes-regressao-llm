@@ -1,0 +1,7 @@
+{
+  "nome_funcao": "file_name_check",
+  "assinatura": "def file_name_check(file_name) -> str",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/141 (bigcode/humanevalpack, licença MIT); bug humano: missing logic",
+  "piloto": false
+}

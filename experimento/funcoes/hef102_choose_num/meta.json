@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "choose_num",
+  "assinatura": "def choose_num(x, y)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/102 (bigcode/humanevalpack, licença MIT); bug humano: variable misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "order_by_points",
+  "assinatura": "def order_by_points(nums)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/145 (bigcode/humanevalpack, licença MIT); bug humano: excess logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

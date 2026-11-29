@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "is_palindrome",
+  "assinatura": "def is_palindrome(text: str)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/48 (bigcode/humanevalpack, licença MIT); bug humano: value misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

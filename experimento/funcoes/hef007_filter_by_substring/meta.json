@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "filter_by_substring",
+  "assinatura": "def filter_by_substring(strings: List[str], substring: str) -> List[str]",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/7 (bigcode/humanevalpack, licença MIT); bug humano: variable misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

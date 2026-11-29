@@ -1,0 +1,30 @@
+{
+ "m001": {
+  "linha": 20,
+  "descricao": "'' → 'XXXX'"
+ },
+ "m002": {
+  "linha": 20,
+  "descricao": "'a' → 'XXaXX'"
+ },
+ "m003": {
+  "linha": 20,
+  "descricao": "'e' → 'XXeXX'"
+ },
+ "m004": {
+  "linha": 20,
+  "descricao": "'i' → 'XXiXX'"
+ },
+ "m005": {
+  "linha": 20,
+  "descricao": "'o' → 'XXoXX'"
+ },
+ "m006": {
+  "linha": 20,
+  "descricao": "'u' → 'XXuXX'"
+ },
+ "m007": {
+  "linha": 20,
+  "descricao": "not in → in"
+ }
+}

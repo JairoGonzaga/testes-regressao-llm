@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "prime_length",
+  "assinatura": "def prime_length(string)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/82 (bigcode/humanevalpack, licença MIT); bug humano: value misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

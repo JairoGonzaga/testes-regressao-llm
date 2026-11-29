@@ -1,0 +1,30 @@
+{
+ "m001": {
+  "linha": 10,
+  "descricao": "2 → 3"
+ },
+ "m002": {
+  "linha": 10,
+  "descricao": "% → //"
+ },
+ "m003": {
+  "linha": 10,
+  "descricao": "0 → 1"
+ },
+ "m004": {
+  "linha": 10,
+  "descricao": "== → !="
+ },
+ "m005": {
+  "linha": 10,
+  "descricao": "8 → 9"
+ },
+ "m006": {
+  "linha": 10,
+  "descricao": ">= → >"
+ },
+ "m007": {
+  "linha": 10,
+  "descricao": "and → or"
+ }
+}

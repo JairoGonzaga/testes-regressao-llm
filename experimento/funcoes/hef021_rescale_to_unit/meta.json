@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "rescale_to_unit",
+  "assinatura": "def rescale_to_unit(numbers: List[float]) -> List[float]",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/21 (bigcode/humanevalpack, licença MIT); bug humano: operator misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

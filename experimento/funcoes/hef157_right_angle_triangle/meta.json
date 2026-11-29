@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "right_angle_triangle",
+  "assinatura": "def right_angle_triangle(a, b, c)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/157 (bigcode/humanevalpack, licença MIT); bug humano: missing logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

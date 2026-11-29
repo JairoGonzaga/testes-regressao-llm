@@ -1,0 +1,34 @@
+{
+ "m001": {
+  "linha": 13,
+  "descricao": "2 → 3"
+ },
+ "m002": {
+  "linha": 14,
+  "descricao": "8 → 9"
+ },
+ "m003": {
+  "linha": 16,
+  "descricao": "1 → 2"
+ },
+ "m004": {
+  "linha": 16,
+  "descricao": "+ → -"
+ },
+ "m005": {
+  "linha": 16,
+  "descricao": "2 → 3"
+ },
+ "m006": {
+  "linha": 16,
+  "descricao": "% → //"
+ },
+ "m007": {
+  "linha": 16,
+  "descricao": "0 → 1"
+ },
+ "m008": {
+  "linha": 16,
+  "descricao": "== → !="
+ }
+}

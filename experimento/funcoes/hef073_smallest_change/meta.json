@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "smallest_change",
+  "assinatura": "def smallest_change(arr)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/73 (bigcode/humanevalpack, licença MIT); bug humano: variable misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

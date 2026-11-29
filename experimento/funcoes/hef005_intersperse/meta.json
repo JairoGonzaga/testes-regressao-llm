@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "intersperse",
+  "assinatura": "def intersperse(numbers: List[int], delimeter: int) -> List[int]",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/5 (bigcode/humanevalpack, licença MIT); bug humano: missing logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

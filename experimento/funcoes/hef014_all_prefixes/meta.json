@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "all_prefixes",
+  "assinatura": "def all_prefixes(string: str) -> List[str]",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/14 (bigcode/humanevalpack, licença MIT); bug humano: excess logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

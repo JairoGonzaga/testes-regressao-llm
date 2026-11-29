@@ -1,0 +1,22 @@
+{
+ "m001": {
+  "linha": 16,
+  "descricao": "'[.?!]\\\\s*' → 'XX[.?!]\\\\s*XX'"
+ },
+ "m002": {
+  "linha": 17,
+  "descricao": "0 → 1"
+ },
+ "m003": {
+  "linha": 17,
+  "descricao": "2 → 3"
+ },
+ "m004": {
+  "linha": 17,
+  "descricao": "'I ' → 'XXI XX'"
+ },
+ "m005": {
+  "linha": 17,
+  "descricao": "== → !="
+ }
+}

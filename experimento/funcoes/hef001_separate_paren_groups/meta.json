@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "separate_paren_groups",
+  "assinatura": "def separate_paren_groups(paren_string: str) -> List[str]",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/1 (bigcode/humanevalpack, licença MIT); bug humano: operator misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

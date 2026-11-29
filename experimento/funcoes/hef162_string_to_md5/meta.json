@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "string_to_md5",
+  "assinatura": "def string_to_md5(text)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/162 (bigcode/humanevalpack, licença MIT); bug humano: function misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

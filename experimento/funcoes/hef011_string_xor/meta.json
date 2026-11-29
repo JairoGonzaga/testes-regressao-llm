@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "string_xor",
+  "assinatura": "def string_xor(a: str, b: str) -> str",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/11 (bigcode/humanevalpack, licença MIT); bug humano: value misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

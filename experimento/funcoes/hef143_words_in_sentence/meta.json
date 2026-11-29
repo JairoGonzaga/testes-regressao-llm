@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "words_in_sentence",
+  "assinatura": "def words_in_sentence(sentence)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/143 (bigcode/humanevalpack, licença MIT); bug humano: missing logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

@@ -1,0 +1,5 @@
+# Mutantes que o gabarito NÃO mata. Inspecione cada um: se for equivalente
+# (comportamento idêntico ao original para qualquer entrada dentro das regras),
+# copie o nome para equivalentes.txt.
+m001   linha 3 da referência: '\nAdd more test cases.\n' → 'XX\nAdd more test cases.\nXX'
+m002   linha 19 da referência: 'aeiouAEIOU' → 'XXaeiouAEIOUXX'

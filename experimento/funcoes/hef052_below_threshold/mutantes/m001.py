@@ -1,0 +1,14 @@
+# MUTANTE m001 — linha 12 da referência: >= → >
+"""Referência: canonical_solution de HumanEvalFix Python/52 (licença MIT)."""
+
+def below_threshold(l: list, t: int):
+    """Return True if all numbers in the list l are below threshold t.
+    >>> below_threshold([1, 2, 4, 10], 100)
+    True
+    >>> below_threshold([1, 20, 4, 10], 5)
+    False
+    """
+    for e in l:
+        if e > t:
+            return False
+    return True

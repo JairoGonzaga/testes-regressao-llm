@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "vowels_count",
+  "assinatura": "def vowels_count(s)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/64 (bigcode/humanevalpack, licença MIT); bug humano: missing logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "x_or_y",
+  "assinatura": "def x_or_y(n, x, y)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/150 (bigcode/humanevalpack, licença MIT); bug humano: excess logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

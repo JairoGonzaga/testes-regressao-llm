@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "anti_shuffle",
+  "assinatura": "def anti_shuffle(s)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/86 (bigcode/humanevalpack, licença MIT); bug humano: missing logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "make_a_pile",
+  "assinatura": "def make_a_pile(n)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/100 (bigcode/humanevalpack, licença MIT); bug humano: excess logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

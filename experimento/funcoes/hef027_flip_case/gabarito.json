@@ -1,0 +1,51 @@
+{
+ "regras": [
+  {
+   "id": "R1",
+   "testavel": true,
+   "resumo": "docstring"
+  }
+ ],
+ "casos": [
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "Hello!"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "hELLO!"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     "These violent delights have violent ends"
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "tHESE VIOLENT DELIGHTS HAVE VIOLENT ENDS"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     ""
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": ""
+   }
+  }
+ ],
+ "fronteiras": []
+}

@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "is_bored",
+  "assinatura": "def is_bored(S)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/91 (bigcode/humanevalpack, licença MIT); bug humano: value misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

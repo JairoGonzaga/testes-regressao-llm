@@ -1,0 +1,38 @@
+{
+ "m001": {
+  "linha": 15,
+  "descricao": "'/' → 'XX/XX'"
+ },
+ "m002": {
+  "linha": 16,
+  "descricao": "'/' → 'XX/XX'"
+ },
+ "m003": {
+  "linha": 17,
+  "descricao": "* → /"
+ },
+ "m004": {
+  "linha": 18,
+  "descricao": "* → /"
+ },
+ "m005": {
+  "linha": 19,
+  "descricao": "/ → *"
+ },
+ "m006": {
+  "linha": 19,
+  "descricao": "/ → *"
+ },
+ "m007": {
+  "linha": 19,
+  "descricao": "== → !="
+ },
+ "m008": {
+  "linha": 20,
+  "descricao": "True → False"
+ },
+ "m009": {
+  "linha": 21,
+  "descricao": "False → True"
+ }
+}

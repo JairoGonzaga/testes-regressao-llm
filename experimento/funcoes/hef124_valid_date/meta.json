@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "valid_date",
+  "assinatura": "def valid_date(date)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/124 (bigcode/humanevalpack, licença MIT); bug humano: variable misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

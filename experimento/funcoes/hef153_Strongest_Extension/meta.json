@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "Strongest_Extension",
+  "assinatura": "def Strongest_Extension(class_name, extensions)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/153 (bigcode/humanevalpack, licença MIT); bug humano: missing logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

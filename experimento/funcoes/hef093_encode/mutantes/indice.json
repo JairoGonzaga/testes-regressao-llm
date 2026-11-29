@@ -1,0 +1,22 @@
+{
+ "m001": {
+  "linha": 17,
+  "descricao": "'aeiouAEIOU' → 'XXaeiouAEIOUXX'"
+ },
+ "m002": {
+  "linha": 18,
+  "descricao": "2 → 3"
+ },
+ "m003": {
+  "linha": 18,
+  "descricao": "+ → -"
+ },
+ "m004": {
+  "linha": 20,
+  "descricao": "'' → 'XXXX'"
+ },
+ "m005": {
+  "linha": 20,
+  "descricao": "in → not in"
+ }
+}

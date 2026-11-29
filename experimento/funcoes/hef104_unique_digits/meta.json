@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "unique_digits",
+  "assinatura": "def unique_digits(x)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/104 (bigcode/humanevalpack, licença MIT); bug humano: excess logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

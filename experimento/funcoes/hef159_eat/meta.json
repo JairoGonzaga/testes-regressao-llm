@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "eat",
+  "assinatura": "def eat(number, need, remaining)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/159 (bigcode/humanevalpack, licença MIT); bug humano: excess logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "solve",
+  "assinatura": "def solve(N)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/84 (bigcode/humanevalpack, licença MIT); bug humano: operator misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

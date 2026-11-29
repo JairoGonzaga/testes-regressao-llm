@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "digitSum",
+  "assinatura": "def digitSum(s)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/66 (bigcode/humanevalpack, licença MIT); bug humano: function misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

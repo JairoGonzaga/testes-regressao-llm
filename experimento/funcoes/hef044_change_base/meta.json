@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "change_base",
+  "assinatura": "def change_base(x: int, base: int)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/44 (bigcode/humanevalpack, licença MIT); bug humano: operator misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

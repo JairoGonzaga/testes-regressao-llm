@@ -1,0 +1,156 @@
+{
+ "regras": [
+  {
+   "id": "R1",
+   "testavel": true,
+   "resumo": "docstring"
+  }
+ ],
+ "casos": [
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     {
+      "$expr": "(-1, 1)"
+     },
+     {
+      "$expr": "(0, 4)"
+     }
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "NO"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     {
+      "$expr": "(1, 2)"
+     },
+     {
+      "$expr": "(1, 2)"
+     }
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "NO"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     {
+      "$expr": "(1, 2)"
+     },
+     {
+      "$expr": "(2, 3)"
+     }
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "NO"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     {
+      "$expr": "(-3, -1)"
+     },
+     {
+      "$expr": "(-5, 5)"
+     }
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "YES"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     {
+      "$expr": "(-2, 2)"
+     },
+     {
+      "$expr": "(-4, 0)"
+     }
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "YES"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     {
+      "$expr": "(-11, 2)"
+     },
+     {
+      "$expr": "(-1, -1)"
+     }
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "NO"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     {
+      "$expr": "(1, 2)"
+     },
+     {
+      "$expr": "(3, 5)"
+     }
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "NO"
+   }
+  },
+  {
+   "regra": "R1",
+   "tipo": "normal",
+   "entrada": {
+    "args": [
+     {
+      "$expr": "(-2, -2)"
+     },
+     {
+      "$expr": "(-3, -2)"
+     }
+    ],
+    "kwargs": {}
+   },
+   "esperado": {
+    "retorno": "NO"
+   }
+  }
+ ],
+ "fronteiras": []
+}

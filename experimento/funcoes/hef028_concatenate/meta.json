@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "concatenate",
+  "assinatura": "def concatenate(strings: List[str]) -> str",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/28 (bigcode/humanevalpack, licença MIT); bug humano: excess logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

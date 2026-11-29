@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "sum_product",
+  "assinatura": "def sum_product(numbers: List[int]) -> Tuple[int, int]",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/8 (bigcode/humanevalpack, licença MIT); bug humano: value misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

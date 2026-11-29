@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "hex_key",
+  "assinatura": "def hex_key(num)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/78 (bigcode/humanevalpack, licença MIT); bug humano: value misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

@@ -1,0 +1,70 @@
+{
+ "m001": {
+  "linha": 17,
+  "descricao": "2 → 3"
+ },
+ "m002": {
+  "linha": 17,
+  "descricao": "% → //"
+ },
+ "m003": {
+  "linha": 17,
+  "descricao": "1 → 2"
+ },
+ "m004": {
+  "linha": 17,
+  "descricao": "== → !="
+ },
+ "m005": {
+  "linha": 18,
+  "descricao": "'the number of odd elements ' → 'XXthe number of odd elements XX'"
+ },
+ "m006": {
+  "linha": 18,
+  "descricao": "+ → -"
+ },
+ "m007": {
+  "linha": 18,
+  "descricao": "'n the str' → 'XXn the strXX'"
+ },
+ "m008": {
+  "linha": 18,
+  "descricao": "+ → -"
+ },
+ "m009": {
+  "linha": 18,
+  "descricao": "+ → -"
+ },
+ "m010": {
+  "linha": 18,
+  "descricao": "'ng ' → 'XXng XX'"
+ },
+ "m011": {
+  "linha": 18,
+  "descricao": "+ → -"
+ },
+ "m012": {
+  "linha": 18,
+  "descricao": "+ → -"
+ },
+ "m013": {
+  "linha": 18,
+  "descricao": "' of the ' → 'XX of the XX'"
+ },
+ "m014": {
+  "linha": 18,
+  "descricao": "+ → -"
+ },
+ "m015": {
+  "linha": 18,
+  "descricao": "+ → -"
+ },
+ "m016": {
+  "linha": 18,
+  "descricao": "'nput.' → 'XXnput.XX'"
+ },
+ "m017": {
+  "linha": 18,
+  "descricao": "+ → -"
+ }
+}

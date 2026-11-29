@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "car_race_collision",
+  "assinatura": "def car_race_collision(n: int)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/41 (bigcode/humanevalpack, licença MIT); bug humano: value misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "decode_shift",
+  "assinatura": "def decode_shift(s: str)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/50 (bigcode/humanevalpack, licença MIT); bug humano: variable misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

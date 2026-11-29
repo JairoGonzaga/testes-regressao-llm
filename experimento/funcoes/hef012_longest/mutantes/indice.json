@@ -1,0 +1,10 @@
+{
+ "m001": {
+  "linha": 15,
+  "descricao": "remove not"
+ },
+ "m002": {
+  "linha": 20,
+  "descricao": "== → !="
+ }
+}

@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "solve",
+  "assinatura": "def solve(s)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/161 (bigcode/humanevalpack, licença MIT); bug humano: missing logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

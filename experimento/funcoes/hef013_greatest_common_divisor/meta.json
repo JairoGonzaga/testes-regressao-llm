@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "greatest_common_divisor",
+  "assinatura": "def greatest_common_divisor(a: int, b: int) -> int",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/13 (bigcode/humanevalpack, licença MIT); bug humano: variable misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

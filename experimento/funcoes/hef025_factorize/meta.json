@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "factorize",
+  "assinatura": "def factorize(n: int) -> List[int]",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/25 (bigcode/humanevalpack, licença MIT); bug humano: value misuse; conversão automática",
+  "piloto": false,
+  "auto": true
+}

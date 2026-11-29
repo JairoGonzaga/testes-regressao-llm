@@ -1,0 +1,8 @@
+{
+  "nome_funcao": "get_closest_vowel",
+  "assinatura": "def get_closest_vowel(word)",
+  "excecoes": [],
+  "origem": "HumanEvalFix Python/118 (bigcode/humanevalpack, licença MIT); bug humano: excess logic; conversão automática",
+  "piloto": false,
+  "auto": true
+}

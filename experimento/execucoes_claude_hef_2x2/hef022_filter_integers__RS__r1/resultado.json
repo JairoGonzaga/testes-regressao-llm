@@ -1,0 +1,321 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 30,
+ "n_validos": 30,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_docstring_misto_com_float_e_string": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_inteiros_e_objetos_nao_inteiros": "passed",
+  "test_gerado.py::test_r1_lista_vazia_retorna_lista_vazia": "passed",
+  "test_gerado.py::test_r1_somente_inteiros_retorna_todos_na_mesma_ordem": "passed",
+  "test_gerado.py::test_r1_nenhum_inteiro_retorna_lista_vazia": "passed",
+  "test_gerado.py::test_r1_preserva_ordem_original": "passed",
+  "test_gerado.py::test_r1_preserva_duplicatas": "passed",
+  "test_gerado.py::test_r1_nao_modifica_lista_de_entrada": "passed",
+  "test_gerado.py::test_r1_retorna_nova_lista_e_nao_a_original": "passed",
+  "test_gerado.py::test_r1_retorna_tipo_list": "passed",
+  "test_gerado.py::test_r1_bool_true_e_aceito_como_inteiro": "passed",
+  "test_gerado.py::test_r1_bool_false_e_aceito_como_inteiro": "passed",
+  "test_gerado.py::test_r1_bool_nao_e_distinguido_de_inteiro_em_resultado": "passed",
+  "test_gerado.py::test_r1_zero_e_mantido": "passed",
+  "test_gerado.py::test_r1_inteiros_negativos_sao_mantidos": "passed",
+  "test_gerado.py::test_r1_inteiro_muito_grande_e_mantido": "passed",
+  "test_gerado.py::test_r1_float_com_valor_inteiro_e_descartado": "passed",
+  "test_gerado.py::test_r1_float_nan_e_infinito_sao_descartados": "passed",
+  "test_gerado.py::test_r1_complex_e_descartado": "passed",
+  "test_gerado.py::test_r1_string_numerica_e_descartada": "passed",
+  "test_gerado.py::test_r1_none_dentro_da_lista_e_descartado": "passed",
+  "test_gerado.py::test_r1_tuplas_e_sets_dentro_da_lista_sao_descartados": "passed",
+  "test_gerado.py::test_r1_bytes_sao_descartados": "passed",
+  "test_gerado.py::test_r1_objeto_customizado_nao_inteiro_e_descartado": "passed",
+  "test_gerado.py::test_r1_subclasse_de_int_e_mantida": "passed",
+  "test_gerado.py::test_r1_tupla_como_entrada_levanta_erro_ou_itera_normalmente": "passed",
+  "test_gerado.py::test_r1_string_como_entrada_itera_caracteres": "passed",
+  "test_gerado.py::test_r1_entrada_nao_iteravel_levanta_typeerror": "passed",
+  "test_gerado.py::test_r1_entrada_none_levanta_typeerror": "passed",
+  "test_gerado.py::test_r1_lista_aninhada_nao_e_achatada": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_docstring_misto_com_float_e_string": [
+   {
+    "values": [
+     "a",
+     3.14,
+     5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_inteiros_e_objetos_nao_inteiros": [
+   {
+    "values": [
+     1,
+     2,
+     3,
+     "abc",
+     {},
+     []
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lista_vazia_retorna_lista_vazia": [
+   {
+    "values": []
+   }
+  ],
+  "test_gerado.py::test_r1_somente_inteiros_retorna_todos_na_mesma_ordem": [
+   {
+    "values": [
+     3,
+     1,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_nenhum_inteiro_retorna_lista_vazia": [
+   {
+    "values": [
+     "a",
+     "b",
+     1.5,
+     null,
+     [],
+     {}
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_preserva_ordem_original": [
+   {
+    "values": [
+     5,
+     "x",
+     2,
+     9.0,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_preserva_duplicatas": [
+   {
+    "values": [
+     1,
+     1,
+     "a",
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_nao_modifica_lista_de_entrada": [
+   {
+    "values": [
+     1,
+     "a",
+     2.0,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_retorna_nova_lista_e_nao_a_original": [
+   {
+    "values": [
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_retorna_tipo_list": [
+   {
+    "values": [
+     1,
+     "a"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_bool_true_e_aceito_como_inteiro": [
+   {
+    "values": [
+     true,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_bool_false_e_aceito_como_inteiro": [
+   {
+    "values": [
+     false,
+     0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_bool_nao_e_distinguido_de_inteiro_em_resultado": [
+   {
+    "values": [
+     true,
+     false
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_zero_e_mantido": [
+   {
+    "values": [
+     0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_inteiros_negativos_sao_mantidos": [
+   {
+    "values": [
+     -1,
+     -100,
+     0,
+     7
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_inteiro_muito_grande_e_mantido": [
+   {
+    "values": [
+     1000000000000000000000000000000,
+     "a"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_float_com_valor_inteiro_e_descartado": [
+   {
+    "values": [
+     5.0,
+     5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_float_nan_e_infinito_sao_descartados": [
+   {
+    "values": [
+     NaN,
+     Infinity,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_complex_e_descartado": [
+   {
+    "values": [
+     "1j",
+     4
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_string_numerica_e_descartada": [
+   {
+    "values": [
+     "1",
+     "42",
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_none_dentro_da_lista_e_descartado": [
+   {
+    "values": [
+     null,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_tuplas_e_sets_dentro_da_lista_sao_descartados": [
+   {
+    "values": [
+     [
+      1,
+      2
+     ],
+     "{3}",
+     "frozenset({4})",
+     5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_bytes_sao_descartados": [
+   {
+    "values": [
+     "b'1'",
+     "bytearray(b'2')",
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_objeto_customizado_nao_inteiro_e_descartado": [
+   {
+    "values": [
+     "<test_gerado.test_r1_objeto_customizado_nao_inteiro_e_descartado.<locals>.NaoInt object at 0x0000013628839160>",
+     7
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_subclasse_de_int_e_mantida": [
+   {
+    "values": [
+     9,
+     "x"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_tupla_como_entrada_levanta_erro_ou_itera_normalmente": [
+   {
+    "values": [
+     1,
+     "a",
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_string_como_entrada_itera_caracteres": [
+   {
+    "values": "abc"
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_nao_iteravel_levanta_typeerror": [
+   {
+    "values": 42
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_none_levanta_typeerror": [
+   {
+    "values": null
+   }
+  ],
+  "test_gerado.py::test_r1_lista_aninhada_nao_e_achatada": [
+   {
+    "values": [
+     [
+      1,
+      2
+     ],
+     3
+    ]
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": null,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 0,
+  "equivalentes": 0,
+  "mortos": 0,
+  "sobreviventes": []
+ },
+ "mutation_score": null
+}

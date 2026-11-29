@@ -1,0 +1,15 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_r1_edge_n_negative_returns_empty_list",
+   "test_r1_edge_n_negative_large_returns_empty_list"
+  ],
+  "erro": null,
+  "mutantes_retorno": 6,
+  "sobreviventes_retorno": [
+   "m004",
+   "m011"
+  ]
+ }
+]

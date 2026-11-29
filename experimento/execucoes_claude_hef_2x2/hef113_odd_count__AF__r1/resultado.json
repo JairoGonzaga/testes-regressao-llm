@@ -1,0 +1,168 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 16,
+ "n_validos": 16,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_unico_string_com_digitos_mistos": "passed",
+  "test_gerado.py::test_r1_exemplo_multiplas_strings": "passed",
+  "test_gerado.py::test_r1_cada_elemento_de_saida_corresponde_a_string_de_entrada_na_mesma_posicao": "passed",
+  "test_gerado.py::test_r1_string_somente_com_digitos_pares_resulta_em_zero": "passed",
+  "test_gerado.py::test_r1_string_somente_com_digitos_impares_conta_todos": "passed",
+  "test_gerado.py::test_r1_um_unico_digito_impar": "passed",
+  "test_gerado.py::test_r1_um_unico_digito_par": "passed",
+  "test_gerado.py::test_r1_zero_como_digito_par_nao_e_contado": "passed",
+  "test_gerado.py::test_r1_contagem_de_ímpares_em_string_com_muitos_digitos": "passed",
+  "test_gerado.py::test_r1_lista_vazia_retorna_lista_vazia": "passed",
+  "test_gerado.py::test_r1_quantidade_de_elementos_de_saida_igual_a_de_entrada": "passed",
+  "test_gerado.py::test_r1_preserva_ordem_das_strings_de_entrada": "passed",
+  "test_gerado.py::test_r1_substitui_todas_as_ocorrencias_do_indicador_pela_contagem": "passed",
+  "test_gerado.py::test_r1_digitos_repetidos_sao_contados_individualmente": "passed",
+  "test_gerado.py::test_r1_contagens_independentes_para_cada_string": "passed",
+  "test_gerado.py::test_r1_string_com_caractere_nao_numerico_nao_deve_ser_aceita": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_unico_string_com_digitos_mistos": [
+   {
+    "lst": [
+     "1234567"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_multiplas_strings": [
+   {
+    "lst": [
+     "3",
+     "11111111"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_cada_elemento_de_saida_corresponde_a_string_de_entrada_na_mesma_posicao": [
+   {
+    "lst": [
+     "24680",
+     "13579"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_string_somente_com_digitos_pares_resulta_em_zero": [
+   {
+    "lst": [
+     "02468"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_string_somente_com_digitos_impares_conta_todos": [
+   {
+    "lst": [
+     "13579"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_um_unico_digito_impar": [
+   {
+    "lst": [
+     "7"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_um_unico_digito_par": [
+   {
+    "lst": [
+     "4"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_zero_como_digito_par_nao_e_contado": [
+   {
+    "lst": [
+     "0"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_contagem_de_ímpares_em_string_com_muitos_digitos": [
+   {
+    "lst": [
+     "1234567890"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lista_vazia_retorna_lista_vazia": [
+   {
+    "lst": []
+   }
+  ],
+  "test_gerado.py::test_r1_quantidade_de_elementos_de_saida_igual_a_de_entrada": [
+   {
+    "lst": [
+     "1",
+     "22",
+     "333",
+     "4444"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_preserva_ordem_das_strings_de_entrada": [
+   {
+    "lst": [
+     "135",
+     "246",
+     "1"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_substitui_todas_as_ocorrencias_do_indicador_pela_contagem": [
+   {
+    "lst": [
+     "1357"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_digitos_repetidos_sao_contados_individualmente": [
+   {
+    "lst": [
+     "1111"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_contagens_independentes_para_cada_string": [
+   {
+    "lst": [
+     "2",
+     "13",
+     "246",
+     "135"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_string_com_caractere_nao_numerico_nao_deve_ser_aceita": [
+   {
+    "lst": [
+     "12a4"
+    ]
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 17,
+  "equivalentes": 0,
+  "mortos": 17,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

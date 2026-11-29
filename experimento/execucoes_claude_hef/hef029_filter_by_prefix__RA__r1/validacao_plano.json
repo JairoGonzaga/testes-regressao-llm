@@ -1,0 +1,12 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_r1_unicode_prefix",
+   "test_r1_non_string_element_raises_type_error"
+  ],
+  "erro": null,
+  "mutantes_retorno": 0,
+  "sobreviventes_retorno": []
+ }
+]

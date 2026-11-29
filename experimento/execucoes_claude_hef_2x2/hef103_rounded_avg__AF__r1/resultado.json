@@ -1,0 +1,109 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 11,
+ "n_validos": 11,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_1_5": "passed",
+  "test_gerado.py::test_r1_exemplo_10_20": "passed",
+  "test_gerado.py::test_r1_exemplo_20_33": "passed",
+  "test_gerado.py::test_r1_n_maior_que_m_retorna_menos_um": "passed",
+  "test_gerado.py::test_r1_n_igual_a_m_retorna_o_proprio_valor": "passed",
+  "test_gerado.py::test_r1_n_igual_a_m_um": "passed",
+  "test_gerado.py::test_r1_resultado_e_string_binaria_com_prefixo_0b": "passed",
+  "test_gerado.py::test_r1_resultado_inteiro_sem_arredondamento_necessario": "passed",
+  "test_gerado.py::test_r1_arredondamento_para_baixo_quando_media_fracionaria_pequena": "passed",
+  "test_gerado.py::test_r1_media_grande_intervalo": "passed",
+  "test_gerado.py::test_r1_n_maior_que_m_com_valores_grandes": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_1_5": [
+   {
+    "n": 1,
+    "m": 5
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_10_20": [
+   {
+    "n": 10,
+    "m": 20
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_20_33": [
+   {
+    "n": 20,
+    "m": 33
+   }
+  ],
+  "test_gerado.py::test_r1_n_maior_que_m_retorna_menos_um": [
+   {
+    "n": 7,
+    "m": 5
+   }
+  ],
+  "test_gerado.py::test_r1_n_igual_a_m_retorna_o_proprio_valor": [
+   {
+    "n": 5,
+    "m": 5
+   }
+  ],
+  "test_gerado.py::test_r1_n_igual_a_m_um": [
+   {
+    "n": 1,
+    "m": 1
+   }
+  ],
+  "test_gerado.py::test_r1_resultado_e_string_binaria_com_prefixo_0b": [
+   {
+    "n": 1,
+    "m": 5
+   }
+  ],
+  "test_gerado.py::test_r1_resultado_inteiro_sem_arredondamento_necessario": [
+   {
+    "n": 1,
+    "m": 3
+   }
+  ],
+  "test_gerado.py::test_r1_arredondamento_para_baixo_quando_media_fracionaria_pequena": [
+   {
+    "n": 1,
+    "m": 4
+   }
+  ],
+  "test_gerado.py::test_r1_media_grande_intervalo": [
+   {
+    "n": 1,
+    "m": 100
+   }
+  ],
+  "test_gerado.py::test_r1_n_maior_que_m_com_valores_grandes": [
+   {
+    "n": 100,
+    "m": 50
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 10,
+  "equivalentes": 0,
+  "mortos": 10,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

@@ -1,0 +1,179 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 20,
+ "n_validos": 20,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_empty_string_is_palindrome": "passed",
+  "test_gerado.py::test_r1_odd_length_palindrome_aba": "passed",
+  "test_gerado.py::test_r1_all_same_chars_is_palindrome": "passed",
+  "test_gerado.py::test_r1_non_palindrome_zbcd": "passed",
+  "test_gerado.py::test_r1_single_char_is_palindrome": "passed",
+  "test_gerado.py::test_r1_two_equal_chars_is_palindrome": "passed",
+  "test_gerado.py::test_r1_two_different_chars_is_not_palindrome": "passed",
+  "test_gerado.py::test_r1_even_length_palindrome": "passed",
+  "test_gerado.py::test_r1_even_length_non_palindrome_mismatch_at_inner_pair": "passed",
+  "test_gerado.py::test_r1_odd_length_non_palindrome_mismatch_at_middle_neighbour": "passed",
+  "test_gerado.py::test_r1_mismatch_only_in_last_pair_detected": "passed",
+  "test_gerado.py::test_r1_mismatch_in_second_half_only": "passed",
+  "test_gerado.py::test_r1_longer_palindrome_odd_length": "passed",
+  "test_gerado.py::test_r1_longer_palindrome_even_length": "passed",
+  "test_gerado.py::test_r1_palindrome_with_spaces_is_significant": "passed",
+  "test_gerado.py::test_r1_case_sensitive_comparison": "passed",
+  "test_gerado.py::test_r1_non_ascii_characters_palindrome": "passed",
+  "test_gerado.py::test_r1_punctuation_is_significant": "passed",
+  "test_gerado.py::test_r1_digits_as_text": "passed",
+  "test_gerado.py::test_r1_mismatch_at_index_one_from_each_end": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_empty_string_is_palindrome": [
+   {
+    "text": ""
+   }
+  ],
+  "test_gerado.py::test_r1_odd_length_palindrome_aba": [
+   {
+    "text": "aba"
+   }
+  ],
+  "test_gerado.py::test_r1_all_same_chars_is_palindrome": [
+   {
+    "text": "aaaaa"
+   }
+  ],
+  "test_gerado.py::test_r1_non_palindrome_zbcd": [
+   {
+    "text": "zbcd"
+   }
+  ],
+  "test_gerado.py::test_r1_single_char_is_palindrome": [
+   {
+    "text": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_two_equal_chars_is_palindrome": [
+   {
+    "text": "aa"
+   }
+  ],
+  "test_gerado.py::test_r1_two_different_chars_is_not_palindrome": [
+   {
+    "text": "ab"
+   }
+  ],
+  "test_gerado.py::test_r1_even_length_palindrome": [
+   {
+    "text": "abba"
+   }
+  ],
+  "test_gerado.py::test_r1_even_length_non_palindrome_mismatch_at_inner_pair": [
+   {
+    "text": "abca"
+   }
+  ],
+  "test_gerado.py::test_r1_odd_length_non_palindrome_mismatch_at_middle_neighbour": [
+   {
+    "text": "abcbda"
+   }
+  ],
+  "test_gerado.py::test_r1_mismatch_only_in_last_pair_detected": [
+   {
+    "text": "abcda"
+   }
+  ],
+  "test_gerado.py::test_r1_mismatch_in_second_half_only": [
+   {
+    "text": "racebcar"
+   }
+  ],
+  "test_gerado.py::test_r1_longer_palindrome_odd_length": [
+   {
+    "text": "racecar"
+   }
+  ],
+  "test_gerado.py::test_r1_longer_palindrome_even_length": [
+   {
+    "text": "abccba"
+   }
+  ],
+  "test_gerado.py::test_r1_palindrome_with_spaces_is_significant": [
+   {
+    "text": "a a"
+   },
+   {
+    "text": "a  a"
+   },
+   {
+    "text": "ab a"
+   }
+  ],
+  "test_gerado.py::test_r1_case_sensitive_comparison": [
+   {
+    "text": "Aa"
+   },
+   {
+    "text": "aA"
+   },
+   {
+    "text": "Aba"
+   }
+  ],
+  "test_gerado.py::test_r1_non_ascii_characters_palindrome": [
+   {
+    "text": "ação"
+   },
+   {
+    "text": "ááá"
+   },
+   {
+    "text": "é"
+   }
+  ],
+  "test_gerado.py::test_r1_punctuation_is_significant": [
+   {
+    "text": "a!a"
+   },
+   {
+    "text": "a!b"
+   }
+  ],
+  "test_gerado.py::test_r1_digits_as_text": [
+   {
+    "text": "12321"
+   },
+   {
+    "text": "12345"
+   }
+  ],
+  "test_gerado.py::test_r1_mismatch_at_index_one_from_each_end": [
+   {
+    "text": "xaybx"
+   },
+   {
+    "text": "xyyx"
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 6,
+  "equivalentes": 0,
+  "mortos": 6,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

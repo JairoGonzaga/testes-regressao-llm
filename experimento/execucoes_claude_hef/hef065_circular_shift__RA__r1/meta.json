@@ -1,0 +1,22 @@
+{
+ "run_id": "hef065_circular_shift__RA__r1",
+ "funcao": "hef065_circular_shift",
+ "condicao": "RA",
+ "repeticao": 1,
+ "piloto": false,
+ "provedor": "anthropic",
+ "modelo": "claude-haiku-5-5",
+ "temperatura": null,
+ "max_chamadas": 3,
+ "versao_prompts": "63328cdf9f",
+ "versao_regressao": "96ca3dde2e",
+ "data": "2026-11-28T23:10:51",
+ "status": "ok",
+ "rodadas": 0,
+ "removidos_total": 1,
+ "chamadas": 1,
+ "tokens_entrada": 969,
+ "tokens_saida": 1660,
+ "tempo_modelo_s": 6.71,
+ "tempo_total_s": 21.95
+}

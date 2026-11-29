@@ -1,0 +1,194 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 27,
+ "n_validos": 27,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_sem_tedio_retorna_zero": "passed",
+  "test_gerado.py::test_r1_exemplo_com_um_tedio_retorna_um": "passed",
+  "test_gerado.py::test_r1_string_vazia_retorna_zero": "passed",
+  "test_gerado.py::test_r1_apenas_I_sem_espaco_nao_conta": "passed",
+  "test_gerado.py::test_r1_I_seguido_de_espaco_conta": "passed",
+  "test_gerado.py::test_r1_I_seguido_de_espaco_sem_delimitador_final_conta": "passed",
+  "test_gerado.py::test_r1_I_seguido_de_ponto_nao_conta": "passed",
+  "test_gerado.py::test_r1_I_seguido_de_virgula_nao_conta": "passed",
+  "test_gerado.py::test_r1_I_seguido_de_tab_nao_conta": "passed",
+  "test_gerado.py::test_r1_palavra_comecando_com_I_mas_nao_I_isolado_nao_conta": "passed",
+  "test_gerado.py::test_r1_minuscula_i_nao_conta": "passed",
+  "test_gerado.py::test_r1_ponto_separa_sentencas": "passed",
+  "test_gerado.py::test_r1_interrogacao_separa_sentencas": "passed",
+  "test_gerado.py::test_r1_exclamacao_separa_sentencas": "passed",
+  "test_gerado.py::test_r1_delimitadores_consecutivos_geram_sentenca_vazia_e_nao_contam": "passed",
+  "test_gerado.py::test_r1_delimitador_seguido_de_I_sem_espaco_nao_conta": "passed",
+  "test_gerado.py::test_r1_multiplos_espacos_apos_delimitador_consumidos_pelo_split": "passed",
+  "test_gerado.py::test_r1_multiplas_sentencas_com_I_contam_todas": "passed",
+  "test_gerado.py::test_r1_varias_sentencas_sem_I_inicial_retorna_zero": "passed",
+  "test_gerado.py::test_r1_I_no_meio_da_sentenca_nao_conta": "passed",
+  "test_gerado.py::test_r1_I_no_inicio_apos_espacos_iniciais_nao_conta": "passed",
+  "test_gerado.py::test_r1_I_com_espacos_iniciais_apos_delimitador_conta": "passed",
+  "test_gerado.py::test_r1_string_com_apenas_espacos_retorna_zero": "passed",
+  "test_gerado.py::test_r1_delimitador_final_sem_sentenca_seguinte": "passed",
+  "test_gerado.py::test_r1_quebra_de_linha_nao_e_delimitador_nem_espaco_para_I": "passed",
+  "test_gerado.py::test_r1_entrada_nao_string_levanta_erro": "passed",
+  "test_gerado.py::test_r1_entrada_inteira_levanta_erro": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_sem_tedio_retorna_zero": [
+   {
+    "S": "Hello world"
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_com_um_tedio_retorna_um": [
+   {
+    "S": "The sky is blue. The sun is shining. I love this weather"
+   }
+  ],
+  "test_gerado.py::test_r1_string_vazia_retorna_zero": [
+   {
+    "S": ""
+   }
+  ],
+  "test_gerado.py::test_r1_apenas_I_sem_espaco_nao_conta": [
+   {
+    "S": "I"
+   }
+  ],
+  "test_gerado.py::test_r1_I_seguido_de_espaco_conta": [
+   {
+    "S": "I "
+   }
+  ],
+  "test_gerado.py::test_r1_I_seguido_de_espaco_sem_delimitador_final_conta": [
+   {
+    "S": "I am bored"
+   }
+  ],
+  "test_gerado.py::test_r1_I_seguido_de_ponto_nao_conta": [
+   {
+    "S": "I."
+   }
+  ],
+  "test_gerado.py::test_r1_I_seguido_de_virgula_nao_conta": [
+   {
+    "S": "I, me"
+   }
+  ],
+  "test_gerado.py::test_r1_I_seguido_de_tab_nao_conta": [
+   {
+    "S": "I\tlove"
+   }
+  ],
+  "test_gerado.py::test_r1_palavra_comecando_com_I_mas_nao_I_isolado_nao_conta": [
+   {
+    "S": "Is it raining?"
+   }
+  ],
+  "test_gerado.py::test_r1_minuscula_i_nao_conta": [
+   {
+    "S": "i love this"
+   }
+  ],
+  "test_gerado.py::test_r1_ponto_separa_sentencas": [
+   {
+    "S": "Hi. I am here"
+   }
+  ],
+  "test_gerado.py::test_r1_interrogacao_separa_sentencas": [
+   {
+    "S": "Are you there? I am here"
+   }
+  ],
+  "test_gerado.py::test_r1_exclamacao_separa_sentencas": [
+   {
+    "S": "Wow! I am here"
+   }
+  ],
+  "test_gerado.py::test_r1_delimitadores_consecutivos_geram_sentenca_vazia_e_nao_contam": [
+   {
+    "S": "..."
+   }
+  ],
+  "test_gerado.py::test_r1_delimitador_seguido_de_I_sem_espaco_nao_conta": [
+   {
+    "S": "Hi.I am here"
+   }
+  ],
+  "test_gerado.py::test_r1_multiplos_espacos_apos_delimitador_consumidos_pelo_split": [
+   {
+    "S": "Hi.    I am here"
+   }
+  ],
+  "test_gerado.py::test_r1_multiplas_sentencas_com_I_contam_todas": [
+   {
+    "S": "I am bored. I am sad! I want to sleep? I"
+   }
+  ],
+  "test_gerado.py::test_r1_varias_sentencas_sem_I_inicial_retorna_zero": [
+   {
+    "S": "The sky is blue. The sun is shining. The grass is green."
+   }
+  ],
+  "test_gerado.py::test_r1_I_no_meio_da_sentenca_nao_conta": [
+   {
+    "S": "Yesterday I went out"
+   }
+  ],
+  "test_gerado.py::test_r1_I_no_inicio_apos_espacos_iniciais_nao_conta": [
+   {
+    "S": " I am here"
+   }
+  ],
+  "test_gerado.py::test_r1_I_com_espacos_iniciais_apos_delimitador_conta": [
+   {
+    "S": "Hello.   I am bored"
+   }
+  ],
+  "test_gerado.py::test_r1_string_com_apenas_espacos_retorna_zero": [
+   {
+    "S": "     "
+   }
+  ],
+  "test_gerado.py::test_r1_delimitador_final_sem_sentenca_seguinte": [
+   {
+    "S": "I am bored."
+   }
+  ],
+  "test_gerado.py::test_r1_quebra_de_linha_nao_e_delimitador_nem_espaco_para_I": [
+   {
+    "S": "Hi\nI am here"
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_nao_string_levanta_erro": [
+   {
+    "S": null
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_inteira_levanta_erro": [
+   {
+    "S": 123
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": null,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 5,
+  "equivalentes": 0,
+  "mortos": 5,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

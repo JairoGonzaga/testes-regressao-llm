@@ -1,0 +1,152 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 20,
+ "n_validos": 20,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_composto_seis_retorna_false": "passed",
+  "test_gerado.py::test_r1_primo_101_retorna_true": "passed",
+  "test_gerado.py::test_r1_primo_11_retorna_true": "passed",
+  "test_gerado.py::test_r1_primo_grande_13441_retorna_true": "passed",
+  "test_gerado.py::test_r1_primo_61_retorna_true": "passed",
+  "test_gerado.py::test_r1_composto_quatro_retorna_false": "passed",
+  "test_gerado.py::test_r1_um_nao_e_primo_retorna_false": "passed",
+  "test_gerado.py::test_r1_primos_pequenos_retornam_true[2]": "passed",
+  "test_gerado.py::test_r1_primos_pequenos_retornam_true[3]": "passed",
+  "test_gerado.py::test_r1_primos_pequenos_retornam_true[5]": "passed",
+  "test_gerado.py::test_r1_primos_pequenos_retornam_true[7]": "passed",
+  "test_gerado.py::test_r1_primos_pequenos_retornam_true[13]": "passed",
+  "test_gerado.py::test_r1_primos_pequenos_retornam_true[97]": "passed",
+  "test_gerado.py::test_r1_compostos_pequenos_retornam_false[8]": "passed",
+  "test_gerado.py::test_r1_compostos_pequenos_retornam_false[9]": "passed",
+  "test_gerado.py::test_r1_compostos_pequenos_retornam_false[10]": "passed",
+  "test_gerado.py::test_r1_compostos_pequenos_retornam_false[12]": "passed",
+  "test_gerado.py::test_r1_compostos_pequenos_retornam_false[15]": "passed",
+  "test_gerado.py::test_r1_compostos_pequenos_retornam_false[21]": "passed",
+  "test_gerado.py::test_r1_compostos_pequenos_retornam_false[100]": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_composto_seis_retorna_false": [
+   {
+    "n": 6
+   }
+  ],
+  "test_gerado.py::test_r1_primo_101_retorna_true": [
+   {
+    "n": 101
+   }
+  ],
+  "test_gerado.py::test_r1_primo_11_retorna_true": [
+   {
+    "n": 11
+   }
+  ],
+  "test_gerado.py::test_r1_primo_grande_13441_retorna_true": [
+   {
+    "n": 13441
+   }
+  ],
+  "test_gerado.py::test_r1_primo_61_retorna_true": [
+   {
+    "n": 61
+   }
+  ],
+  "test_gerado.py::test_r1_composto_quatro_retorna_false": [
+   {
+    "n": 4
+   }
+  ],
+  "test_gerado.py::test_r1_um_nao_e_primo_retorna_false": [
+   {
+    "n": 1
+   }
+  ],
+  "test_gerado.py::test_r1_primos_pequenos_retornam_true[2]": [
+   {
+    "n": 2
+   }
+  ],
+  "test_gerado.py::test_r1_primos_pequenos_retornam_true[3]": [
+   {
+    "n": 3
+   }
+  ],
+  "test_gerado.py::test_r1_primos_pequenos_retornam_true[5]": [
+   {
+    "n": 5
+   }
+  ],
+  "test_gerado.py::test_r1_primos_pequenos_retornam_true[7]": [
+   {
+    "n": 7
+   }
+  ],
+  "test_gerado.py::test_r1_primos_pequenos_retornam_true[13]": [
+   {
+    "n": 13
+   }
+  ],
+  "test_gerado.py::test_r1_primos_pequenos_retornam_true[97]": [
+   {
+    "n": 97
+   }
+  ],
+  "test_gerado.py::test_r1_compostos_pequenos_retornam_false[8]": [
+   {
+    "n": 8
+   }
+  ],
+  "test_gerado.py::test_r1_compostos_pequenos_retornam_false[9]": [
+   {
+    "n": 9
+   }
+  ],
+  "test_gerado.py::test_r1_compostos_pequenos_retornam_false[10]": [
+   {
+    "n": 10
+   }
+  ],
+  "test_gerado.py::test_r1_compostos_pequenos_retornam_false[12]": [
+   {
+    "n": 12
+   }
+  ],
+  "test_gerado.py::test_r1_compostos_pequenos_retornam_false[15]": [
+   {
+    "n": 15
+   }
+  ],
+  "test_gerado.py::test_r1_compostos_pequenos_retornam_false[21]": [
+   {
+    "n": 21
+   }
+  ],
+  "test_gerado.py::test_r1_compostos_pequenos_retornam_false[100]": [
+   {
+    "n": 100
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 11,
+  "equivalentes": 2,
+  "mortos": 9,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

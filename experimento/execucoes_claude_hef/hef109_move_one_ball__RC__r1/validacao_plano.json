@@ -1,0 +1,15 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_r1_dois_elementos_decrescentes_retorna_false",
+   "test_r1_inteiros_negativos_rotacionados_retorna_true",
+   "test_r1_inteiros_negativos_sem_rotacao_valida_retorna_false",
+   "test_r1_elementos_duplicados_comportamento_atual",
+   "test_r1_entrada_tupla_levanta_type_error"
+  ],
+  "erro": null,
+  "mutantes_retorno": 4,
+  "sobreviventes_retorno": []
+ }
+]

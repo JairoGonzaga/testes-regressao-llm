@@ -1,0 +1,134 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 13,
+ "n_validos": 13,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_docstring_abcde": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_acedy": "passed",
+  "test_gerado.py::test_r1_vogais_minusculas_cada_uma": "passed",
+  "test_gerado.py::test_r1_vogais_maiusculas_cada_uma": "passed",
+  "test_gerado.py::test_r1_todas_as_vogais_em_palavra": "passed",
+  "test_gerado.py::test_r1_consoantes_apenas_resultam_em_zero": "passed",
+  "test_gerado.py::test_r1_y_no_final_minusculo_conta": "passed",
+  "test_gerado.py::test_r1_y_no_final_maiusculo_conta": "passed",
+  "test_gerado.py::test_r1_y_como_unica_letra_conta": "passed",
+  "test_gerado.py::test_r1_y_no_final_com_outras_vogais": "passed",
+  "test_gerado.py::test_r1_palavra_com_y_final_e_y_no_meio": "passed",
+  "test_gerado.py::test_r1_resultado_sempre_inteiro_nao_negativo": "passed",
+  "test_gerado.py::test_r1_mistura_de_maiusculas_e_minusculas": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_docstring_abcde": [
+   {
+    "s": "abcde"
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_acedy": [
+   {
+    "s": "ACEDY"
+   }
+  ],
+  "test_gerado.py::test_r1_vogais_minusculas_cada_uma": [
+   {
+    "s": "a"
+   },
+   {
+    "s": "e"
+   },
+   {
+    "s": "i"
+   },
+   {
+    "s": "o"
+   },
+   {
+    "s": "u"
+   }
+  ],
+  "test_gerado.py::test_r1_vogais_maiusculas_cada_uma": [
+   {
+    "s": "A"
+   },
+   {
+    "s": "E"
+   },
+   {
+    "s": "I"
+   },
+   {
+    "s": "O"
+   },
+   {
+    "s": "U"
+   }
+  ],
+  "test_gerado.py::test_r1_todas_as_vogais_em_palavra": [
+   {
+    "s": "aeiou"
+   }
+  ],
+  "test_gerado.py::test_r1_consoantes_apenas_resultam_em_zero": [
+   {
+    "s": "bcdfg"
+   }
+  ],
+  "test_gerado.py::test_r1_y_no_final_minusculo_conta": [
+   {
+    "s": "sky"
+   }
+  ],
+  "test_gerado.py::test_r1_y_no_final_maiusculo_conta": [
+   {
+    "s": "SKY"
+   }
+  ],
+  "test_gerado.py::test_r1_y_como_unica_letra_conta": [
+   {
+    "s": "y"
+   }
+  ],
+  "test_gerado.py::test_r1_y_no_final_com_outras_vogais": [
+   {
+    "s": "happy"
+   }
+  ],
+  "test_gerado.py::test_r1_palavra_com_y_final_e_y_no_meio": [
+   {
+    "s": "yellowy"
+   }
+  ],
+  "test_gerado.py::test_r1_resultado_sempre_inteiro_nao_negativo": [
+   {
+    "s": "programacao"
+   }
+  ],
+  "test_gerado.py::test_r1_mistura_de_maiusculas_e_minusculas": [
+   {
+    "s": "AbEcI"
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 12,
+  "equivalentes": 2,
+  "mortos": 10,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

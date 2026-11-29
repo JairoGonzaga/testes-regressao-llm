@@ -1,0 +1,236 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 29,
+ "n_validos": 29,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_docstring_exemplo_50_retorna_0": "passed",
+  "test_gerado.py::test_r1_docstring_exemplo_78_retorna_2": "passed",
+  "test_gerado.py::test_r1_docstring_exemplo_79_retorna_3": "passed",
+  "test_gerado.py::test_r1_n_zero_retorna_0": "passed",
+  "test_gerado.py::test_r1_n_negativo_retorna_0": "passed",
+  "test_gerado.py::test_r1_n_um_retorna_0": "passed",
+  "test_gerado.py::test_r1_limite_inferior_do_digito_7_ainda_nao_aparece": "passed",
+  "test_gerado.py::test_r1_inclui_7_quando_7_nao_e_divisivel_mas_precisa_estar_no_conjunto": "passed",
+  "test_gerado.py::test_r1_inclui_multiplos_de_11_com_digito_7": "passed",
+  "test_gerado.py::test_r1_inclui_multiplos_de_13_com_digito_7": "passed",
+  "test_gerado.py::test_r1_multiplo_de_13_isolado_com_7": "passed",
+  "test_gerado.py::test_r1_so_multiplo_de_13_contem_7": "passed",
+  "test_gerado.py::test_r1_nao_conta_numeros_nao_divisiveis_por_11_nem_13": "passed",
+  "test_gerado.py::test_r1_inteiro_com_7_nao_divisivel_nao_entra_no_conjunto": "passed",
+  "test_gerado.py::test_r1_conta_cada_ocorrencia_do_digito_7_em_77": "passed",
+  "test_gerado.py::test_r1_conta_digito_7_de_multiplo_de_13_78": "passed",
+  "test_gerado.py::test_r1_ocorrencia_unica_de_7": "passed",
+  "test_gerado.py::test_r1_retorno_e_inteiro": "passed",
+  "test_gerado.py::test_r1_entrada_nao_inteira_levanta_typeerror": "passed",
+  "test_gerado.py::test_r1_entrada_none_levanta_typeerror": "passed",
+  "test_gerado.py::test_r1_valores_representativos_sao_determinísticos[0]": "passed",
+  "test_gerado.py::test_r1_valores_representativos_sao_determinísticos[1]": "passed",
+  "test_gerado.py::test_r1_valores_representativos_sao_determinísticos[7]": "passed",
+  "test_gerado.py::test_r1_valores_representativos_sao_determinísticos[8]": "passed",
+  "test_gerado.py::test_r1_valores_representativos_sao_determinísticos[14]": "passed",
+  "test_gerado.py::test_r1_valores_representativos_sao_determinísticos[27]": "passed",
+  "test_gerado.py::test_r1_valores_representativos_sao_determinísticos[50]": "passed",
+  "test_gerado.py::test_r1_valores_representativos_sao_determinísticos[78]": "passed",
+  "test_gerado.py::test_r1_valores_representativos_sao_determinísticos[79]": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_docstring_exemplo_50_retorna_0": [
+   {
+    "n": 50
+   }
+  ],
+  "test_gerado.py::test_r1_docstring_exemplo_78_retorna_2": [
+   {
+    "n": 78
+   }
+  ],
+  "test_gerado.py::test_r1_docstring_exemplo_79_retorna_3": [
+   {
+    "n": 79
+   }
+  ],
+  "test_gerado.py::test_r1_n_zero_retorna_0": [
+   {
+    "n": 0
+   }
+  ],
+  "test_gerado.py::test_r1_n_negativo_retorna_0": [
+   {
+    "n": -1
+   },
+   {
+    "n": -100
+   }
+  ],
+  "test_gerado.py::test_r1_n_um_retorna_0": [
+   {
+    "n": 1
+   }
+  ],
+  "test_gerado.py::test_r1_limite_inferior_do_digito_7_ainda_nao_aparece": [
+   {
+    "n": 7
+   }
+  ],
+  "test_gerado.py::test_r1_inclui_7_quando_7_nao_e_divisivel_mas_precisa_estar_no_conjunto": [
+   {
+    "n": 8
+   }
+  ],
+  "test_gerado.py::test_r1_inclui_multiplos_de_11_com_digito_7": [
+   {
+    "n": 78
+   }
+  ],
+  "test_gerado.py::test_r1_inclui_multiplos_de_13_com_digito_7": [
+   {
+    "n": 79
+   }
+  ],
+  "test_gerado.py::test_r1_multiplo_de_13_isolado_com_7": [
+   {
+    "n": 14
+   }
+  ],
+  "test_gerado.py::test_r1_so_multiplo_de_13_contem_7": [
+   {
+    "n": 27
+   }
+  ],
+  "test_gerado.py::test_r1_nao_conta_numeros_nao_divisiveis_por_11_nem_13": [
+   {
+    "n": 18
+   }
+  ],
+  "test_gerado.py::test_r1_inteiro_com_7_nao_divisivel_nao_entra_no_conjunto": [
+   {
+    "n": 18
+   }
+  ],
+  "test_gerado.py::test_r1_conta_cada_ocorrencia_do_digito_7_em_77": [
+   {
+    "n": 78
+   }
+  ],
+  "test_gerado.py::test_r1_conta_digito_7_de_multiplo_de_13_78": [
+   {
+    "n": 79
+   }
+  ],
+  "test_gerado.py::test_r1_ocorrencia_unica_de_7": [
+   {
+    "n": 72
+   }
+  ],
+  "test_gerado.py::test_r1_retorno_e_inteiro": [
+   {
+    "n": 79
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_nao_inteira_levanta_typeerror": [
+   {
+    "n": 10.5
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_none_levanta_typeerror": [
+   {
+    "n": null
+   }
+  ],
+  "test_gerado.py::test_r1_valores_representativos_sao_determinísticos[0]": [
+   {
+    "n": 0
+   },
+   {
+    "n": 0
+   }
+  ],
+  "test_gerado.py::test_r1_valores_representativos_sao_determinísticos[1]": [
+   {
+    "n": 1
+   },
+   {
+    "n": 1
+   }
+  ],
+  "test_gerado.py::test_r1_valores_representativos_sao_determinísticos[7]": [
+   {
+    "n": 7
+   },
+   {
+    "n": 7
+   }
+  ],
+  "test_gerado.py::test_r1_valores_representativos_sao_determinísticos[8]": [
+   {
+    "n": 8
+   },
+   {
+    "n": 8
+   }
+  ],
+  "test_gerado.py::test_r1_valores_representativos_sao_determinísticos[14]": [
+   {
+    "n": 14
+   },
+   {
+    "n": 14
+   }
+  ],
+  "test_gerado.py::test_r1_valores_representativos_sao_determinísticos[27]": [
+   {
+    "n": 27
+   },
+   {
+    "n": 27
+   }
+  ],
+  "test_gerado.py::test_r1_valores_representativos_sao_determinísticos[50]": [
+   {
+    "n": 50
+   },
+   {
+    "n": 50
+   }
+  ],
+  "test_gerado.py::test_r1_valores_representativos_sao_determinísticos[78]": [
+   {
+    "n": 78
+   },
+   {
+    "n": 78
+   }
+  ],
+  "test_gerado.py::test_r1_valores_representativos_sao_determinísticos[79]": [
+   {
+    "n": 79
+   },
+   {
+    "n": 79
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 14,
+  "equivalentes": 1,
+  "mortos": 13,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

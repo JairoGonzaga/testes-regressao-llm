@@ -1,0 +1,235 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 34,
+ "n_validos": 34,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_roundtrip_grupo_completo_abc": "passed",
+  "test_gerado.py::test_r1_decode_de_string_codificada_conhecida": "passed",
+  "test_gerado.py::test_r1_decode_string_vazia": "passed",
+  "test_gerado.py::test_r1_decode_string_de_um_caractere": "passed",
+  "test_gerado.py::test_r1_decode_string_de_dois_caracteres": "passed",
+  "test_gerado.py::test_r1_roundtrip_tamanho_multiplo_de_tres_mais_um": "passed",
+  "test_gerado.py::test_r1_roundtrip_tamanho_multiplo_de_tres_mais_dois": "passed",
+  "test_gerado.py::test_r1_roundtrip_multiplos_grupos_completos": "passed",
+  "test_gerado.py::test_r1_roundtrip_valores_limite_de_tamanho": "passed",
+  "test_gerado.py::test_r1_roundtrip_mesmo_caractere_repetido": "passed",
+  "test_gerado.py::test_r1_roundtrip_caracteres_especiais_e_unicode": "passed",
+  "test_gerado.py::test_r1_roundtrip_digitos_e_maiusculas": "passed",
+  "test_gerado.py::test_r1_decode_nao_altera_entrada_de_comprimento_nao_codificado_arbitrario": "passed",
+  "test_gerado.py::test_r1_decode_tipo_invalido_levanta_erro": "passed",
+  "test_gerado.py::test_r1_encode_valor_fixo_grupo_completo_unico": "passed",
+  "test_gerado.py::test_r1_encode_valor_fixo_dois_grupos_completos": "passed",
+  "test_gerado.py::test_r1_encode_valor_fixo_grupo_completo_mais_um_caractere": "passed",
+  "test_gerado.py::test_r1_encode_valor_fixo_grupo_completo_mais_dois_caracteres": "passed",
+  "test_gerado.py::test_r1_encode_valor_fixo_tres_grupos_com_resto": "passed",
+  "test_gerado.py::test_r1_encode_tamanho_multiplo_de_tres_nao_gera_grupo_extra": "passed",
+  "test_gerado.py::test_r1_encode_nao_descarta_ultimo_grupo_incompleto": "passed",
+  "test_gerado.py::test_r1_encode_nao_cria_grupo_extra_vazio_em_limites": "passed",
+  "test_gerado.py::test_r1_decode_valor_fixo_grupo_completo_unico": "passed",
+  "test_gerado.py::test_r1_decode_valor_fixo_dois_grupos_completos": "passed",
+  "test_gerado.py::test_r1_decode_valor_fixo_grupo_completo_mais_um_caractere": "passed",
+  "test_gerado.py::test_r1_decode_valor_fixo_grupo_completo_mais_dois_caracteres": "passed",
+  "test_gerado.py::test_r1_decode_valor_fixo_tres_grupos_com_resto": "passed",
+  "test_gerado.py::test_r1_roundtrip_tamanhos_que_exercitam_numero_de_grupos": "passed",
+  "test_gerado.py::test_r1_roundtrip_tamanho_doze_muitos_grupos": "passed",
+  "test_gerado.py::test_r1_encode_igual_ao_oraculo_ceil_para_tamanhos_0_a_15": "passed",
+  "test_gerado.py::test_r1_encode_preserva_comprimento_da_entrada": "passed",
+  "test_gerado.py::test_r1_encode_grupo_extra_nao_altera_saida_em_multiplo_de_tres": "passed",
+  "test_gerado.py::test_r1_decode_preserva_comprimento_da_entrada": "passed",
+  "test_gerado.py::test_r1_roundtrip_valores_grandes_cobrem_muitos_grupos": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_roundtrip_grupo_completo_abc": [
+   {
+    "s": "bca"
+   }
+  ],
+  "test_gerado.py::test_r1_decode_de_string_codificada_conhecida": [
+   {
+    "s": "bca"
+   }
+  ],
+  "test_gerado.py::test_r1_decode_string_vazia": [
+   {
+    "s": ""
+   }
+  ],
+  "test_gerado.py::test_r1_decode_string_de_um_caractere": [
+   {
+    "s": "a"
+   },
+   {
+    "s": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_decode_string_de_dois_caracteres": [
+   {
+    "s": "ab"
+   },
+   {
+    "s": "ab"
+   }
+  ],
+  "test_gerado.py::test_r1_roundtrip_tamanho_multiplo_de_tres_mais_um": [
+   {
+    "s": "bcad"
+   }
+  ],
+  "test_gerado.py::test_r1_roundtrip_tamanho_multiplo_de_tres_mais_dois": [
+   {
+    "s": "bcade"
+   }
+  ],
+  "test_gerado.py::test_r1_roundtrip_multiplos_grupos_completos": [
+   {
+    "s": "bcaefd"
+   },
+   {
+    "s": "bcaefdhig"
+   }
+  ],
+  "test_gerado.py::test_r1_roundtrip_valores_limite_de_tamanho": [
+   {
+    "s": ""
+   },
+   {
+    "s": "a"
+   },
+   {
+    "s": "ab"
+   },
+   {
+    "s": "bca"
+   },
+   {
+    "s": "bcad"
+   }
+  ],
+  "test_gerado.py::test_r1_roundtrip_mesmo_caractere_repetido": [
+   {
+    "s": "aaa"
+   },
+   {
+    "s": "aaaaaa"
+   }
+  ],
+  "test_gerado.py::test_r1_roundtrip_caracteres_especiais_e_unicode": [
+   {
+    "s": " ba!c"
+   },
+   {
+    "s": "ãõçé"
+   }
+  ],
+  "test_gerado.py::test_r1_roundtrip_digitos_e_maiusculas": [
+   {
+    "s": "BCA231yzx"
+   }
+  ],
+  "test_gerado.py::test_r1_decode_nao_altera_entrada_de_comprimento_nao_codificado_arbitrario": [
+   {
+    "s": "xyz"
+   }
+  ],
+  "test_gerado.py::test_r1_decode_tipo_invalido_levanta_erro": [
+   {
+    "s": null
+   },
+   {
+    "s": 123
+   }
+  ],
+  "test_gerado.py::test_r1_decode_valor_fixo_grupo_completo_unico": [
+   {
+    "s": "bca"
+   }
+  ],
+  "test_gerado.py::test_r1_decode_valor_fixo_dois_grupos_completos": [
+   {
+    "s": "bcaefd"
+   }
+  ],
+  "test_gerado.py::test_r1_decode_valor_fixo_grupo_completo_mais_um_caractere": [
+   {
+    "s": "bcad"
+   }
+  ],
+  "test_gerado.py::test_r1_decode_valor_fixo_grupo_completo_mais_dois_caracteres": [
+   {
+    "s": "bcade"
+   }
+  ],
+  "test_gerado.py::test_r1_decode_valor_fixo_tres_grupos_com_resto": [
+   {
+    "s": "bcaefdg"
+   }
+  ],
+  "test_gerado.py::test_r1_roundtrip_tamanhos_que_exercitam_numero_de_grupos": [
+   {
+    "s": "a"
+   },
+   {
+    "s": "ab"
+   },
+   {
+    "s": "bca"
+   },
+   {
+    "s": "bcad"
+   },
+   {
+    "s": "bcade"
+   }
+  ],
+  "test_gerado.py::test_r1_roundtrip_tamanho_doze_muitos_grupos": [
+   {
+    "s": "bcaefdhigklj"
+   }
+  ],
+  "test_gerado.py::test_r1_decode_preserva_comprimento_da_entrada": [
+   {
+    "s": ""
+   },
+   {
+    "s": "y"
+   },
+   {
+    "s": "yy"
+   },
+   {
+    "s": "yyy"
+   },
+   {
+    "s": "yyyy"
+   }
+  ],
+  "test_gerado.py::test_r1_roundtrip_valores_grandes_cobrem_muitos_grupos": [
+   {
+    "s": "bcaefdhigkljnomqrptuswxvzaycdbfgeijhlmkopnrsquvtxywabzdecghfjkimnlpqostrvwuyzxbcaefdhigkljnomqrptusv"
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": null,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 16,
+  "equivalentes": 1,
+  "mortos": 15,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

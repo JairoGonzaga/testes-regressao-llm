@@ -1,0 +1,319 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 28,
+ "n_validos": 28,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_docstring_lista_vazia": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_lista_de_tres_elementos": "passed",
+  "test_gerado.py::test_r1_caminho_lista_vazia_retorna_lista_nova": "passed",
+  "test_gerado.py::test_r1_caminho_lista_vazia_ignora_delimitador_negativo": "passed",
+  "test_gerado.py::test_r1_caminho_lista_vazia_ignora_delimitador_zero": "passed",
+  "test_gerado.py::test_r1_limite_um_elemento_nao_insere_delimitador": "passed",
+  "test_gerado.py::test_r1_limite_um_elemento_com_delimitador_zero": "passed",
+  "test_gerado.py::test_r1_limite_um_elemento_negativo": "passed",
+  "test_gerado.py::test_r1_limite_dois_elementos_insere_uma_vez": "passed",
+  "test_gerado.py::test_r1_limite_dois_elementos_com_delimitador_zero": "passed",
+  "test_gerado.py::test_r1_quatro_elementos_multiplas_iteracoes": "passed",
+  "test_gerado.py::test_r1_cinco_elementos_multiplas_iteracoes": "passed",
+  "test_gerado.py::test_r1_delimitador_zero_entre_elementos": "passed",
+  "test_gerado.py::test_r1_delimitador_negativo_entre_elementos": "passed",
+  "test_gerado.py::test_r1_delimitador_igual_a_elemento": "passed",
+  "test_gerado.py::test_r1_elementos_negativos": "passed",
+  "test_gerado.py::test_r1_elementos_repetidos_preservam_ordem": "passed",
+  "test_gerado.py::test_r1_inteiros_grandes": "passed",
+  "test_gerado.py::test_r1_nao_modifica_lista_original": "passed",
+  "test_gerado.py::test_r1_retorna_nova_lista_nao_alias": "passed",
+  "test_gerado.py::test_r1_tamanho_resultado_2n_menos_1[1]": "passed",
+  "test_gerado.py::test_r1_tamanho_resultado_2n_menos_1[2]": "passed",
+  "test_gerado.py::test_r1_tamanho_resultado_2n_menos_1[3]": "passed",
+  "test_gerado.py::test_r1_tamanho_resultado_2n_menos_1[5]": "passed",
+  "test_gerado.py::test_r1_tamanho_resultado_2n_menos_1[10]": "passed",
+  "test_gerado.py::test_r1_entrada_none_levanta_type_error": "passed",
+  "test_gerado.py::test_r1_delimitador_nao_inteiro_e_aceito_sem_validacao": "passed",
+  "test_gerado.py::test_r1_elementos_nao_inteiros_sao_aceitos_sem_validacao": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_docstring_lista_vazia": [
+   {
+    "numbers": [],
+    "delimeter": 4
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_lista_de_tres_elementos": [
+   {
+    "numbers": [
+     1,
+     2,
+     3
+    ],
+    "delimeter": 4
+   }
+  ],
+  "test_gerado.py::test_r1_caminho_lista_vazia_retorna_lista_nova": [
+   {
+    "numbers": [],
+    "delimeter": 7
+   }
+  ],
+  "test_gerado.py::test_r1_caminho_lista_vazia_ignora_delimitador_negativo": [
+   {
+    "numbers": [],
+    "delimeter": -1
+   }
+  ],
+  "test_gerado.py::test_r1_caminho_lista_vazia_ignora_delimitador_zero": [
+   {
+    "numbers": [],
+    "delimeter": 0
+   }
+  ],
+  "test_gerado.py::test_r1_limite_um_elemento_nao_insere_delimitador": [
+   {
+    "numbers": [
+     5
+    ],
+    "delimeter": 9
+   }
+  ],
+  "test_gerado.py::test_r1_limite_um_elemento_com_delimitador_zero": [
+   {
+    "numbers": [
+     0
+    ],
+    "delimeter": 0
+   }
+  ],
+  "test_gerado.py::test_r1_limite_um_elemento_negativo": [
+   {
+    "numbers": [
+     -3
+    ],
+    "delimeter": 2
+   }
+  ],
+  "test_gerado.py::test_r1_limite_dois_elementos_insere_uma_vez": [
+   {
+    "numbers": [
+     1,
+     2
+    ],
+    "delimeter": 4
+   }
+  ],
+  "test_gerado.py::test_r1_limite_dois_elementos_com_delimitador_zero": [
+   {
+    "numbers": [
+     10,
+     20
+    ],
+    "delimeter": 0
+   }
+  ],
+  "test_gerado.py::test_r1_quatro_elementos_multiplas_iteracoes": [
+   {
+    "numbers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "delimeter": 0
+   }
+  ],
+  "test_gerado.py::test_r1_cinco_elementos_multiplas_iteracoes": [
+   {
+    "numbers": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "delimeter": -1
+   }
+  ],
+  "test_gerado.py::test_r1_delimitador_zero_entre_elementos": [
+   {
+    "numbers": [
+     1,
+     2,
+     3
+    ],
+    "delimeter": 0
+   }
+  ],
+  "test_gerado.py::test_r1_delimitador_negativo_entre_elementos": [
+   {
+    "numbers": [
+     1,
+     2,
+     3
+    ],
+    "delimeter": -5
+   }
+  ],
+  "test_gerado.py::test_r1_delimitador_igual_a_elemento": [
+   {
+    "numbers": [
+     4,
+     4,
+     4
+    ],
+    "delimeter": 4
+   }
+  ],
+  "test_gerado.py::test_r1_elementos_negativos": [
+   {
+    "numbers": [
+     -1,
+     -2,
+     -3
+    ],
+    "delimeter": 9
+   }
+  ],
+  "test_gerado.py::test_r1_elementos_repetidos_preservam_ordem": [
+   {
+    "numbers": [
+     1,
+     1,
+     2,
+     2
+    ],
+    "delimeter": 3
+   }
+  ],
+  "test_gerado.py::test_r1_inteiros_grandes": [
+   {
+    "numbers": [
+     1000000000000000000,
+     -1000000000000000000
+    ],
+    "delimeter": 1000000000000000001
+   }
+  ],
+  "test_gerado.py::test_r1_nao_modifica_lista_original": [
+   {
+    "numbers": [
+     1,
+     2,
+     3
+    ],
+    "delimeter": 4
+   }
+  ],
+  "test_gerado.py::test_r1_retorna_nova_lista_nao_alias": [
+   {
+    "numbers": [
+     1,
+     2
+    ],
+    "delimeter": 4
+   }
+  ],
+  "test_gerado.py::test_r1_tamanho_resultado_2n_menos_1[1]": [
+   {
+    "numbers": [
+     0
+    ],
+    "delimeter": 99
+   }
+  ],
+  "test_gerado.py::test_r1_tamanho_resultado_2n_menos_1[2]": [
+   {
+    "numbers": [
+     0,
+     1
+    ],
+    "delimeter": 99
+   }
+  ],
+  "test_gerado.py::test_r1_tamanho_resultado_2n_menos_1[3]": [
+   {
+    "numbers": [
+     0,
+     1,
+     2
+    ],
+    "delimeter": 99
+   }
+  ],
+  "test_gerado.py::test_r1_tamanho_resultado_2n_menos_1[5]": [
+   {
+    "numbers": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "delimeter": 99
+   }
+  ],
+  "test_gerado.py::test_r1_tamanho_resultado_2n_menos_1[10]": [
+   {
+    "numbers": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "delimeter": 99
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_none_levanta_type_error": [
+   {
+    "numbers": null,
+    "delimeter": 4
+   }
+  ],
+  "test_gerado.py::test_r1_delimitador_nao_inteiro_e_aceito_sem_validacao": [
+   {
+    "numbers": [
+     1,
+     2
+    ],
+    "delimeter": "x"
+   }
+  ],
+  "test_gerado.py::test_r1_elementos_nao_inteiros_sao_aceitos_sem_validacao": [
+   {
+    "numbers": [
+     "a",
+     "b",
+     "c"
+    ],
+    "delimeter": "-"
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 3,
+  "equivalentes": 0,
+  "mortos": 3,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

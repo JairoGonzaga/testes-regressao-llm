@@ -1,0 +1,22 @@
+{
+ "run_id": "hef059_largest_prime_factor__AF__r1",
+ "funcao": "hef059_largest_prime_factor",
+ "condicao": "AF",
+ "repeticao": 1,
+ "piloto": false,
+ "provedor": "anthropic",
+ "modelo": "claude-haiku-5-5",
+ "temperatura": null,
+ "max_chamadas": 3,
+ "versao_prompts": "63328cdf9f",
+ "versao_regressao": null,
+ "data": "2026-11-28T23:12:33",
+ "status": "ok",
+ "chamadas": 1,
+ "tokens_entrada": 688,
+ "tokens_saida": 747,
+ "tempo_modelo_s": 3.04,
+ "tempo_total_s": 3.04,
+ "origem": "hef059_largest_prime_factor__A__r1",
+ "removidos_total": 0
+}

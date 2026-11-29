@@ -1,0 +1,24 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_r1_sequencia_laco_valores_intermediarios[8-26]",
+   "test_r1_sequencia_laco_valores_intermediarios[9-48]",
+   "test_r1_sequencia_laco_valores_intermediarios[10-92]",
+   "test_r1_sequencia_laco_valores_intermediarios[11-178]",
+   "test_r1_sequencia_laco_valores_intermediarios[12-344]",
+   "test_r1_sequencia_laco_valores_intermediarios[13-666]",
+   "test_r1_sequencia_laco_valores_intermediarios[14-1290]",
+   "test_r1_sequencia_laco_valores_intermediarios[15-2500]",
+   "test_r1_sequencia_laco_valores_intermediarios[16-4844]",
+   "test_r1_sequencia_laco_valores_intermediarios[17-9384]",
+   "test_r1_sequencia_laco_valores_intermediarios[18-18180]",
+   "test_r1_sequencia_laco_valores_intermediarios[19-35222]",
+   "test_r1_sequencia_laco_valores_intermediarios[20-68248]",
+   "test_r1_valor_grande_n30"
+  ],
+  "erro": null,
+  "mutantes_retorno": 9,
+  "sobreviventes_retorno": []
+ }
+]

@@ -1,0 +1,440 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 64,
+ "n_validos": 64,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_1_retorna_true": "passed",
+  "test_gerado.py::test_r1_exemplo_2_retorna_false": "passed",
+  "test_gerado.py::test_r1_exemplo_negativo_retorna_true": "passed",
+  "test_gerado.py::test_r1_exemplo_64_retorna_true": "passed",
+  "test_gerado.py::test_r1_exemplo_zero_retorna_true": "passed",
+  "test_gerado.py::test_r1_exemplo_180_retorna_false": "passed",
+  "test_gerado.py::test_r1_cubos_positivos_retornam_true[2]": "passed",
+  "test_gerado.py::test_r1_cubos_positivos_retornam_true[3]": "passed",
+  "test_gerado.py::test_r1_cubos_positivos_retornam_true[4]": "passed",
+  "test_gerado.py::test_r1_cubos_positivos_retornam_true[5]": "passed",
+  "test_gerado.py::test_r1_cubos_positivos_retornam_true[10]": "passed",
+  "test_gerado.py::test_r1_cubos_positivos_retornam_true[100]": "passed",
+  "test_gerado.py::test_r1_cubos_positivos_retornam_true[1000]": "passed",
+  "test_gerado.py::test_r1_cubos_negativos_retornam_true[2]": "passed",
+  "test_gerado.py::test_r1_cubos_negativos_retornam_true[3]": "passed",
+  "test_gerado.py::test_r1_cubos_negativos_retornam_true[4]": "passed",
+  "test_gerado.py::test_r1_cubos_negativos_retornam_true[5]": "passed",
+  "test_gerado.py::test_r1_cubos_negativos_retornam_true[10]": "passed",
+  "test_gerado.py::test_r1_cubos_negativos_retornam_true[100]": "passed",
+  "test_gerado.py::test_r1_cubos_negativos_retornam_true[1000]": "passed",
+  "test_gerado.py::test_r1_um_a_mais_que_cubo_retorna_false[2]": "passed",
+  "test_gerado.py::test_r1_um_a_mais_que_cubo_retorna_false[3]": "passed",
+  "test_gerado.py::test_r1_um_a_mais_que_cubo_retorna_false[4]": "passed",
+  "test_gerado.py::test_r1_um_a_mais_que_cubo_retorna_false[5]": "passed",
+  "test_gerado.py::test_r1_um_a_mais_que_cubo_retorna_false[10]": "passed",
+  "test_gerado.py::test_r1_um_a_mais_que_cubo_retorna_false[100]": "passed",
+  "test_gerado.py::test_r1_um_a_menos_que_cubo_retorna_false[2]": "passed",
+  "test_gerado.py::test_r1_um_a_menos_que_cubo_retorna_false[3]": "passed",
+  "test_gerado.py::test_r1_um_a_menos_que_cubo_retorna_false[4]": "passed",
+  "test_gerado.py::test_r1_um_a_menos_que_cubo_retorna_false[5]": "passed",
+  "test_gerado.py::test_r1_um_a_menos_que_cubo_retorna_false[10]": "passed",
+  "test_gerado.py::test_r1_um_a_menos_que_cubo_retorna_false[100]": "passed",
+  "test_gerado.py::test_r1_negativo_um_a_mais_que_cubo_retorna_false[2]": "passed",
+  "test_gerado.py::test_r1_negativo_um_a_mais_que_cubo_retorna_false[3]": "passed",
+  "test_gerado.py::test_r1_negativo_um_a_mais_que_cubo_retorna_false[4]": "passed",
+  "test_gerado.py::test_r1_negativo_um_a_mais_que_cubo_retorna_false[5]": "passed",
+  "test_gerado.py::test_r1_negativo_um_a_mais_que_cubo_retorna_false[10]": "passed",
+  "test_gerado.py::test_r1_negativo_um_a_mais_que_cubo_retorna_false[100]": "passed",
+  "test_gerado.py::test_r1_negativo_um_a_menos_que_cubo_retorna_false[2]": "passed",
+  "test_gerado.py::test_r1_negativo_um_a_menos_que_cubo_retorna_false[3]": "passed",
+  "test_gerado.py::test_r1_negativo_um_a_menos_que_cubo_retorna_false[4]": "passed",
+  "test_gerado.py::test_r1_negativo_um_a_menos_que_cubo_retorna_false[5]": "passed",
+  "test_gerado.py::test_r1_negativo_um_a_menos_que_cubo_retorna_false[10]": "passed",
+  "test_gerado.py::test_r1_negativo_um_a_menos_que_cubo_retorna_false[100]": "passed",
+  "test_gerado.py::test_r1_negativo_equivale_ao_positivo_correspondente": "passed",
+  "test_gerado.py::test_r1_negativo_nao_cubo_equivale_ao_positivo": "passed",
+  "test_gerado.py::test_r1_zero_e_cubo_perfeito": "passed",
+  "test_gerado.py::test_r1_um_e_cubo_perfeito": "passed",
+  "test_gerado.py::test_r1_menos_um_e_cubo_perfeito": "passed",
+  "test_gerado.py::test_r1_pequenos_nao_cubos_retornam_false[2]": "passed",
+  "test_gerado.py::test_r1_pequenos_nao_cubos_retornam_false[3]": "passed",
+  "test_gerado.py::test_r1_pequenos_nao_cubos_retornam_false[4]": "passed",
+  "test_gerado.py::test_r1_pequenos_nao_cubos_retornam_false[5]": "passed",
+  "test_gerado.py::test_r1_pequenos_nao_cubos_retornam_false[6]": "passed",
+  "test_gerado.py::test_r1_pequenos_nao_cubos_retornam_false[7_0]": "passed",
+  "test_gerado.py::test_r1_pequenos_nao_cubos_retornam_false[7_1]": "passed",
+  "test_gerado.py::test_r1_pequenos_nao_cubos_retornam_false[9]": "passed",
+  "test_gerado.py::test_r1_oito_e_cubo_perfeito": "passed",
+  "test_gerado.py::test_r1_cubo_grande_positivo_retorna_true": "passed",
+  "test_gerado.py::test_r1_cubo_grande_negativo_retorna_true": "passed",
+  "test_gerado.py::test_r1_grande_nao_cubo_retorna_false": "passed",
+  "test_gerado.py::test_r1_grande_negativo_nao_cubo_retorna_false": "passed",
+  "test_gerado.py::test_r1_retorno_e_booleano_para_cubo": "passed",
+  "test_gerado.py::test_r1_retorno_e_booleano_para_nao_cubo": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_1_retorna_true": [
+   {
+    "a": 1
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_2_retorna_false": [
+   {
+    "a": 2
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_negativo_retorna_true": [
+   {
+    "a": -1
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_64_retorna_true": [
+   {
+    "a": 64
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_zero_retorna_true": [
+   {
+    "a": 0
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_180_retorna_false": [
+   {
+    "a": 180
+   }
+  ],
+  "test_gerado.py::test_r1_cubos_positivos_retornam_true[2]": [
+   {
+    "a": 8
+   }
+  ],
+  "test_gerado.py::test_r1_cubos_positivos_retornam_true[3]": [
+   {
+    "a": 27
+   }
+  ],
+  "test_gerado.py::test_r1_cubos_positivos_retornam_true[4]": [
+   {
+    "a": 64
+   }
+  ],
+  "test_gerado.py::test_r1_cubos_positivos_retornam_true[5]": [
+   {
+    "a": 125
+   }
+  ],
+  "test_gerado.py::test_r1_cubos_positivos_retornam_true[10]": [
+   {
+    "a": 1000
+   }
+  ],
+  "test_gerado.py::test_r1_cubos_positivos_retornam_true[100]": [
+   {
+    "a": 1000000
+   }
+  ],
+  "test_gerado.py::test_r1_cubos_positivos_retornam_true[1000]": [
+   {
+    "a": 1000000000
+   }
+  ],
+  "test_gerado.py::test_r1_cubos_negativos_retornam_true[2]": [
+   {
+    "a": -8
+   }
+  ],
+  "test_gerado.py::test_r1_cubos_negativos_retornam_true[3]": [
+   {
+    "a": -27
+   }
+  ],
+  "test_gerado.py::test_r1_cubos_negativos_retornam_true[4]": [
+   {
+    "a": -64
+   }
+  ],
+  "test_gerado.py::test_r1_cubos_negativos_retornam_true[5]": [
+   {
+    "a": -125
+   }
+  ],
+  "test_gerado.py::test_r1_cubos_negativos_retornam_true[10]": [
+   {
+    "a": -1000
+   }
+  ],
+  "test_gerado.py::test_r1_cubos_negativos_retornam_true[100]": [
+   {
+    "a": -1000000
+   }
+  ],
+  "test_gerado.py::test_r1_cubos_negativos_retornam_true[1000]": [
+   {
+    "a": -1000000000
+   }
+  ],
+  "test_gerado.py::test_r1_um_a_mais_que_cubo_retorna_false[2]": [
+   {
+    "a": 9
+   }
+  ],
+  "test_gerado.py::test_r1_um_a_mais_que_cubo_retorna_false[3]": [
+   {
+    "a": 28
+   }
+  ],
+  "test_gerado.py::test_r1_um_a_mais_que_cubo_retorna_false[4]": [
+   {
+    "a": 65
+   }
+  ],
+  "test_gerado.py::test_r1_um_a_mais_que_cubo_retorna_false[5]": [
+   {
+    "a": 126
+   }
+  ],
+  "test_gerado.py::test_r1_um_a_mais_que_cubo_retorna_false[10]": [
+   {
+    "a": 1001
+   }
+  ],
+  "test_gerado.py::test_r1_um_a_mais_que_cubo_retorna_false[100]": [
+   {
+    "a": 1000001
+   }
+  ],
+  "test_gerado.py::test_r1_um_a_menos_que_cubo_retorna_false[2]": [
+   {
+    "a": 7
+   }
+  ],
+  "test_gerado.py::test_r1_um_a_menos_que_cubo_retorna_false[3]": [
+   {
+    "a": 26
+   }
+  ],
+  "test_gerado.py::test_r1_um_a_menos_que_cubo_retorna_false[4]": [
+   {
+    "a": 63
+   }
+  ],
+  "test_gerado.py::test_r1_um_a_menos_que_cubo_retorna_false[5]": [
+   {
+    "a": 124
+   }
+  ],
+  "test_gerado.py::test_r1_um_a_menos_que_cubo_retorna_false[10]": [
+   {
+    "a": 999
+   }
+  ],
+  "test_gerado.py::test_r1_um_a_menos_que_cubo_retorna_false[100]": [
+   {
+    "a": 999999
+   }
+  ],
+  "test_gerado.py::test_r1_negativo_um_a_mais_que_cubo_retorna_false[2]": [
+   {
+    "a": -7
+   }
+  ],
+  "test_gerado.py::test_r1_negativo_um_a_mais_que_cubo_retorna_false[3]": [
+   {
+    "a": -26
+   }
+  ],
+  "test_gerado.py::test_r1_negativo_um_a_mais_que_cubo_retorna_false[4]": [
+   {
+    "a": -63
+   }
+  ],
+  "test_gerado.py::test_r1_negativo_um_a_mais_que_cubo_retorna_false[5]": [
+   {
+    "a": -124
+   }
+  ],
+  "test_gerado.py::test_r1_negativo_um_a_mais_que_cubo_retorna_false[10]": [
+   {
+    "a": -999
+   }
+  ],
+  "test_gerado.py::test_r1_negativo_um_a_mais_que_cubo_retorna_false[100]": [
+   {
+    "a": -999999
+   }
+  ],
+  "test_gerado.py::test_r1_negativo_um_a_menos_que_cubo_retorna_false[2]": [
+   {
+    "a": -9
+   }
+  ],
+  "test_gerado.py::test_r1_negativo_um_a_menos_que_cubo_retorna_false[3]": [
+   {
+    "a": -28
+   }
+  ],
+  "test_gerado.py::test_r1_negativo_um_a_menos_que_cubo_retorna_false[4]": [
+   {
+    "a": -65
+   }
+  ],
+  "test_gerado.py::test_r1_negativo_um_a_menos_que_cubo_retorna_false[5]": [
+   {
+    "a": -126
+   }
+  ],
+  "test_gerado.py::test_r1_negativo_um_a_menos_que_cubo_retorna_false[10]": [
+   {
+    "a": -1001
+   }
+  ],
+  "test_gerado.py::test_r1_negativo_um_a_menos_que_cubo_retorna_false[100]": [
+   {
+    "a": -1000001
+   }
+  ],
+  "test_gerado.py::test_r1_negativo_equivale_ao_positivo_correspondente": [
+   {
+    "a": -1
+   },
+   {
+    "a": 1
+   },
+   {
+    "a": -2
+   },
+   {
+    "a": 2
+   },
+   {
+    "a": -3
+   }
+  ],
+  "test_gerado.py::test_r1_negativo_nao_cubo_equivale_ao_positivo": [
+   {
+    "a": -2
+   },
+   {
+    "a": 2
+   },
+   {
+    "a": -7
+   },
+   {
+    "a": 7
+   },
+   {
+    "a": -9
+   }
+  ],
+  "test_gerado.py::test_r1_zero_e_cubo_perfeito": [
+   {
+    "a": 0
+   }
+  ],
+  "test_gerado.py::test_r1_um_e_cubo_perfeito": [
+   {
+    "a": 1
+   }
+  ],
+  "test_gerado.py::test_r1_menos_um_e_cubo_perfeito": [
+   {
+    "a": -1
+   }
+  ],
+  "test_gerado.py::test_r1_pequenos_nao_cubos_retornam_false[2]": [
+   {
+    "a": 2
+   }
+  ],
+  "test_gerado.py::test_r1_pequenos_nao_cubos_retornam_false[3]": [
+   {
+    "a": 3
+   }
+  ],
+  "test_gerado.py::test_r1_pequenos_nao_cubos_retornam_false[4]": [
+   {
+    "a": 4
+   }
+  ],
+  "test_gerado.py::test_r1_pequenos_nao_cubos_retornam_false[5]": [
+   {
+    "a": 5
+   }
+  ],
+  "test_gerado.py::test_r1_pequenos_nao_cubos_retornam_false[6]": [
+   {
+    "a": 6
+   }
+  ],
+  "test_gerado.py::test_r1_pequenos_nao_cubos_retornam_false[7_0]": [
+   {
+    "a": 7
+   }
+  ],
+  "test_gerado.py::test_r1_pequenos_nao_cubos_retornam_false[7_1]": [
+   {
+    "a": 7
+   }
+  ],
+  "test_gerado.py::test_r1_pequenos_nao_cubos_retornam_false[9]": [
+   {
+    "a": 9
+   }
+  ],
+  "test_gerado.py::test_r1_oito_e_cubo_perfeito": [
+   {
+    "a": 8
+   }
+  ],
+  "test_gerado.py::test_r1_cubo_grande_positivo_retorna_true": [
+   {
+    "a": 1000000000
+   }
+  ],
+  "test_gerado.py::test_r1_cubo_grande_negativo_retorna_true": [
+   {
+    "a": -1000000000
+   }
+  ],
+  "test_gerado.py::test_r1_grande_nao_cubo_retorna_false": [
+   {
+    "a": 1000000001
+   }
+  ],
+  "test_gerado.py::test_r1_grande_negativo_nao_cubo_retorna_false": [
+   {
+    "a": -1000000001
+   }
+  ],
+  "test_gerado.py::test_r1_retorno_e_booleano_para_cubo": [
+   {
+    "a": 27
+   }
+  ],
+  "test_gerado.py::test_r1_retorno_e_booleano_para_nao_cubo": [
+   {
+    "a": 28
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": null,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 6,
+  "equivalentes": 0,
+  "mortos": 6,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

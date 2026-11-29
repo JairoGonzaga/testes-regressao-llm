@@ -1,0 +1,15 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_r1_y_no_meio_nao_conta",
+   "test_r1_y_final_minusculo_com_vogais",
+   "test_r1_y_final_maiusculo_com_vogais",
+   "test_r1_y_inicial_seguido_de_vogal_e_y_final",
+   "test_r1_caractere_nao_ascii_nao_conta"
+  ],
+  "erro": null,
+  "mutantes_retorno": 6,
+  "sobreviventes_retorno": []
+ }
+]

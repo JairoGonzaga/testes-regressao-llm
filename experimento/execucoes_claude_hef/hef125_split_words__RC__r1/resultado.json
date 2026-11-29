@@ -1,0 +1,217 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 30,
+ "n_validos": 30,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_docstring_espaco": "passed",
+  "test_gerado.py::test_r1_espaco_com_virgula_prioriza_espaco": "passed",
+  "test_gerado.py::test_r1_multiplos_espacos_consecutivos": "passed",
+  "test_gerado.py::test_r1_espaco_no_inicio_e_fim_ignorado": "passed",
+  "test_gerado.py::test_r1_apenas_espacos_retorna_lista_vazia": "passed",
+  "test_gerado.py::test_r1_um_unico_espaco_limite_inferior": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_virgula": "passed",
+  "test_gerado.py::test_r1_virgulas_multiplas": "passed",
+  "test_gerado.py::test_r1_virgulas_consecutivas_colapsam": "passed",
+  "test_gerado.py::test_r1_virgula_no_inicio_e_fim": "passed",
+  "test_gerado.py::test_r1_apenas_virgulas_retorna_lista_vazia": "passed",
+  "test_gerado.py::test_r1_um_unico_virgula_limite_inferior": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_contagem": "passed",
+  "test_gerado.py::test_r1_string_vazia_retorna_zero": "passed",
+  "test_gerado.py::test_r1_uma_letra_par_ord_conta": "passed",
+  "test_gerado.py::test_r1_uma_letra_impar_ord_nao_conta": "passed",
+  "test_gerado.py::test_r1_todas_as_minusculas": "passed",
+  "test_gerado.py::test_r1_apenas_maiusculas_retorna_zero": "passed",
+  "test_gerado.py::test_r1_digitos_e_simbolos_nao_contam": "passed",
+  "test_gerado.py::test_r1_mistura_maiusculas_minusculas_conta_so_minusculas": "passed",
+  "test_gerado.py::test_r1_limite_a_e_z": "passed",
+  "test_gerado.py::test_r1_caracteres_acentuados_minusculos": "passed",
+  "test_gerado.py::test_r1_contagem_repetida_conta_cada_ocorrencia": "passed",
+  "test_gerado.py::test_r1_contagem_nao_separa_por_espaco_mas_espaco_nunca_chega_aqui": "passed",
+  "test_gerado.py::test_r1_retorno_lista_quando_ha_espaco": "passed",
+  "test_gerado.py::test_r1_retorno_lista_quando_ha_virgula": "passed",
+  "test_gerado.py::test_r1_retorno_int_quando_sem_separadores": "passed",
+  "test_gerado.py::test_r1_entrada_none_levanta_type_error": "passed",
+  "test_gerado.py::test_r1_entrada_inteiro_levanta_type_error": "passed",
+  "test_gerado.py::test_r1_entrada_lista_levanta_type_error": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_docstring_espaco": [
+   {
+    "txt": "Hello world!"
+   }
+  ],
+  "test_gerado.py::test_r1_espaco_com_virgula_prioriza_espaco": [
+   {
+    "txt": "Hello,world! foo"
+   }
+  ],
+  "test_gerado.py::test_r1_multiplos_espacos_consecutivos": [
+   {
+    "txt": "a   b    c"
+   }
+  ],
+  "test_gerado.py::test_r1_espaco_no_inicio_e_fim_ignorado": [
+   {
+    "txt": "  Hello world  "
+   }
+  ],
+  "test_gerado.py::test_r1_apenas_espacos_retorna_lista_vazia": [
+   {
+    "txt": "     "
+   }
+  ],
+  "test_gerado.py::test_r1_um_unico_espaco_limite_inferior": [
+   {
+    "txt": "a b"
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_virgula": [
+   {
+    "txt": "Hello,world!"
+   }
+  ],
+  "test_gerado.py::test_r1_virgulas_multiplas": [
+   {
+    "txt": "a,b,c,d"
+   }
+  ],
+  "test_gerado.py::test_r1_virgulas_consecutivas_colapsam": [
+   {
+    "txt": "a,,b"
+   }
+  ],
+  "test_gerado.py::test_r1_virgula_no_inicio_e_fim": [
+   {
+    "txt": ",a,b,"
+   }
+  ],
+  "test_gerado.py::test_r1_apenas_virgulas_retorna_lista_vazia": [
+   {
+    "txt": ",,,"
+   }
+  ],
+  "test_gerado.py::test_r1_um_unico_virgula_limite_inferior": [
+   {
+    "txt": "a,b"
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_contagem": [
+   {
+    "txt": "abcdef"
+   }
+  ],
+  "test_gerado.py::test_r1_string_vazia_retorna_zero": [
+   {
+    "txt": ""
+   }
+  ],
+  "test_gerado.py::test_r1_uma_letra_par_ord_conta": [
+   {
+    "txt": "b"
+   }
+  ],
+  "test_gerado.py::test_r1_uma_letra_impar_ord_nao_conta": [
+   {
+    "txt": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_todas_as_minusculas": [
+   {
+    "txt": "abcdefghijklmnopqrstuvwxyz"
+   }
+  ],
+  "test_gerado.py::test_r1_apenas_maiusculas_retorna_zero": [
+   {
+    "txt": "ABCDEF"
+   }
+  ],
+  "test_gerado.py::test_r1_digitos_e_simbolos_nao_contam": [
+   {
+    "txt": "123!@#"
+   }
+  ],
+  "test_gerado.py::test_r1_mistura_maiusculas_minusculas_conta_so_minusculas": [
+   {
+    "txt": "BbDd"
+   }
+  ],
+  "test_gerado.py::test_r1_limite_a_e_z": [
+   {
+    "txt": "az"
+   }
+  ],
+  "test_gerado.py::test_r1_caracteres_acentuados_minusculos": [
+   {
+    "txt": "é"
+   },
+   {
+    "txt": "ê"
+   }
+  ],
+  "test_gerado.py::test_r1_contagem_repetida_conta_cada_ocorrencia": [
+   {
+    "txt": "bbbb"
+   }
+  ],
+  "test_gerado.py::test_r1_contagem_nao_separa_por_espaco_mas_espaco_nunca_chega_aqui": [
+   {
+    "txt": "ab cd"
+   }
+  ],
+  "test_gerado.py::test_r1_retorno_lista_quando_ha_espaco": [
+   {
+    "txt": "x y"
+   }
+  ],
+  "test_gerado.py::test_r1_retorno_lista_quando_ha_virgula": [
+   {
+    "txt": "x,y"
+   }
+  ],
+  "test_gerado.py::test_r1_retorno_int_quando_sem_separadores": [
+   {
+    "txt": "xy"
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_none_levanta_type_error": [
+   {
+    "txt": null
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_inteiro_levanta_type_error": [
+   {
+    "txt": 123
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_lista_levanta_type_error": [
+   {
+    "txt": [
+     "a"
+    ]
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 11,
+  "equivalentes": 0,
+  "mortos": 11,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

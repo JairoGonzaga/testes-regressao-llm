@@ -1,0 +1,22 @@
+{
+ "run_id": "hef052_below_threshold__RC__r1",
+ "funcao": "hef052_below_threshold",
+ "condicao": "RC",
+ "repeticao": 1,
+ "piloto": false,
+ "provedor": "anthropic",
+ "modelo": "claude-haiku-5-5",
+ "temperatura": null,
+ "max_chamadas": 3,
+ "versao_prompts": "63328cdf9f",
+ "versao_regressao": "96ca3dde2e",
+ "data": "2026-11-28T23:16:38",
+ "status": "ok",
+ "rodadas": 0,
+ "removidos_total": 0,
+ "chamadas": 1,
+ "tokens_entrada": 890,
+ "tokens_saida": 1805,
+ "tempo_modelo_s": 6.92,
+ "tempo_total_s": 17.45
+}

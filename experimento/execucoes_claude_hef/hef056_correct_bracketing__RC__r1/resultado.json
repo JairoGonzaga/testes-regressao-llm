@@ -1,0 +1,242 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 34,
+ "n_validos": 34,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_docstring_um_abre_sem_fecha": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_par_simples": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_aninhados_e_sequenciais": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_fecha_antes_de_abrir": "passed",
+  "test_gerado.py::test_r1_string_vazia_retorna_true": "passed",
+  "test_gerado.py::test_r1_apenas_fechamento_retorna_false": "passed",
+  "test_gerado.py::test_r1_apenas_fechamentos_multiplos_retorna_false": "passed",
+  "test_gerado.py::test_r1_apenas_aberturas_retorna_false": "passed",
+  "test_gerado.py::test_r1_depth_zero_ao_final_retorna_true[<>]": "passed",
+  "test_gerado.py::test_r1_depth_zero_ao_final_retorna_true[<><>]": "passed",
+  "test_gerado.py::test_r1_depth_zero_ao_final_retorna_true[<<>>]": "passed",
+  "test_gerado.py::test_r1_depth_zero_ao_final_retorna_true[<<><>>]": "passed",
+  "test_gerado.py::test_r1_depth_zero_ao_final_retorna_true[<><><>]": "passed",
+  "test_gerado.py::test_r1_depth_menos_um_no_meio_retorna_false": "passed",
+  "test_gerado.py::test_r1_depth_zero_com_fechamento_extra_no_fim_retorna_false": "passed",
+  "test_gerado.py::test_r1_depth_zero_mas_com_fechamento_antes_retorna_false": "passed",
+  "test_gerado.py::test_r1_depth_positivo_sem_negativos_retorna_false": "passed",
+  "test_gerado.py::test_r1_aninhamento_profundo_valido_retorna_true": "passed",
+  "test_gerado.py::test_r1_aninhamento_profundo_invalido_retorna_false": "passed",
+  "test_gerado.py::test_r1_caractere_nao_abertura_e_tratado_como_fechamento[>]": "passed",
+  "test_gerado.py::test_r1_caractere_nao_abertura_e_tratado_como_fechamento[a]": "passed",
+  "test_gerado.py::test_r1_caractere_nao_abertura_e_tratado_como_fechamento[ ]": "passed",
+  "test_gerado.py::test_r1_caractere_nao_abertura_e_tratado_como_fechamento[1]": "passed",
+  "test_gerado.py::test_r1_caractere_nao_abertura_e_tratado_como_fechamento[]]": "passed",
+  "test_gerado.py::test_r1_caractere_nao_abertura_e_tratado_como_fechamento[)]": "passed",
+  "test_gerado.py::test_r1_outros_caracteres_com_abertura_compensando_retorna_true": "passed",
+  "test_gerado.py::test_r1_outros_caracteres_sem_abertura_retorna_false": "passed",
+  "test_gerado.py::test_r1_espacos_sao_tratados_como_fechamento": "passed",
+  "test_gerado.py::test_r1_espacos_compensados_por_abertura_retorna_true": "passed",
+  "test_gerado.py::test_entrada_none_levanta_type_error": "passed",
+  "test_gerado.py::test_lista_de_strings_iteravel_comportamento_atual": "passed",
+  "test_gerado.py::test_lista_de_strings_com_fechamento_extra_retorna_false": "passed",
+  "test_gerado.py::test_entrada_inteiro_levanta_type_error": "passed",
+  "test_gerado.py::test_caractere_unicode_tratado_como_fechamento": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_docstring_um_abre_sem_fecha": [
+   {
+    "brackets": "<"
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_par_simples": [
+   {
+    "brackets": "<>"
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_aninhados_e_sequenciais": [
+   {
+    "brackets": "<<><>>"
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_fecha_antes_de_abrir": [
+   {
+    "brackets": "><<>"
+   }
+  ],
+  "test_gerado.py::test_r1_string_vazia_retorna_true": [
+   {
+    "brackets": ""
+   }
+  ],
+  "test_gerado.py::test_r1_apenas_fechamento_retorna_false": [
+   {
+    "brackets": ">"
+   }
+  ],
+  "test_gerado.py::test_r1_apenas_fechamentos_multiplos_retorna_false": [
+   {
+    "brackets": ">>>"
+   }
+  ],
+  "test_gerado.py::test_r1_apenas_aberturas_retorna_false": [
+   {
+    "brackets": "<<<"
+   }
+  ],
+  "test_gerado.py::test_r1_depth_zero_ao_final_retorna_true[<>]": [
+   {
+    "brackets": "<>"
+   }
+  ],
+  "test_gerado.py::test_r1_depth_zero_ao_final_retorna_true[<><>]": [
+   {
+    "brackets": "<><>"
+   }
+  ],
+  "test_gerado.py::test_r1_depth_zero_ao_final_retorna_true[<<>>]": [
+   {
+    "brackets": "<<>>"
+   }
+  ],
+  "test_gerado.py::test_r1_depth_zero_ao_final_retorna_true[<<><>>]": [
+   {
+    "brackets": "<<><>>"
+   }
+  ],
+  "test_gerado.py::test_r1_depth_zero_ao_final_retorna_true[<><><>]": [
+   {
+    "brackets": "<><><>"
+   }
+  ],
+  "test_gerado.py::test_r1_depth_menos_um_no_meio_retorna_false": [
+   {
+    "brackets": "><"
+   }
+  ],
+  "test_gerado.py::test_r1_depth_zero_com_fechamento_extra_no_fim_retorna_false": [
+   {
+    "brackets": "<>>"
+   }
+  ],
+  "test_gerado.py::test_r1_depth_zero_mas_com_fechamento_antes_retorna_false": [
+   {
+    "brackets": "><"
+   }
+  ],
+  "test_gerado.py::test_r1_depth_positivo_sem_negativos_retorna_false": [
+   {
+    "brackets": "<><<"
+   }
+  ],
+  "test_gerado.py::test_r1_aninhamento_profundo_valido_retorna_true": [
+   {
+    "brackets": "<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>"
+   }
+  ],
+  "test_gerado.py::test_r1_aninhamento_profundo_invalido_retorna_false": [
+   {
+    "brackets": "<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>"
+   }
+  ],
+  "test_gerado.py::test_r1_caractere_nao_abertura_e_tratado_como_fechamento[>]": [
+   {
+    "brackets": ">"
+   }
+  ],
+  "test_gerado.py::test_r1_caractere_nao_abertura_e_tratado_como_fechamento[a]": [
+   {
+    "brackets": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_caractere_nao_abertura_e_tratado_como_fechamento[ ]": [
+   {
+    "brackets": " "
+   }
+  ],
+  "test_gerado.py::test_r1_caractere_nao_abertura_e_tratado_como_fechamento[1]": [
+   {
+    "brackets": "1"
+   }
+  ],
+  "test_gerado.py::test_r1_caractere_nao_abertura_e_tratado_como_fechamento[]]": [
+   {
+    "brackets": "]"
+   }
+  ],
+  "test_gerado.py::test_r1_caractere_nao_abertura_e_tratado_como_fechamento[)]": [
+   {
+    "brackets": ")"
+   }
+  ],
+  "test_gerado.py::test_r1_outros_caracteres_com_abertura_compensando_retorna_true": [
+   {
+    "brackets": "<a"
+   }
+  ],
+  "test_gerado.py::test_r1_outros_caracteres_sem_abertura_retorna_false": [
+   {
+    "brackets": "a<"
+   }
+  ],
+  "test_gerado.py::test_r1_espacos_sao_tratados_como_fechamento": [
+   {
+    "brackets": " "
+   }
+  ],
+  "test_gerado.py::test_r1_espacos_compensados_por_abertura_retorna_true": [
+   {
+    "brackets": "< "
+   }
+  ],
+  "test_gerado.py::test_entrada_none_levanta_type_error": [
+   {
+    "brackets": null
+   }
+  ],
+  "test_gerado.py::test_lista_de_strings_iteravel_comportamento_atual": [
+   {
+    "brackets": [
+     "<",
+     ">"
+    ]
+   }
+  ],
+  "test_gerado.py::test_lista_de_strings_com_fechamento_extra_retorna_false": [
+   {
+    "brackets": [
+     ">",
+     "<"
+    ]
+   }
+  ],
+  "test_gerado.py::test_entrada_inteiro_levanta_type_error": [
+   {
+    "brackets": 5
+   }
+  ],
+  "test_gerado.py::test_caractere_unicode_tratado_como_fechamento": [
+   {
+    "brackets": "é"
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 12,
+  "equivalentes": 0,
+  "mortos": 12,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

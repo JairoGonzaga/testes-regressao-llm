@@ -1,0 +1,429 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 32,
+ "n_validos": 32,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_docstring_1": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_2": "passed",
+  "test_gerado.py::test_r1_lista_vazia_retorna_lista_vazia": "passed",
+  "test_gerado.py::test_r1_todos_elementos_validos": "passed",
+  "test_gerado.py::test_r1_nenhum_elemento_valido": "passed",
+  "test_gerado.py::test_r1_mistura_valido_invalido": "passed",
+  "test_gerado.py::test_r1_limite_digito_zero_invalida": "passed",
+  "test_gerado.py::test_r1_limite_digito_um_valida": "passed",
+  "test_gerado.py::test_r1_limite_digito_nove_valida": "passed",
+  "test_gerado.py::test_r1_limite_digito_oito_invalida": "passed",
+  "test_gerado.py::test_r1_limite_digito_dois_invalida": "passed",
+  "test_gerado.py::test_r1_um_digito_par_no_meio_invalida_numero": "passed",
+  "test_gerado.py::test_r1_todos_digitos_pares_exceto_ultimo": "passed",
+  "test_gerado.py::test_r1_numero_todo_impar_multiplos_digitos": "passed",
+  "test_gerado.py::test_r1_numero_com_zero_no_final_invalida": "passed",
+  "test_gerado.py::test_r1_ordenacao_crescente_basica": "passed",
+  "test_gerado.py::test_r1_ordenacao_ocorre_apos_filtro": "passed",
+  "test_gerado.py::test_r1_ordenacao_numerica_nao_lexicografica": "passed",
+  "test_gerado.py::test_r1_ordenacao_lexicografica_difere_da_numerica": "passed",
+  "test_gerado.py::test_r1_elementos_repetidos_sao_mantidos": "passed",
+  "test_gerado.py::test_r1_repeticao_de_elemento_invalido_nao_aparece": "passed",
+  "test_gerado.py::test_r1_unico_elemento_valido": "passed",
+  "test_gerado.py::test_r1_unico_elemento_invalido": "passed",
+  "test_gerado.py::test_r1_zero_isolado_invalido": "passed",
+  "test_gerado.py::test_r1_elemento_zero_com_validos": "passed",
+  "test_gerado.py::test_r1_lista_grande_de_validos_mantem_ordem": "passed",
+  "test_gerado.py::test_r1_parametrizado_casos_diversos[entrada0-esperado0]": "passed",
+  "test_gerado.py::test_r1_parametrizado_casos_diversos[entrada1-esperado1]": "passed",
+  "test_gerado.py::test_r1_parametrizado_casos_diversos[entrada2-esperado2]": "passed",
+  "test_gerado.py::test_r1_parametrizado_casos_diversos[entrada3-esperado3]": "passed",
+  "test_gerado.py::test_r1_parametrizado_casos_diversos[entrada4-esperado4]": "passed",
+  "test_gerado.py::test_r1_parametrizado_casos_diversos[entrada5-esperado5]": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_docstring_1": [
+   {
+    "x": [
+     15,
+     33,
+     1422,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_2": [
+   {
+    "x": [
+     152,
+     323,
+     1422,
+     10
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lista_vazia_retorna_lista_vazia": [
+   {
+    "x": []
+   }
+  ],
+  "test_gerado.py::test_r1_todos_elementos_validos": [
+   {
+    "x": [
+     1,
+     3,
+     5,
+     7,
+     9
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_nenhum_elemento_valido": [
+   {
+    "x": [
+     2,
+     4,
+     6,
+     8,
+     0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_mistura_valido_invalido": [
+   {
+    "x": [
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_limite_digito_zero_invalida": [
+   {
+    "x": [
+     10
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_limite_digito_um_valida": [
+   {
+    "x": [
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_limite_digito_nove_valida": [
+   {
+    "x": [
+     9
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_limite_digito_oito_invalida": [
+   {
+    "x": [
+     8
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_limite_digito_dois_invalida": [
+   {
+    "x": [
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_um_digito_par_no_meio_invalida_numero": [
+   {
+    "x": [
+     1351
+    ]
+   },
+   {
+    "x": [
+     1352
+    ]
+   },
+   {
+    "x": [
+     2135
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_todos_digitos_pares_exceto_ultimo": [
+   {
+    "x": [
+     2468,
+     9
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_numero_todo_impar_multiplos_digitos": [
+   {
+    "x": [
+     13579
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_numero_com_zero_no_final_invalida": [
+   {
+    "x": [
+     130
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_ordenacao_crescente_basica": [
+   {
+    "x": [
+     33,
+     15,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_ordenacao_ocorre_apos_filtro": [
+   {
+    "x": [
+     9,
+     7,
+     3,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_ordenacao_numerica_nao_lexicografica": [
+   {
+    "x": [
+     99,
+     9,
+     111
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_ordenacao_lexicografica_difere_da_numerica": [
+   {
+    "x": [
+     3,
+     111,
+     19
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_elementos_repetidos_sao_mantidos": [
+   {
+    "x": [
+     1,
+     1,
+     3,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_repeticao_de_elemento_invalido_nao_aparece": [
+   {
+    "x": [
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_unico_elemento_valido": [
+   {
+    "x": [
+     7
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_unico_elemento_invalido": [
+   {
+    "x": [
+     4
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_zero_isolado_invalido": [
+   {
+    "x": [
+     0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_elemento_zero_com_validos": [
+   {
+    "x": [
+     0,
+     1,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lista_grande_de_validos_mantem_ordem": [
+   {
+    "x": [
+     1,
+     3,
+     5,
+     7,
+     9,
+     11,
+     13,
+     15,
+     17,
+     19,
+     21,
+     23,
+     25,
+     27,
+     29,
+     31,
+     33,
+     35,
+     37,
+     39,
+     41,
+     43,
+     45,
+     47,
+     49,
+     51,
+     53,
+     55,
+     57,
+     59,
+     61,
+     63,
+     65,
+     67,
+     69,
+     71,
+     73,
+     75,
+     77,
+     79,
+     81,
+     83,
+     85,
+     87,
+     89,
+     91,
+     93,
+     95,
+     97,
+     99,
+     101,
+     103,
+     105,
+     107,
+     109,
+     111,
+     113,
+     115,
+     117,
+     119,
+     121,
+     123,
+     125,
+     127,
+     129,
+     131,
+     133,
+     135,
+     137,
+     139,
+     141,
+     143,
+     145,
+     147,
+     149,
+     151,
+     153,
+     155,
+     157,
+     159,
+     161,
+     163,
+     165,
+     167,
+     169,
+     171,
+     173,
+     175,
+     177,
+     179,
+     181,
+     183,
+     185,
+     187,
+     189,
+     191,
+     193,
+     195,
+     197,
+     199
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_parametrizado_casos_diversos[entrada0-esperado0]": [
+   {
+    "x": []
+   }
+  ],
+  "test_gerado.py::test_r1_parametrizado_casos_diversos[entrada1-esperado1]": [
+   {
+    "x": [
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_parametrizado_casos_diversos[entrada2-esperado2]": [
+   {
+    "x": [
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_parametrizado_casos_diversos[entrada3-esperado3]": [
+   {
+    "x": [
+     11,
+     22,
+     33
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_parametrizado_casos_diversos[entrada4-esperado4]": [
+   {
+    "x": [
+     101
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_parametrizado_casos_diversos[entrada5-esperado5]": [
+   {
+    "x": [
+     111
+    ]
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 4,
+  "equivalentes": 0,
+  "mortos": 4,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

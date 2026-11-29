@@ -1,0 +1,241 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 27,
+ "n_validos": 27,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_docstring_3_5": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_1101_101": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_0_101": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_3_11": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_100_101": "passed",
+  "test_gerado.py::test_r1_n_zero_retorna_um_modulo_p": "passed",
+  "test_gerado.py::test_r1_n_zero_com_p_2": "passed",
+  "test_gerado.py::test_r1_n_um_retorna_dois_mod_p": "passed",
+  "test_gerado.py::test_r1_n_dois_retorna_quatro_mod_p": "passed",
+  "test_gerado.py::test_r1_n_um_com_p_igual_a_dois_retorna_zero": "passed",
+  "test_gerado.py::test_r1_n_um_com_p_igual_a_tres": "passed",
+  "test_gerado.py::test_r1_n_dois_com_p_igual_a_quatro_retorna_zero": "passed",
+  "test_gerado.py::test_r1_resultado_menor_que_p_nao_e_reduzido": "passed",
+  "test_gerado.py::test_r1_resultado_igual_a_p_menos_um": "passed",
+  "test_gerado.py::test_r1_resultado_igual_a_zero_quando_p_divide_potencia": "passed",
+  "test_gerado.py::test_r1_n_grande_100_mod_101": "passed",
+  "test_gerado.py::test_r1_n_grande_1101_mod_101": "passed",
+  "test_gerado.py::test_r1_n_grande_com_p_primo_grande": "passed",
+  "test_gerado.py::test_r1_n_muito_grande_consistente_com_pow": "passed",
+  "test_gerado.py::test_r1_p_igual_a_um_retorna_zero_para_n_positivo": "passed",
+  "test_gerado.py::test_r1_p_igual_a_dois": "passed",
+  "test_gerado.py::test_r1_p_zero_com_n_positivo_levanta_zero_division_error": "passed",
+  "test_gerado.py::test_r1_n_negativo_retorna_um_modulo_p": "passed",
+  "test_gerado.py::test_r1_n_negativo_grande_retorna_um_modulo_p": "passed",
+  "test_gerado.py::test_r1_p_negativo_com_n_positivo": "passed",
+  "test_gerado.py::test_r1_n_booleano_true_equivale_a_um": "passed",
+  "test_gerado.py::test_r1_p_booleano_true_equivale_a_um": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_docstring_3_5": [
+   {
+    "n": 3,
+    "p": 5
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_1101_101": [
+   {
+    "n": 1101,
+    "p": 101
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_0_101": [
+   {
+    "n": 0,
+    "p": 101
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_3_11": [
+   {
+    "n": 3,
+    "p": 11
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_100_101": [
+   {
+    "n": 100,
+    "p": 101
+   }
+  ],
+  "test_gerado.py::test_r1_n_zero_retorna_um_modulo_p": [
+   {
+    "n": 0,
+    "p": 7
+   }
+  ],
+  "test_gerado.py::test_r1_n_zero_com_p_2": [
+   {
+    "n": 0,
+    "p": 2
+   }
+  ],
+  "test_gerado.py::test_r1_n_um_retorna_dois_mod_p": [
+   {
+    "n": 1,
+    "p": 7
+   }
+  ],
+  "test_gerado.py::test_r1_n_dois_retorna_quatro_mod_p": [
+   {
+    "n": 2,
+    "p": 7
+   }
+  ],
+  "test_gerado.py::test_r1_n_um_com_p_igual_a_dois_retorna_zero": [
+   {
+    "n": 1,
+    "p": 2
+   }
+  ],
+  "test_gerado.py::test_r1_n_um_com_p_igual_a_tres": [
+   {
+    "n": 1,
+    "p": 3
+   }
+  ],
+  "test_gerado.py::test_r1_n_dois_com_p_igual_a_quatro_retorna_zero": [
+   {
+    "n": 2,
+    "p": 4
+   }
+  ],
+  "test_gerado.py::test_r1_resultado_menor_que_p_nao_e_reduzido": [
+   {
+    "n": 3,
+    "p": 100
+   }
+  ],
+  "test_gerado.py::test_r1_resultado_igual_a_p_menos_um": [
+   {
+    "n": 3,
+    "p": 9
+   }
+  ],
+  "test_gerado.py::test_r1_resultado_igual_a_zero_quando_p_divide_potencia": [
+   {
+    "n": 4,
+    "p": 8
+   }
+  ],
+  "test_gerado.py::test_r1_n_grande_100_mod_101": [
+   {
+    "n": 100,
+    "p": 101
+   }
+  ],
+  "test_gerado.py::test_r1_n_grande_1101_mod_101": [
+   {
+    "n": 1101,
+    "p": 101
+   }
+  ],
+  "test_gerado.py::test_r1_n_grande_com_p_primo_grande": [
+   {
+    "n": 1000,
+    "p": 1000003
+   }
+  ],
+  "test_gerado.py::test_r1_n_muito_grande_consistente_com_pow": [
+   {
+    "n": 5000,
+    "p": 97
+   }
+  ],
+  "test_gerado.py::test_r1_p_igual_a_um_retorna_zero_para_n_positivo": [
+   {
+    "n": 1,
+    "p": 1
+   },
+   {
+    "n": 10,
+    "p": 1
+   }
+  ],
+  "test_gerado.py::test_r1_p_igual_a_dois": [
+   {
+    "n": 0,
+    "p": 2
+   },
+   {
+    "n": 1,
+    "p": 2
+   },
+   {
+    "n": 5,
+    "p": 2
+   }
+  ],
+  "test_gerado.py::test_r1_p_zero_com_n_positivo_levanta_zero_division_error": [
+   {
+    "n": 3,
+    "p": 0
+   }
+  ],
+  "test_gerado.py::test_r1_n_negativo_retorna_um_modulo_p": [
+   {
+    "n": -1,
+    "p": 7
+   }
+  ],
+  "test_gerado.py::test_r1_n_negativo_grande_retorna_um_modulo_p": [
+   {
+    "n": -100,
+    "p": 101
+   }
+  ],
+  "test_gerado.py::test_r1_p_negativo_com_n_positivo": [
+   {
+    "n": 1,
+    "p": -5
+   },
+   {
+    "n": 2,
+    "p": -5
+   },
+   {
+    "n": 3,
+    "p": -5
+   }
+  ],
+  "test_gerado.py::test_r1_n_booleano_true_equivale_a_um": [
+   {
+    "n": true,
+    "p": 7
+   }
+  ],
+  "test_gerado.py::test_r1_p_booleano_true_equivale_a_um": [
+   {
+    "n": 3,
+    "p": true
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 4,
+  "equivalentes": 0,
+  "mortos": 4,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

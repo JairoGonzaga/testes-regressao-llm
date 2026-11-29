@@ -1,0 +1,284 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 42,
+ "n_validos": 42,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_tres_letras_distintas": "passed",
+  "test_gerado.py::test_r1_exemplo_a_b_b_a_empate": "passed",
+  "test_gerado.py::test_r1_exemplo_a_b_c_a_b_empate_parcial": "passed",
+  "test_gerado.py::test_r1_exemplo_maioria_absoluta": "passed",
+  "test_gerado.py::test_r1_exemplo_string_vazia": "passed",
+  "test_gerado.py::test_r1_somente_espacos_retorna_vazio": "passed",
+  "test_gerado.py::test_r1_multiplos_espacos_retorna_vazio": "passed",
+  "test_gerado.py::test_r1_uma_unica_letra": "passed",
+  "test_gerado.py::test_r1_uma_letra_repetida_sem_espacos_extras": "passed",
+  "test_gerado.py::test_r1_maximo_aparece_depois_de_valor_menor": "passed",
+  "test_gerado.py::test_r1_maximo_aparece_antes_de_valor_menor": "passed",
+  "test_gerado.py::test_r1_contagem_igual_ao_limite_entra_no_resultado": "passed",
+  "test_gerado.py::test_r1_contagem_um_abaixo_do_maximo_nao_entra": "passed",
+  "test_gerado.py::test_r1_empate_entre_tres_letras": "passed",
+  "test_gerado.py::test_r1_empate_com_ordem_inversa": "passed",
+  "test_gerado.py::test_r1_espacos_iniciais_nao_afetam_resultado": "passed",
+  "test_gerado.py::test_r1_espacos_finais_nao_afetam_resultado": "passed",
+  "test_gerado.py::test_r1_so_vazios_com_muitas_ocorrencias_retorna_vazio": "passed",
+  "test_gerado.py::test_r1_todas_letras_iguais_muitas_vezes": "passed",
+  "test_gerado.py::test_r1_alfabeto_completo_uma_vez_cada": "passed",
+  "test_gerado.py::test_r1_mistura_empate_e_maximo_maior": "passed",
+  "test_gerado.py::test_r1_resultado_ignora_letras_de_menor_contagem_no_inicio_e_fim": "passed",
+  "test_gerado.py::test_r1_maiusculas_sao_tratadas_como_tokens_distintos": "passed",
+  "test_gerado.py::test_r1_digitos_sao_tratados_como_tokens": "passed",
+  "test_gerado.py::test_r1_tabulacao_nao_separa_tokens": "passed",
+  "test_gerado.py::test_r1_palavra_multi_caractere_e_tratada_como_token": "passed",
+  "test_gerado.py::test_r1_retorno_e_dicionario": "passed",
+  "test_gerado.py::test_r1_retorno_vazio_e_dicionario": "passed",
+  "test_gerado.py::test_r1_valores_do_dicionario_sao_inteiros": "passed",
+  "test_gerado.py::test_r1_vazio_empata_com_maximo_aparece_no_resultado": "passed",
+  "test_gerado.py::test_r1_vazio_com_contagem_maior_nao_vira_maximo": "passed",
+  "test_gerado.py::test_r1_vazio_unico_com_letras_de_contagem_maior": "passed",
+  "test_gerado.py::test_r1_so_vazios_e_uma_letra_empatada": "passed",
+  "test_gerado.py::test_r1_maximo_nao_e_sobrescrito_por_contagem_menor_posterior": "passed",
+  "test_gerado.py::test_r1_maximo_nao_e_sobrescrito_por_contagem_menor_anterior": "passed",
+  "test_gerado.py::test_r1_empate_no_maximo_de_tres_grupos_com_intercalacao": "passed",
+  "test_gerado.py::test_r1_maximo_com_intercalacao_e_letra_unica_vencedora": "passed",
+  "test_gerado.py::test_r1_contagem_um_a_menos_que_maximo_excluida_em_entrada_longa": "passed",
+  "test_gerado.py::test_r1_varias_letras_abaixo_do_maximo_excluidas": "passed",
+  "test_gerado.py::test_r1_apenas_letras_no_maximo_permanecem_com_ruido_intermediario": "passed",
+  "test_gerado.py::test_r1_so_espacos_nao_retorna_chave_vazia": "passed",
+  "test_gerado.py::test_r1_string_com_um_espaco_retorna_vazio": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_tres_letras_distintas": [
+   {
+    "test": "a b c"
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_a_b_b_a_empate": [
+   {
+    "test": "a b b a"
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_a_b_c_a_b_empate_parcial": [
+   {
+    "test": "a b c a b"
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_maioria_absoluta": [
+   {
+    "test": "b b b b a"
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_string_vazia": [
+   {
+    "test": ""
+   }
+  ],
+  "test_gerado.py::test_r1_somente_espacos_retorna_vazio": [
+   {
+    "test": " "
+   }
+  ],
+  "test_gerado.py::test_r1_multiplos_espacos_retorna_vazio": [
+   {
+    "test": "   "
+   }
+  ],
+  "test_gerado.py::test_r1_uma_unica_letra": [
+   {
+    "test": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_uma_letra_repetida_sem_espacos_extras": [
+   {
+    "test": "x x"
+   }
+  ],
+  "test_gerado.py::test_r1_maximo_aparece_depois_de_valor_menor": [
+   {
+    "test": "a b b b"
+   }
+  ],
+  "test_gerado.py::test_r1_maximo_aparece_antes_de_valor_menor": [
+   {
+    "test": "b b b a"
+   }
+  ],
+  "test_gerado.py::test_r1_contagem_igual_ao_limite_entra_no_resultado": [
+   {
+    "test": "a a b b c"
+   }
+  ],
+  "test_gerado.py::test_r1_contagem_um_abaixo_do_maximo_nao_entra": [
+   {
+    "test": "a a c"
+   }
+  ],
+  "test_gerado.py::test_r1_empate_entre_tres_letras": [
+   {
+    "test": "a a b b c c"
+   }
+  ],
+  "test_gerado.py::test_r1_empate_com_ordem_inversa": [
+   {
+    "test": "c c b b a a"
+   }
+  ],
+  "test_gerado.py::test_r1_espacos_iniciais_nao_afetam_resultado": [
+   {
+    "test": " a a b"
+   }
+  ],
+  "test_gerado.py::test_r1_espacos_finais_nao_afetam_resultado": [
+   {
+    "test": "a a b "
+   }
+  ],
+  "test_gerado.py::test_r1_so_vazios_com_muitas_ocorrencias_retorna_vazio": [
+   {
+    "test": "      "
+   }
+  ],
+  "test_gerado.py::test_r1_todas_letras_iguais_muitas_vezes": [
+   {
+    "test": "z z z z z z z"
+   }
+  ],
+  "test_gerado.py::test_r1_alfabeto_completo_uma_vez_cada": [
+   {
+    "test": "a b c d e f g h i j k l m n o p q r s t u v w x y z"
+   }
+  ],
+  "test_gerado.py::test_r1_mistura_empate_e_maximo_maior": [
+   {
+    "test": "a a b b c c c"
+   }
+  ],
+  "test_gerado.py::test_r1_resultado_ignora_letras_de_menor_contagem_no_inicio_e_fim": [
+   {
+    "test": "d a a b b b c"
+   }
+  ],
+  "test_gerado.py::test_r1_maiusculas_sao_tratadas_como_tokens_distintos": [
+   {
+    "test": "A a A"
+   }
+  ],
+  "test_gerado.py::test_r1_digitos_sao_tratados_como_tokens": [
+   {
+    "test": "1 1 2"
+   }
+  ],
+  "test_gerado.py::test_r1_tabulacao_nao_separa_tokens": [
+   {
+    "test": "a\tb a\tb x"
+   }
+  ],
+  "test_gerado.py::test_r1_palavra_multi_caractere_e_tratada_como_token": [
+   {
+    "test": "ab ab c"
+   }
+  ],
+  "test_gerado.py::test_r1_retorno_e_dicionario": [
+   {
+    "test": "a b"
+   }
+  ],
+  "test_gerado.py::test_r1_retorno_vazio_e_dicionario": [
+   {
+    "test": ""
+   }
+  ],
+  "test_gerado.py::test_r1_valores_do_dicionario_sao_inteiros": [
+   {
+    "test": "a a b b"
+   }
+  ],
+  "test_gerado.py::test_r1_vazio_empata_com_maximo_aparece_no_resultado": [
+   {
+    "test": "a  a  b"
+   }
+  ],
+  "test_gerado.py::test_r1_vazio_com_contagem_maior_nao_vira_maximo": [
+   {
+    "test": "a a    b"
+   }
+  ],
+  "test_gerado.py::test_r1_vazio_unico_com_letras_de_contagem_maior": [
+   {
+    "test": "a a a  b"
+   }
+  ],
+  "test_gerado.py::test_r1_so_vazios_e_uma_letra_empatada": [
+   {
+    "test": " a  "
+   }
+  ],
+  "test_gerado.py::test_r1_maximo_nao_e_sobrescrito_por_contagem_menor_posterior": [
+   {
+    "test": "b b b a a"
+   }
+  ],
+  "test_gerado.py::test_r1_maximo_nao_e_sobrescrito_por_contagem_menor_anterior": [
+   {
+    "test": "a a b b b"
+   }
+  ],
+  "test_gerado.py::test_r1_empate_no_maximo_de_tres_grupos_com_intercalacao": [
+   {
+    "test": "a b a c b c a b c"
+   }
+  ],
+  "test_gerado.py::test_r1_maximo_com_intercalacao_e_letra_unica_vencedora": [
+   {
+    "test": "a b a c b a"
+   }
+  ],
+  "test_gerado.py::test_r1_contagem_um_a_menos_que_maximo_excluida_em_entrada_longa": [
+   {
+    "test": "a a a b b c c c c"
+   }
+  ],
+  "test_gerado.py::test_r1_varias_letras_abaixo_do_maximo_excluidas": [
+   {
+    "test": "x x x x y y y z z"
+   }
+  ],
+  "test_gerado.py::test_r1_apenas_letras_no_maximo_permanecem_com_ruido_intermediario": [
+   {
+    "test": "p q p r q p s"
+   }
+  ],
+  "test_gerado.py::test_r1_so_espacos_nao_retorna_chave_vazia": [
+   {
+    "test": "    "
+   }
+  ],
+  "test_gerado.py::test_r1_string_com_um_espaco_retorna_vazio": [
+   {
+    "test": " "
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 9,
+  "equivalentes": 2,
+  "mortos": 7,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

@@ -1,0 +1,13 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_r1_grupo_com_fechamentos_antes_de_abertura",
+   "test_r1_tab_nao_e_separador_mantem_grupo_unico",
+   "test_r1_quebra_de_linha_nao_e_separador"
+  ],
+  "erro": null,
+  "mutantes_retorno": 4,
+  "sobreviventes_retorno": []
+ }
+]

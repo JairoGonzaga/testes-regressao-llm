@@ -1,0 +1,224 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 32,
+ "n_validos": 32,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_docstring_exemplo_aBCdEf_retorna_1": "passed",
+  "test_gerado.py::test_r1_docstring_exemplo_abcdefg_retorna_0": "passed",
+  "test_gerado.py::test_r1_docstring_exemplo_dBBE_retorna_0": "passed",
+  "test_gerado.py::test_r1_string_vazia_retorna_0": "passed",
+  "test_gerado.py::test_r1_um_caractere_vogal_maiuscula_no_indice_0_retorna_1": "passed",
+  "test_gerado.py::test_r1_um_caractere_consoante_maiuscula_retorna_0": "passed",
+  "test_gerado.py::test_r1_um_caractere_vogal_minuscula_retorna_0": "passed",
+  "test_gerado.py::test_r1_cada_vogal_maiuscula_em_indice_par_e_contada[A]": "passed",
+  "test_gerado.py::test_r1_cada_vogal_maiuscula_em_indice_par_e_contada[E]": "passed",
+  "test_gerado.py::test_r1_cada_vogal_maiuscula_em_indice_par_e_contada[I]": "passed",
+  "test_gerado.py::test_r1_cada_vogal_maiuscula_em_indice_par_e_contada[O]": "passed",
+  "test_gerado.py::test_r1_cada_vogal_maiuscula_em_indice_par_e_contada[U]": "passed",
+  "test_gerado.py::test_r1_vogal_maiuscula_em_indice_impar_nao_e_contada[bA-0]": "passed",
+  "test_gerado.py::test_r1_vogal_maiuscula_em_indice_impar_nao_e_contada[bAb-0]": "passed",
+  "test_gerado.py::test_r1_vogal_maiuscula_em_indice_impar_nao_e_contada[xEx-0]": "passed",
+  "test_gerado.py::test_r1_vogal_maiuscula_em_indice_impar_nao_e_contada[bIbO-0]": "passed",
+  "test_gerado.py::test_r1_vogal_maiuscula_em_indice_par_apos_consoante_e_contada": "passed",
+  "test_gerado.py::test_r1_vogal_no_ultimo_indice_par_e_contada": "passed",
+  "test_gerado.py::test_r1_vogal_no_ultimo_indice_impar_nao_e_contada": "passed",
+  "test_gerado.py::test_r1_vogal_no_ultimo_indice_par_com_comprimento_par_nao_existe": "passed",
+  "test_gerado.py::test_r1_multiplas_vogais_maiusculas_em_indices_pares_sao_contadas": "passed",
+  "test_gerado.py::test_r1_todas_as_posicoes_pares_com_vogais_maiusculas": "passed",
+  "test_gerado.py::test_r1_vogais_minusculas_em_indices_pares_nao_sao_contadas": "passed",
+  "test_gerado.py::test_r1_mistura_maiusculas_e_minusculas_em_indices_pares": "passed",
+  "test_gerado.py::test_r1_consoantes_maiusculas_em_indices_pares_nao_sao_contadas": "passed",
+  "test_gerado.py::test_r1_digitos_e_simbolos_nao_contam": "passed",
+  "test_gerado.py::test_r1_espacos_nao_contam": "passed",
+  "test_gerado.py::test_r1_vogal_maiuscula_acentuada_nao_conta": "passed",
+  "test_gerado.py::test_r1_entrada_none_levanta_TypeError": "passed",
+  "test_gerado.py::test_r1_entrada_inteiro_levanta_TypeError": "passed",
+  "test_gerado.py::test_r1_padrao_repetido_longo": "passed",
+  "test_gerado.py::test_r1_padrao_repetido_longo_com_vogal_em_impar": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_docstring_exemplo_aBCdEf_retorna_1": [
+   {
+    "s": "aBCdEf"
+   }
+  ],
+  "test_gerado.py::test_r1_docstring_exemplo_abcdefg_retorna_0": [
+   {
+    "s": "abcdefg"
+   }
+  ],
+  "test_gerado.py::test_r1_docstring_exemplo_dBBE_retorna_0": [
+   {
+    "s": "dBBE"
+   }
+  ],
+  "test_gerado.py::test_r1_string_vazia_retorna_0": [
+   {
+    "s": ""
+   }
+  ],
+  "test_gerado.py::test_r1_um_caractere_vogal_maiuscula_no_indice_0_retorna_1": [
+   {
+    "s": "A"
+   }
+  ],
+  "test_gerado.py::test_r1_um_caractere_consoante_maiuscula_retorna_0": [
+   {
+    "s": "B"
+   }
+  ],
+  "test_gerado.py::test_r1_um_caractere_vogal_minuscula_retorna_0": [
+   {
+    "s": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_cada_vogal_maiuscula_em_indice_par_e_contada[A]": [
+   {
+    "s": "A"
+   }
+  ],
+  "test_gerado.py::test_r1_cada_vogal_maiuscula_em_indice_par_e_contada[E]": [
+   {
+    "s": "E"
+   }
+  ],
+  "test_gerado.py::test_r1_cada_vogal_maiuscula_em_indice_par_e_contada[I]": [
+   {
+    "s": "I"
+   }
+  ],
+  "test_gerado.py::test_r1_cada_vogal_maiuscula_em_indice_par_e_contada[O]": [
+   {
+    "s": "O"
+   }
+  ],
+  "test_gerado.py::test_r1_cada_vogal_maiuscula_em_indice_par_e_contada[U]": [
+   {
+    "s": "U"
+   }
+  ],
+  "test_gerado.py::test_r1_vogal_maiuscula_em_indice_impar_nao_e_contada[bA-0]": [
+   {
+    "s": "bA"
+   }
+  ],
+  "test_gerado.py::test_r1_vogal_maiuscula_em_indice_impar_nao_e_contada[bAb-0]": [
+   {
+    "s": "bAb"
+   }
+  ],
+  "test_gerado.py::test_r1_vogal_maiuscula_em_indice_impar_nao_e_contada[xEx-0]": [
+   {
+    "s": "xEx"
+   }
+  ],
+  "test_gerado.py::test_r1_vogal_maiuscula_em_indice_impar_nao_e_contada[bIbO-0]": [
+   {
+    "s": "bIbO"
+   }
+  ],
+  "test_gerado.py::test_r1_vogal_maiuscula_em_indice_par_apos_consoante_e_contada": [
+   {
+    "s": "BAE"
+   }
+  ],
+  "test_gerado.py::test_r1_vogal_no_ultimo_indice_par_e_contada": [
+   {
+    "s": "bcdeA"
+   }
+  ],
+  "test_gerado.py::test_r1_vogal_no_ultimo_indice_impar_nao_e_contada": [
+   {
+    "s": "bcdE"
+   }
+  ],
+  "test_gerado.py::test_r1_vogal_no_ultimo_indice_par_com_comprimento_par_nao_existe": [
+   {
+    "s": "bE"
+   }
+  ],
+  "test_gerado.py::test_r1_multiplas_vogais_maiusculas_em_indices_pares_sao_contadas": [
+   {
+    "s": "AxIxU"
+   }
+  ],
+  "test_gerado.py::test_r1_todas_as_posicoes_pares_com_vogais_maiusculas": [
+   {
+    "s": "AEIOU"
+   }
+  ],
+  "test_gerado.py::test_r1_vogais_minusculas_em_indices_pares_nao_sao_contadas": [
+   {
+    "s": "aeiou"
+   }
+  ],
+  "test_gerado.py::test_r1_mistura_maiusculas_e_minusculas_em_indices_pares": [
+   {
+    "s": "aBEdi"
+   }
+  ],
+  "test_gerado.py::test_r1_consoantes_maiusculas_em_indices_pares_nao_sao_contadas": [
+   {
+    "s": "BCDFG"
+   }
+  ],
+  "test_gerado.py::test_r1_digitos_e_simbolos_nao_contam": [
+   {
+    "s": "1!2@3#"
+   }
+  ],
+  "test_gerado.py::test_r1_espacos_nao_contam": [
+   {
+    "s": "     "
+   }
+  ],
+  "test_gerado.py::test_r1_vogal_maiuscula_acentuada_nao_conta": [
+   {
+    "s": "Á"
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_none_levanta_TypeError": [
+   {
+    "s": null
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_inteiro_levanta_TypeError": [
+   {
+    "s": 123
+   }
+  ],
+  "test_gerado.py::test_r1_padrao_repetido_longo": [
+   {
+    "s": "ABABABABABABABABABABABABABABABABABABABABABABABABABABABABABABABABABABABABABABABABABABABABABABABABABAB"
+   }
+  ],
+  "test_gerado.py::test_r1_padrao_repetido_longo_com_vogal_em_impar": [
+   {
+    "s": "BABABABABABABABABABABABABABABABABABABABABABABABABABABABABABABABABABABABABABABABABABABABABABABABABABA"
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 7,
+  "equivalentes": 1,
+  "mortos": 6,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

@@ -1,0 +1,7 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [],
+  "erro": "test_gerado.py:168: in <module>\n    EOF\nE   NameError: name 'EOF' is not defined"
+ }
+]

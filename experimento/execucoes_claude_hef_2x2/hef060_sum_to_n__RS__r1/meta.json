@@ -1,0 +1,21 @@
+{
+ "run_id": "hef060_sum_to_n__RS__r1",
+ "funcao": "hef060_sum_to_n",
+ "condicao": "RS",
+ "repeticao": 1,
+ "piloto": false,
+ "provedor": "anthropic",
+ "modelo": "claude-haiku-5-5",
+ "temperatura": null,
+ "max_chamadas": 3,
+ "versao_prompts": "63328cdf9f",
+ "versao_regressao": "96ca3dde2e",
+ "data": "2026-11-28T23:17:58",
+ "status": "ok",
+ "chamadas": 1,
+ "tokens_entrada": 972,
+ "tokens_saida": 1070,
+ "tempo_modelo_s": 4.12,
+ "tempo_total_s": 11.36,
+ "origem": "hef060_sum_to_n__RA__r1"
+}

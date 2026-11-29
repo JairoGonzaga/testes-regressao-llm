@@ -1,0 +1,158 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 21,
+ "n_validos": 21,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_docstring_palavra_unica_ja_ordenada": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_palavra_unica_ordena_caracteres": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_frase_com_pontuacao": "passed",
+  "test_gerado.py::test_r1_ordenacao_ascii_maiusculas_antes_de_minusculas": "passed",
+  "test_gerado.py::test_r1_ordenacao_ascii_digitos_antes_de_letras": "passed",
+  "test_gerado.py::test_r1_palavra_com_um_caractere_inalterada": "passed",
+  "test_gerado.py::test_r1_palavra_ja_ordenada_inalterada": "passed",
+  "test_gerado.py::test_r1_palavra_ordem_inversa_e_totalmente_ordenada": "passed",
+  "test_gerado.py::test_r1_caracteres_repetidos_sao_agrupados_ordenadamente": "passed",
+  "test_gerado.py::test_r1_preserva_quantidade_de_espacos_simples_entre_palavras": "passed",
+  "test_gerado.py::test_r1_preserva_espacos_duplos_entre_palavras": "passed",
+  "test_gerado.py::test_r1_preserva_espaco_inicial": "passed",
+  "test_gerado.py::test_r1_preserva_espaco_final": "passed",
+  "test_gerado.py::test_r1_preserva_multiplos_espacos_inicial_e_final": "passed",
+  "test_gerado.py::test_r1_string_vazia_retorna_string_vazia": "passed",
+  "test_gerado.py::test_r1_apenas_um_espaco_retorna_um_espaco": "passed",
+  "test_gerado.py::test_r1_apenas_espacos_multiplos_sao_preservados": "passed",
+  "test_gerado.py::test_r1_palavra_vazia_entre_espacos_preservada": "passed",
+  "test_gerado.py::test_r1_tabulacao_nao_e_separador_e_e_ordenada_na_palavra": "passed",
+  "test_gerado.py::test_r1_quebra_de_linha_nao_e_separador_e_e_ordenada": "passed",
+  "test_gerado.py::test_r1_caractere_nao_ascii_ordenado_por_codepoint": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_docstring_palavra_unica_ja_ordenada": [
+   {
+    "s": "Hi"
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_palavra_unica_ordena_caracteres": [
+   {
+    "s": "hello"
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_frase_com_pontuacao": [
+   {
+    "s": "Hello World!!!"
+   }
+  ],
+  "test_gerado.py::test_r1_ordenacao_ascii_maiusculas_antes_de_minusculas": [
+   {
+    "s": "aB"
+   }
+  ],
+  "test_gerado.py::test_r1_ordenacao_ascii_digitos_antes_de_letras": [
+   {
+    "s": "a9A0"
+   }
+  ],
+  "test_gerado.py::test_r1_palavra_com_um_caractere_inalterada": [
+   {
+    "s": "x"
+   }
+  ],
+  "test_gerado.py::test_r1_palavra_ja_ordenada_inalterada": [
+   {
+    "s": "abc"
+   }
+  ],
+  "test_gerado.py::test_r1_palavra_ordem_inversa_e_totalmente_ordenada": [
+   {
+    "s": "cba"
+   }
+  ],
+  "test_gerado.py::test_r1_caracteres_repetidos_sao_agrupados_ordenadamente": [
+   {
+    "s": "banana"
+   }
+  ],
+  "test_gerado.py::test_r1_preserva_quantidade_de_espacos_simples_entre_palavras": [
+   {
+    "s": "ba dc fe"
+   }
+  ],
+  "test_gerado.py::test_r1_preserva_espacos_duplos_entre_palavras": [
+   {
+    "s": "ba  dc"
+   }
+  ],
+  "test_gerado.py::test_r1_preserva_espaco_inicial": [
+   {
+    "s": " ba"
+   }
+  ],
+  "test_gerado.py::test_r1_preserva_espaco_final": [
+   {
+    "s": "ba "
+   }
+  ],
+  "test_gerado.py::test_r1_preserva_multiplos_espacos_inicial_e_final": [
+   {
+    "s": "  ba  "
+   }
+  ],
+  "test_gerado.py::test_r1_string_vazia_retorna_string_vazia": [
+   {
+    "s": ""
+   }
+  ],
+  "test_gerado.py::test_r1_apenas_um_espaco_retorna_um_espaco": [
+   {
+    "s": " "
+   }
+  ],
+  "test_gerado.py::test_r1_apenas_espacos_multiplos_sao_preservados": [
+   {
+    "s": "   "
+   }
+  ],
+  "test_gerado.py::test_r1_palavra_vazia_entre_espacos_preservada": [
+   {
+    "s": "a  b"
+   }
+  ],
+  "test_gerado.py::test_r1_tabulacao_nao_e_separador_e_e_ordenada_na_palavra": [
+   {
+    "s": "b\ta"
+   }
+  ],
+  "test_gerado.py::test_r1_quebra_de_linha_nao_e_separador_e_e_ordenada": [
+   {
+    "s": "b\na"
+   }
+  ],
+  "test_gerado.py::test_r1_caractere_nao_ascii_ordenado_por_codepoint": [
+   {
+    "s": "áz"
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": null,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 3,
+  "equivalentes": 0,
+  "mortos": 3,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

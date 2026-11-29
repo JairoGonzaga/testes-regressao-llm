@@ -1,0 +1,518 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 32,
+ "n_validos": 32,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_caso_base_n_zero_retorna_zero": "passed",
+  "test_gerado.py::test_r1_caso_base_n_um_retorna_zero": "passed",
+  "test_gerado.py::test_r1_caso_base_n_dois_retorna_um": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_n_um": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_n_cinco": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_n_oito": "passed",
+  "test_gerado.py::test_r1_recorrencia_para_n_maior_que_dois[3]": "passed",
+  "test_gerado.py::test_r1_recorrencia_para_n_maior_que_dois[4]": "passed",
+  "test_gerado.py::test_r1_recorrencia_para_n_maior_que_dois[5]": "passed",
+  "test_gerado.py::test_r1_recorrencia_para_n_maior_que_dois[6]": "passed",
+  "test_gerado.py::test_r1_recorrencia_para_n_maior_que_dois[7]": "passed",
+  "test_gerado.py::test_r1_recorrencia_para_n_maior_que_dois[8]": "passed",
+  "test_gerado.py::test_r1_recorrencia_para_n_maior_que_dois[9]": "passed",
+  "test_gerado.py::test_r1_recorrencia_para_n_maior_que_dois[10]": "passed",
+  "test_gerado.py::test_r1_recorrencia_para_n_maior_que_dois[15]": "passed",
+  "test_gerado.py::test_r1_recorrencia_para_n_maior_que_dois[20]": "passed",
+  "test_gerado.py::test_r1_valores_sequencia_fixados[0-0]": "passed",
+  "test_gerado.py::test_r1_valores_sequencia_fixados[1-0]": "passed",
+  "test_gerado.py::test_r1_valores_sequencia_fixados[2-1]": "passed",
+  "test_gerado.py::test_r1_valores_sequencia_fixados[3-1]": "passed",
+  "test_gerado.py::test_r1_valores_sequencia_fixados[4-2]": "passed",
+  "test_gerado.py::test_r1_valores_sequencia_fixados[5-4]": "passed",
+  "test_gerado.py::test_r1_valores_sequencia_fixados[6-7]": "passed",
+  "test_gerado.py::test_r1_valores_sequencia_fixados[7-13]": "passed",
+  "test_gerado.py::test_r1_valores_sequencia_fixados[8-24]": "passed",
+  "test_gerado.py::test_r1_valores_sequencia_fixados[9-44]": "passed",
+  "test_gerado.py::test_r1_valores_sequencia_fixados[10-81]": "passed",
+  "test_gerado.py::test_r1_valores_sequencia_fixados[11-149]": "passed",
+  "test_gerado.py::test_r1_valores_sequencia_fixados[12-274]": "passed",
+  "test_gerado.py::test_r1_limite_primeiro_caso_recursivo_n_tres": "passed",
+  "test_gerado.py::test_r1_retorna_inteiro": "passed",
+  "test_gerado.py::test_r1_entrada_negativa_causa_recursion_error": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_caso_base_n_zero_retorna_zero": [
+   {
+    "n": 0
+   }
+  ],
+  "test_gerado.py::test_r1_caso_base_n_um_retorna_zero": [
+   {
+    "n": 1
+   }
+  ],
+  "test_gerado.py::test_r1_caso_base_n_dois_retorna_um": [
+   {
+    "n": 2
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_n_um": [
+   {
+    "n": 1
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_n_cinco": [
+   {
+    "n": 5
+   },
+   {
+    "n": 4
+   },
+   {
+    "n": 3
+   },
+   {
+    "n": 2
+   },
+   {
+    "n": 1
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_n_oito": [
+   {
+    "n": 8
+   },
+   {
+    "n": 7
+   },
+   {
+    "n": 6
+   },
+   {
+    "n": 5
+   },
+   {
+    "n": 4
+   }
+  ],
+  "test_gerado.py::test_r1_recorrencia_para_n_maior_que_dois[3]": [
+   {
+    "n": 3
+   },
+   {
+    "n": 2
+   },
+   {
+    "n": 1
+   },
+   {
+    "n": 0
+   },
+   {
+    "n": 2
+   }
+  ],
+  "test_gerado.py::test_r1_recorrencia_para_n_maior_que_dois[4]": [
+   {
+    "n": 4
+   },
+   {
+    "n": 3
+   },
+   {
+    "n": 2
+   },
+   {
+    "n": 1
+   },
+   {
+    "n": 0
+   }
+  ],
+  "test_gerado.py::test_r1_recorrencia_para_n_maior_que_dois[5]": [
+   {
+    "n": 5
+   },
+   {
+    "n": 4
+   },
+   {
+    "n": 3
+   },
+   {
+    "n": 2
+   },
+   {
+    "n": 1
+   }
+  ],
+  "test_gerado.py::test_r1_recorrencia_para_n_maior_que_dois[6]": [
+   {
+    "n": 6
+   },
+   {
+    "n": 5
+   },
+   {
+    "n": 4
+   },
+   {
+    "n": 3
+   },
+   {
+    "n": 2
+   }
+  ],
+  "test_gerado.py::test_r1_recorrencia_para_n_maior_que_dois[7]": [
+   {
+    "n": 7
+   },
+   {
+    "n": 6
+   },
+   {
+    "n": 5
+   },
+   {
+    "n": 4
+   },
+   {
+    "n": 3
+   }
+  ],
+  "test_gerado.py::test_r1_recorrencia_para_n_maior_que_dois[8]": [
+   {
+    "n": 8
+   },
+   {
+    "n": 7
+   },
+   {
+    "n": 6
+   },
+   {
+    "n": 5
+   },
+   {
+    "n": 4
+   }
+  ],
+  "test_gerado.py::test_r1_recorrencia_para_n_maior_que_dois[9]": [
+   {
+    "n": 9
+   },
+   {
+    "n": 8
+   },
+   {
+    "n": 7
+   },
+   {
+    "n": 6
+   },
+   {
+    "n": 5
+   }
+  ],
+  "test_gerado.py::test_r1_recorrencia_para_n_maior_que_dois[10]": [
+   {
+    "n": 10
+   },
+   {
+    "n": 9
+   },
+   {
+    "n": 8
+   },
+   {
+    "n": 7
+   },
+   {
+    "n": 6
+   }
+  ],
+  "test_gerado.py::test_r1_recorrencia_para_n_maior_que_dois[15]": [
+   {
+    "n": 15
+   },
+   {
+    "n": 14
+   },
+   {
+    "n": 13
+   },
+   {
+    "n": 12
+   },
+   {
+    "n": 11
+   }
+  ],
+  "test_gerado.py::test_r1_recorrencia_para_n_maior_que_dois[20]": [
+   {
+    "n": 20
+   },
+   {
+    "n": 19
+   },
+   {
+    "n": 18
+   },
+   {
+    "n": 17
+   },
+   {
+    "n": 16
+   }
+  ],
+  "test_gerado.py::test_r1_valores_sequencia_fixados[0-0]": [
+   {
+    "n": 0
+   }
+  ],
+  "test_gerado.py::test_r1_valores_sequencia_fixados[1-0]": [
+   {
+    "n": 1
+   }
+  ],
+  "test_gerado.py::test_r1_valores_sequencia_fixados[2-1]": [
+   {
+    "n": 2
+   }
+  ],
+  "test_gerado.py::test_r1_valores_sequencia_fixados[3-1]": [
+   {
+    "n": 3
+   },
+   {
+    "n": 2
+   },
+   {
+    "n": 1
+   },
+   {
+    "n": 0
+   }
+  ],
+  "test_gerado.py::test_r1_valores_sequencia_fixados[4-2]": [
+   {
+    "n": 4
+   },
+   {
+    "n": 3
+   },
+   {
+    "n": 2
+   },
+   {
+    "n": 1
+   },
+   {
+    "n": 0
+   }
+  ],
+  "test_gerado.py::test_r1_valores_sequencia_fixados[5-4]": [
+   {
+    "n": 5
+   },
+   {
+    "n": 4
+   },
+   {
+    "n": 3
+   },
+   {
+    "n": 2
+   },
+   {
+    "n": 1
+   }
+  ],
+  "test_gerado.py::test_r1_valores_sequencia_fixados[6-7]": [
+   {
+    "n": 6
+   },
+   {
+    "n": 5
+   },
+   {
+    "n": 4
+   },
+   {
+    "n": 3
+   },
+   {
+    "n": 2
+   }
+  ],
+  "test_gerado.py::test_r1_valores_sequencia_fixados[7-13]": [
+   {
+    "n": 7
+   },
+   {
+    "n": 6
+   },
+   {
+    "n": 5
+   },
+   {
+    "n": 4
+   },
+   {
+    "n": 3
+   }
+  ],
+  "test_gerado.py::test_r1_valores_sequencia_fixados[8-24]": [
+   {
+    "n": 8
+   },
+   {
+    "n": 7
+   },
+   {
+    "n": 6
+   },
+   {
+    "n": 5
+   },
+   {
+    "n": 4
+   }
+  ],
+  "test_gerado.py::test_r1_valores_sequencia_fixados[9-44]": [
+   {
+    "n": 9
+   },
+   {
+    "n": 8
+   },
+   {
+    "n": 7
+   },
+   {
+    "n": 6
+   },
+   {
+    "n": 5
+   }
+  ],
+  "test_gerado.py::test_r1_valores_sequencia_fixados[10-81]": [
+   {
+    "n": 10
+   },
+   {
+    "n": 9
+   },
+   {
+    "n": 8
+   },
+   {
+    "n": 7
+   },
+   {
+    "n": 6
+   }
+  ],
+  "test_gerado.py::test_r1_valores_sequencia_fixados[11-149]": [
+   {
+    "n": 11
+   },
+   {
+    "n": 10
+   },
+   {
+    "n": 9
+   },
+   {
+    "n": 8
+   },
+   {
+    "n": 7
+   }
+  ],
+  "test_gerado.py::test_r1_valores_sequencia_fixados[12-274]": [
+   {
+    "n": 12
+   },
+   {
+    "n": 11
+   },
+   {
+    "n": 10
+   },
+   {
+    "n": 9
+   },
+   {
+    "n": 8
+   }
+  ],
+  "test_gerado.py::test_r1_limite_primeiro_caso_recursivo_n_tres": [
+   {
+    "n": 3
+   },
+   {
+    "n": 2
+   },
+   {
+    "n": 1
+   },
+   {
+    "n": 0
+   }
+  ],
+  "test_gerado.py::test_r1_retorna_inteiro": [
+   {
+    "n": 10
+   },
+   {
+    "n": 9
+   },
+   {
+    "n": 8
+   },
+   {
+    "n": 7
+   },
+   {
+    "n": 6
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_negativa_causa_recursion_error": [
+   {
+    "n": -1
+   },
+   {
+    "n": -2
+   },
+   {
+    "n": -3
+   },
+   {
+    "n": -4
+   },
+   {
+    "n": -5
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 17,
+  "equivalentes": 0,
+  "mortos": 17,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

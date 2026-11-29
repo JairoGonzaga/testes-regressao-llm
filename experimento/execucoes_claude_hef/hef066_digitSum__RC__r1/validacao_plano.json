@@ -1,0 +1,20 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_r1_entrada_lista_de_strings_levanta_erro"
+  ],
+  "erro": null,
+  "mutantes_retorno": 2,
+  "sobreviventes_retorno": [
+   "m001"
+  ]
+ },
+ {
+  "rodada": 1,
+  "removidos": [],
+  "erro": null,
+  "mutantes_retorno": 2,
+  "sobreviventes_retorno": []
+ }
+]

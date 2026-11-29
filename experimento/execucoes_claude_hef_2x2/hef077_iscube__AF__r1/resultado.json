@@ -1,0 +1,212 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 30,
+ "n_validos": 30,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_cubo_perfeito_retorna_true[1]": "passed",
+  "test_gerado.py::test_r1_cubo_perfeito_retorna_true[-1]": "passed",
+  "test_gerado.py::test_r1_cubo_perfeito_retorna_true[64]": "passed",
+  "test_gerado.py::test_r1_cubo_perfeito_retorna_true[0]": "passed",
+  "test_gerado.py::test_r1_cubo_perfeito_retorna_true[8]": "passed",
+  "test_gerado.py::test_r1_cubo_perfeito_retorna_true[-8]": "passed",
+  "test_gerado.py::test_r1_cubo_perfeito_retorna_true[27]": "passed",
+  "test_gerado.py::test_r1_cubo_perfeito_retorna_true[-27]": "passed",
+  "test_gerado.py::test_r1_cubo_perfeito_retorna_true[1000]": "passed",
+  "test_gerado.py::test_r1_cubo_perfeito_retorna_true[-1000]": "passed",
+  "test_gerado.py::test_r1_nao_cubo_retorna_false[2]": "passed",
+  "test_gerado.py::test_r1_nao_cubo_retorna_false[180]": "passed",
+  "test_gerado.py::test_r1_nao_cubo_retorna_false[3]": "passed",
+  "test_gerado.py::test_r1_nao_cubo_retorna_false[9]": "passed",
+  "test_gerado.py::test_r1_nao_cubo_retorna_false[10]": "passed",
+  "test_gerado.py::test_r1_nao_cubo_retorna_false[63]": "passed",
+  "test_gerado.py::test_r1_nao_cubo_retorna_false[65]": "passed",
+  "test_gerado.py::test_r1_nao_cubo_retorna_false[-2]": "passed",
+  "test_gerado.py::test_r1_nao_cubo_retorna_false[-180]": "passed",
+  "test_gerado.py::test_r1_fronteiras_proximas_de_cubos_retornam_false[63]": "passed",
+  "test_gerado.py::test_r1_fronteiras_proximas_de_cubos_retornam_false[65]": "passed",
+  "test_gerado.py::test_r1_fronteiras_proximas_de_cubos_retornam_false[7]": "passed",
+  "test_gerado.py::test_r1_fronteiras_proximas_de_cubos_retornam_false[9]": "passed",
+  "test_gerado.py::test_r1_fronteiras_proximas_de_cubos_retornam_false[-7]": "passed",
+  "test_gerado.py::test_r1_fronteiras_proximas_de_cubos_retornam_false[-9]": "passed",
+  "test_gerado.py::test_r1_fronteiras_proximas_de_cubos_retornam_false[124]": "passed",
+  "test_gerado.py::test_r1_fronteiras_proximas_de_cubos_retornam_false[126]": "passed",
+  "test_gerado.py::test_r1_limites_triviais_sao_cubos[0]": "passed",
+  "test_gerado.py::test_r1_limites_triviais_sao_cubos[1]": "passed",
+  "test_gerado.py::test_r1_limites_triviais_sao_cubos[-1]": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_cubo_perfeito_retorna_true[1]": [
+   {
+    "a": 1
+   }
+  ],
+  "test_gerado.py::test_r1_cubo_perfeito_retorna_true[-1]": [
+   {
+    "a": -1
+   }
+  ],
+  "test_gerado.py::test_r1_cubo_perfeito_retorna_true[64]": [
+   {
+    "a": 64
+   }
+  ],
+  "test_gerado.py::test_r1_cubo_perfeito_retorna_true[0]": [
+   {
+    "a": 0
+   }
+  ],
+  "test_gerado.py::test_r1_cubo_perfeito_retorna_true[8]": [
+   {
+    "a": 8
+   }
+  ],
+  "test_gerado.py::test_r1_cubo_perfeito_retorna_true[-8]": [
+   {
+    "a": -8
+   }
+  ],
+  "test_gerado.py::test_r1_cubo_perfeito_retorna_true[27]": [
+   {
+    "a": 27
+   }
+  ],
+  "test_gerado.py::test_r1_cubo_perfeito_retorna_true[-27]": [
+   {
+    "a": -27
+   }
+  ],
+  "test_gerado.py::test_r1_cubo_perfeito_retorna_true[1000]": [
+   {
+    "a": 1000
+   }
+  ],
+  "test_gerado.py::test_r1_cubo_perfeito_retorna_true[-1000]": [
+   {
+    "a": -1000
+   }
+  ],
+  "test_gerado.py::test_r1_nao_cubo_retorna_false[2]": [
+   {
+    "a": 2
+   }
+  ],
+  "test_gerado.py::test_r1_nao_cubo_retorna_false[180]": [
+   {
+    "a": 180
+   }
+  ],
+  "test_gerado.py::test_r1_nao_cubo_retorna_false[3]": [
+   {
+    "a": 3
+   }
+  ],
+  "test_gerado.py::test_r1_nao_cubo_retorna_false[9]": [
+   {
+    "a": 9
+   }
+  ],
+  "test_gerado.py::test_r1_nao_cubo_retorna_false[10]": [
+   {
+    "a": 10
+   }
+  ],
+  "test_gerado.py::test_r1_nao_cubo_retorna_false[63]": [
+   {
+    "a": 63
+   }
+  ],
+  "test_gerado.py::test_r1_nao_cubo_retorna_false[65]": [
+   {
+    "a": 65
+   }
+  ],
+  "test_gerado.py::test_r1_nao_cubo_retorna_false[-2]": [
+   {
+    "a": -2
+   }
+  ],
+  "test_gerado.py::test_r1_nao_cubo_retorna_false[-180]": [
+   {
+    "a": -180
+   }
+  ],
+  "test_gerado.py::test_r1_fronteiras_proximas_de_cubos_retornam_false[63]": [
+   {
+    "a": 63
+   }
+  ],
+  "test_gerado.py::test_r1_fronteiras_proximas_de_cubos_retornam_false[65]": [
+   {
+    "a": 65
+   }
+  ],
+  "test_gerado.py::test_r1_fronteiras_proximas_de_cubos_retornam_false[7]": [
+   {
+    "a": 7
+   }
+  ],
+  "test_gerado.py::test_r1_fronteiras_proximas_de_cubos_retornam_false[9]": [
+   {
+    "a": 9
+   }
+  ],
+  "test_gerado.py::test_r1_fronteiras_proximas_de_cubos_retornam_false[-7]": [
+   {
+    "a": -7
+   }
+  ],
+  "test_gerado.py::test_r1_fronteiras_proximas_de_cubos_retornam_false[-9]": [
+   {
+    "a": -9
+   }
+  ],
+  "test_gerado.py::test_r1_fronteiras_proximas_de_cubos_retornam_false[124]": [
+   {
+    "a": 124
+   }
+  ],
+  "test_gerado.py::test_r1_fronteiras_proximas_de_cubos_retornam_false[126]": [
+   {
+    "a": 126
+   }
+  ],
+  "test_gerado.py::test_r1_limites_triviais_sao_cubos[0]": [
+   {
+    "a": 0
+   }
+  ],
+  "test_gerado.py::test_r1_limites_triviais_sao_cubos[1]": [
+   {
+    "a": 1
+   }
+  ],
+  "test_gerado.py::test_r1_limites_triviais_sao_cubos[-1]": [
+   {
+    "a": -1
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": null,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 6,
+  "equivalentes": 0,
+  "mortos": 6,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

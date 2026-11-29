@@ -1,0 +1,407 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 33,
+ "n_validos": 33,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_listas_vazias": "passed",
+  "test_gerado.py::test_r1_exemplo_mesmo_total_retorna_primeira": "passed",
+  "test_gerado.py::test_r1_exemplo_lst1_menor_total": "passed",
+  "test_gerado.py::test_r1_exemplo_lst2_menor_total": "passed",
+  "test_gerado.py::test_r1_exemplo_lst1_unico_elemento_menor": "passed",
+  "test_gerado.py::test_r1_ambas_vazias_retorna_lst1_identidade": "passed",
+  "test_gerado.py::test_r1_lst1_vazia_lst2_nao_vazia_retorna_lst1": "passed",
+  "test_gerado.py::test_r1_lst1_nao_vazia_lst2_vazia_retorna_lst2": "passed",
+  "test_gerado.py::test_r1_lst1_vazia_lst2_vazia_string_retorna_lst1": "passed",
+  "test_gerado.py::test_r1_strings_vazias_em_ambas_retorna_lst1": "passed",
+  "test_gerado.py::test_r1_lst1_um_char_maior_que_lst2_retorna_lst2": "passed",
+  "test_gerado.py::test_r1_lst1_mais_chars_retorna_lst2_identidade": "passed",
+  "test_gerado.py::test_r1_limite_l1_igual_l2_retorna_lst1": "passed",
+  "test_gerado.py::test_r1_limite_l1_uma_unidade_menor_retorna_lst1": "passed",
+  "test_gerado.py::test_r1_limite_l1_uma_unidade_maior_retorna_lst2": "passed",
+  "test_gerado.py::test_r1_limite_igualdade_com_listas_de_tamanhos_diferentes_retorna_lst1": "passed",
+  "test_gerado.py::test_r1_laco_soma_todos_elementos_lst1": "passed",
+  "test_gerado.py::test_r1_laco_soma_todos_elementos_lst2": "passed",
+  "test_gerado.py::test_r1_laco_um_unico_elemento_cada_lado": "passed",
+  "test_gerado.py::test_r1_laco_muitos_elementos_pequenos_vs_um_grande": "passed",
+  "test_gerado.py::test_r1_retorno_e_mesmo_objeto_lst1": "passed",
+  "test_gerado.py::test_r1_retorno_e_mesmo_objeto_lst2": "passed",
+  "test_gerado.py::test_r1_nao_modifica_listas_de_entrada": "passed",
+  "test_gerado.py::test_r1_conta_caracteres_nao_elementos": "passed",
+  "test_gerado.py::test_r1_conta_caracteres_com_espacos": "passed",
+  "test_gerado.py::test_r1_caracteres_unicode_contam_como_um_cada": "passed",
+  "test_gerado.py::test_r1_diferenca_maiusculas_nao_altera_contagem": "passed",
+  "test_gerado.py::test_r1_entrada_lst1_none_levanta_typeerror": "passed",
+  "test_gerado.py::test_r1_entrada_lst2_none_levanta_typeerror": "passed",
+  "test_gerado.py::test_r1_elemento_nao_string_levanta_typeerror": "passed",
+  "test_gerado.py::test_r1_elemento_none_levanta_typeerror": "passed",
+  "test_gerado.py::test_r1_lst1_string_em_vez_de_lista_itera_caracteres": "passed",
+  "test_gerado.py::test_r1_lst2_inteiro_levanta_typeerror": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_listas_vazias": [
+   {
+    "lst1": [],
+    "lst2": []
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_mesmo_total_retorna_primeira": [
+   {
+    "lst1": [
+     "hi",
+     "admin"
+    ],
+    "lst2": [
+     "hI",
+     "Hi"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_lst1_menor_total": [
+   {
+    "lst1": [
+     "hi",
+     "admin"
+    ],
+    "lst2": [
+     "hi",
+     "hi",
+     "admin",
+     "project"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_lst2_menor_total": [
+   {
+    "lst1": [
+     "hi",
+     "admin"
+    ],
+    "lst2": [
+     "hI",
+     "hi",
+     "hi"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_lst1_unico_elemento_menor": [
+   {
+    "lst1": [
+     "4"
+    ],
+    "lst2": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_ambas_vazias_retorna_lst1_identidade": [
+   {
+    "lst1": [],
+    "lst2": []
+   }
+  ],
+  "test_gerado.py::test_r1_lst1_vazia_lst2_nao_vazia_retorna_lst1": [
+   {
+    "lst1": [],
+    "lst2": [
+     "abc"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lst1_nao_vazia_lst2_vazia_retorna_lst2": [
+   {
+    "lst1": [
+     "abc"
+    ],
+    "lst2": []
+   }
+  ],
+  "test_gerado.py::test_r1_lst1_vazia_lst2_vazia_string_retorna_lst1": [
+   {
+    "lst1": [],
+    "lst2": [
+     ""
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_strings_vazias_em_ambas_retorna_lst1": [
+   {
+    "lst1": [
+     "",
+     ""
+    ],
+    "lst2": [
+     ""
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lst1_um_char_maior_que_lst2_retorna_lst2": [
+   {
+    "lst1": [
+     "ab"
+    ],
+    "lst2": [
+     "a"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lst1_mais_chars_retorna_lst2_identidade": [
+   {
+    "lst1": [
+     "abcdef"
+    ],
+    "lst2": [
+     "ab"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_limite_l1_igual_l2_retorna_lst1": [
+   {
+    "lst1": [
+     "ab",
+     "cd"
+    ],
+    "lst2": [
+     "abcd"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_limite_l1_uma_unidade_menor_retorna_lst1": [
+   {
+    "lst1": [
+     "abc"
+    ],
+    "lst2": [
+     "abcd"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_limite_l1_uma_unidade_maior_retorna_lst2": [
+   {
+    "lst1": [
+     "abcde"
+    ],
+    "lst2": [
+     "abcd"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_limite_igualdade_com_listas_de_tamanhos_diferentes_retorna_lst1": [
+   {
+    "lst1": [
+     "abcdef"
+    ],
+    "lst2": [
+     "ab",
+     "cd",
+     "ef"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_laco_soma_todos_elementos_lst1": [
+   {
+    "lst1": [
+     "a",
+     "bb",
+     "ccc"
+    ],
+    "lst2": [
+     "abcde"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_laco_soma_todos_elementos_lst2": [
+   {
+    "lst1": [
+     "abcde"
+    ],
+    "lst2": [
+     "a",
+     "bb",
+     "ccc"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_laco_um_unico_elemento_cada_lado": [
+   {
+    "lst1": [
+     "a"
+    ],
+    "lst2": [
+     "bb"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_laco_muitos_elementos_pequenos_vs_um_grande": [
+   {
+    "lst1": [
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a"
+    ],
+    "lst2": [
+     "abcdefghijk"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_retorno_e_mesmo_objeto_lst1": [
+   {
+    "lst1": [
+     "a"
+    ],
+    "lst2": [
+     "bb"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_retorno_e_mesmo_objeto_lst2": [
+   {
+    "lst1": [
+     "aaa"
+    ],
+    "lst2": [
+     "b"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_nao_modifica_listas_de_entrada": [
+   {
+    "lst1": [
+     "hi",
+     "admin"
+    ],
+    "lst2": [
+     "hI",
+     "hi",
+     "hi"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_conta_caracteres_nao_elementos": [
+   {
+    "lst1": [
+     "a",
+     "b"
+    ],
+    "lst2": [
+     "abc"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_conta_caracteres_com_espacos": [
+   {
+    "lst1": [
+     "   "
+    ],
+    "lst2": [
+     "ab"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_caracteres_unicode_contam_como_um_cada": [
+   {
+    "lst1": [
+     "ção"
+    ],
+    "lst2": [
+     "ab"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_diferenca_maiusculas_nao_altera_contagem": [
+   {
+    "lst1": [
+     "ABC"
+    ],
+    "lst2": [
+     "abc"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_lst1_none_levanta_typeerror": [
+   {
+    "lst1": null,
+    "lst2": [
+     "a"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_lst2_none_levanta_typeerror": [
+   {
+    "lst1": [
+     "a"
+    ],
+    "lst2": null
+   }
+  ],
+  "test_gerado.py::test_r1_elemento_nao_string_levanta_typeerror": [
+   {
+    "lst1": [
+     5
+    ],
+    "lst2": [
+     "a"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_elemento_none_levanta_typeerror": [
+   {
+    "lst1": [
+     null
+    ],
+    "lst2": [
+     "a"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lst1_string_em_vez_de_lista_itera_caracteres": [
+   {
+    "lst1": "ab",
+    "lst2": [
+     "abc"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lst2_inteiro_levanta_typeerror": [
+   {
+    "lst1": [
+     "a"
+    ],
+    "lst2": 5
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 5,
+  "equivalentes": 0,
+  "mortos": 5,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

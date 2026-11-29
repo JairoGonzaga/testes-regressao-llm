@@ -1,0 +1,314 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 24,
+ "n_validos": 22,
+ "falsos_alarmes": 0.08333333333333333,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_empty_list_returns_empty_list": "passed",
+  "test_gerado.py::test_r1_docstring_example_filters_by_prefix": "passed",
+  "test_gerado.py::test_r1_keeps_only_strings_starting_with_prefix": "passed",
+  "test_gerado.py::test_r1_no_matches_returns_empty_list": "passed",
+  "test_gerado.py::test_r1_all_match_returns_all_elements": "passed",
+  "test_gerado.py::test_r1_preserves_original_order": "passed",
+  "test_gerado.py::test_r1_preserves_duplicates": "passed",
+  "test_gerado.py::test_r1_is_case_sensitive": "passed",
+  "test_gerado.py::test_r1_empty_prefix_matches_every_string": "passed",
+  "test_gerado.py::test_r1_empty_prefix_with_empty_list": "passed",
+  "test_gerado.py::test_r1_empty_string_element_only_matches_empty_prefix": "passed",
+  "test_gerado.py::test_r1_prefix_longer_than_string_does_not_match": "passed",
+  "test_gerado.py::test_r1_prefix_equal_to_string_matches": "passed",
+  "test_gerado.py::test_r1_prefix_must_be_at_start_not_contained": "passed",
+  "test_gerado.py::test_r1_single_character_boundary": "passed",
+  "test_gerado.py::test_r1_unicode_prefix": "failed",
+  "test_gerado.py::test_r1_unicode_prefix_matches_exactly": "passed",
+  "test_gerado.py::test_r1_whitespace_is_significant": "passed",
+  "test_gerado.py::test_r1_returns_new_list_not_input_object": "passed",
+  "test_gerado.py::test_r1_returns_list_type": "passed",
+  "test_gerado.py::test_r1_invalid_strings_none_raises_type_error": "passed",
+  "test_gerado.py::test_r1_invalid_prefix_none_raises_type_error": "passed",
+  "test_gerado.py::test_r1_non_string_element_raises_type_error": "failed",
+  "test_gerado.py::test_r1_non_string_prefix_with_nonempty_list_raises_type_error": "passed"
+ },
+ "mensagens_referencia": {
+  "test_gerado.py::test_r1_unicode_prefix": "def test_r1_unicode_prefix():\n>       assert filter_by_prefix(['ação', 'casa', 'árvore'], 'a') == ['árvore'] or \\\n            filter_by_prefix(['ação', 'casa', 'árvore'], 'a') == []\nE       AssertionError: assert (['ação'] == ['árvore']\nE         \nE         At index 0 diff: 'ação' != 'árvore'\nE         Use -v to get more diff or ['ação'] == []\nE         \nE         Left contains one more item: 'ação'\nE         Use -v to get more diff)\n\ntest_gerado.py:79: AssertionError",
+  "test_gerado.py::test_r1_non_string_element_raises_type_error": " _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\nconftest.py:44: in _espiao\n    return _original(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n\nstrings = ['abc', 123], prefix = 'a'\n\n    def filter_by_prefix(strings: List[str], prefix: str) -> List[str]:\n        \"\"\" Filter an input list of strings only for ones that start with a given prefix.\n        >>> filter_by_prefix([], 'a')\n        []\n        >>> filter_by_prefix(['abc', 'bcd', 'cde', 'array'], 'a')\n        ['abc', 'array']\n        \"\"\"\n>       return [x for x in strings if x.startswith(prefix)]\n                                      ^^^^^^^^^^^^\nE       AttributeError: 'int' object has no attribute 'startswith'\n\nalvo.py:12: AttributeError"
+ },
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_empty_list_returns_empty_list": [
+   {
+    "strings": [],
+    "prefix": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_docstring_example_filters_by_prefix": [
+   {
+    "strings": [
+     "abc",
+     "bcd",
+     "cde",
+     "array"
+    ],
+    "prefix": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_keeps_only_strings_starting_with_prefix": [
+   {
+    "strings": [
+     "apple",
+     "banana",
+     "avocado",
+     "cherry"
+    ],
+    "prefix": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_no_matches_returns_empty_list": [
+   {
+    "strings": [
+     "abc",
+     "bcd",
+     "cde"
+    ],
+    "prefix": "z"
+   }
+  ],
+  "test_gerado.py::test_r1_all_match_returns_all_elements": [
+   {
+    "strings": [
+     "abc",
+     "abd",
+     "abe"
+    ],
+    "prefix": "ab"
+   }
+  ],
+  "test_gerado.py::test_r1_preserves_original_order": [
+   {
+    "strings": [
+     "ab3",
+     "xa",
+     "ab1",
+     "ab2"
+    ],
+    "prefix": "ab"
+   }
+  ],
+  "test_gerado.py::test_r1_preserves_duplicates": [
+   {
+    "strings": [
+     "abc",
+     "abc",
+     "xyz",
+     "abc"
+    ],
+    "prefix": "ab"
+   }
+  ],
+  "test_gerado.py::test_r1_is_case_sensitive": [
+   {
+    "strings": [
+     "Apple",
+     "apple",
+     "APPLE"
+    ],
+    "prefix": "a"
+   },
+   {
+    "strings": [
+     "Apple",
+     "apple",
+     "APPLE"
+    ],
+    "prefix": "A"
+   }
+  ],
+  "test_gerado.py::test_r1_empty_prefix_matches_every_string": [
+   {
+    "strings": [
+     "abc",
+     "",
+     "xyz"
+    ],
+    "prefix": ""
+   }
+  ],
+  "test_gerado.py::test_r1_empty_prefix_with_empty_list": [
+   {
+    "strings": [],
+    "prefix": ""
+   }
+  ],
+  "test_gerado.py::test_r1_empty_string_element_only_matches_empty_prefix": [
+   {
+    "strings": [
+     "",
+     "a"
+    ],
+    "prefix": "a"
+   },
+   {
+    "strings": [
+     "",
+     "a"
+    ],
+    "prefix": ""
+   }
+  ],
+  "test_gerado.py::test_r1_prefix_longer_than_string_does_not_match": [
+   {
+    "strings": [
+     "ab",
+     "a"
+    ],
+    "prefix": "abc"
+   }
+  ],
+  "test_gerado.py::test_r1_prefix_equal_to_string_matches": [
+   {
+    "strings": [
+     "abc",
+     "ab"
+    ],
+    "prefix": "abc"
+   }
+  ],
+  "test_gerado.py::test_r1_prefix_must_be_at_start_not_contained": [
+   {
+    "strings": [
+     "xabc",
+     "abcx",
+     "abc"
+    ],
+    "prefix": "abc"
+   }
+  ],
+  "test_gerado.py::test_r1_single_character_boundary": [
+   {
+    "strings": [
+     "a",
+     "b",
+     "ab"
+    ],
+    "prefix": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_unicode_prefix": [
+   {
+    "strings": [
+     "ação",
+     "casa",
+     "árvore"
+    ],
+    "prefix": "a"
+   },
+   {
+    "strings": [
+     "ação",
+     "casa",
+     "árvore"
+    ],
+    "prefix": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_unicode_prefix_matches_exactly": [
+   {
+    "strings": [
+     "ação",
+     "açúcar",
+     "casa"
+    ],
+    "prefix": "aç"
+   }
+  ],
+  "test_gerado.py::test_r1_whitespace_is_significant": [
+   {
+    "strings": [
+     " abc",
+     "abc",
+     "\tabc"
+    ],
+    "prefix": "abc"
+   },
+   {
+    "strings": [
+     " abc",
+     "abc"
+    ],
+    "prefix": " "
+   }
+  ],
+  "test_gerado.py::test_r1_returns_new_list_not_input_object": [
+   {
+    "strings": [
+     "abc",
+     "xyz"
+    ],
+    "prefix": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_returns_list_type": [
+   {
+    "strings": [
+     "abc"
+    ],
+    "prefix": "a"
+   },
+   {
+    "strings": [],
+    "prefix": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_invalid_strings_none_raises_type_error": [
+   {
+    "strings": null,
+    "prefix": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_invalid_prefix_none_raises_type_error": [
+   {
+    "strings": [
+     "abc"
+    ],
+    "prefix": null
+   }
+  ],
+  "test_gerado.py::test_r1_non_string_element_raises_type_error": [
+   {
+    "strings": [
+     "abc",
+     123
+    ],
+    "prefix": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_non_string_prefix_with_nonempty_list_raises_type_error": [
+   {
+    "strings": [
+     "abc"
+    ],
+    "prefix": 1
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": null,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 0,
+  "equivalentes": 0,
+  "mortos": 0,
+  "sobreviventes": []
+ },
+ "mutation_score": null
+}

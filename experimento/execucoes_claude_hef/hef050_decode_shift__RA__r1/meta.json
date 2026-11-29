@@ -1,0 +1,23 @@
+{
+ "run_id": "hef050_decode_shift__RA__r1",
+ "funcao": "hef050_decode_shift",
+ "condicao": "RA",
+ "repeticao": 1,
+ "piloto": false,
+ "provedor": "anthropic",
+ "modelo": "claude-haiku-5-5",
+ "temperatura": null,
+ "max_chamadas": 3,
+ "versao_prompts": "63328cdf9f",
+ "versao_regressao": "96ca3dde2e",
+ "data": "2026-11-28T23:05:38",
+ "status": "ok",
+ "rodadas": 0,
+ "removidos_total": 2,
+ "aviso": "coleta:         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\ntest_gerado.py:12: in <module>\n    from alvo import decode_shift, encode_shift\nE   ImportError: cannot import name 'encode_shift' from 'alvo' (C:\\Users\\isaac\\AppData\\Local\\Temp\\agente_testes_k3idhcrk\\alvo.py). Did you mean: 'decode_shift'?",
+ "chamadas": 1,
+ "tokens_entrada": 956,
+ "tokens_saida": 2298,
+ "tempo_modelo_s": 8.91,
+ "tempo_total_s": 40.77
+}

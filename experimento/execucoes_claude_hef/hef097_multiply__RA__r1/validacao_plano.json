@@ -1,0 +1,13 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_r1_primeiro_negativo_segundo_positivo",
+   "test_r1_float_positivo_usa_modulo_float",
+   "test_r1_float_negativo_usa_modulo_float"
+  ],
+  "erro": null,
+  "mutantes_retorno": 2,
+  "sobreviventes_retorno": []
+ }
+]

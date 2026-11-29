@@ -1,0 +1,5 @@
+{
+ "utilizavel": false,
+ "motivo": "erro de coleta (sintaxe/importação)",
+ "erro_coleta": "test_gerado.py:174: in <module>\n    EOF\nE   NameError: name 'EOF' is not defined"
+}

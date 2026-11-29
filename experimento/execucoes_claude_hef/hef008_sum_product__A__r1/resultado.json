@@ -1,0 +1,167 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 14,
+ "n_validos": 14,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_lista_vazia_retorna_soma_zero_e_produto_um": "passed",
+  "test_gerado.py::test_r1_exemplo_da_docstring_1_2_3_4": "passed",
+  "test_gerado.py::test_r1_retorna_tupla_com_soma_primeiro_e_produto_depois": "passed",
+  "test_gerado.py::test_r1_um_unico_elemento_positivo": "passed",
+  "test_gerado.py::test_r1_um_unico_elemento_zero": "passed",
+  "test_gerado.py::test_r1_lista_com_zero_produto_e_zero": "passed",
+  "test_gerado.py::test_r1_inteiros_negativos": "passed",
+  "test_gerado.py::test_r1_dois_negativos_produto_positivo": "passed",
+  "test_gerado.py::test_r1_mistura_positivos_e_negativos": "passed",
+  "test_gerado.py::test_r1_elemento_um_nao_altera_produto": "passed",
+  "test_gerado.py::test_r1_elementos_repetidos": "passed",
+  "test_gerado.py::test_r1_ordem_dos_elementos_nao_altera_resultado": "passed",
+  "test_gerado.py::test_r1_valores_grandes_sem_perda_de_precisao": "passed",
+  "test_gerado.py::test_r1_lista_vazia_tipos_e_valores_exatos": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_lista_vazia_retorna_soma_zero_e_produto_um": [
+   {
+    "numbers": []
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_da_docstring_1_2_3_4": [
+   {
+    "numbers": [
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_retorna_tupla_com_soma_primeiro_e_produto_depois": [
+   {
+    "numbers": [
+     2,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_um_unico_elemento_positivo": [
+   {
+    "numbers": [
+     7
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_um_unico_elemento_zero": [
+   {
+    "numbers": [
+     0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lista_com_zero_produto_e_zero": [
+   {
+    "numbers": [
+     5,
+     0,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_inteiros_negativos": [
+   {
+    "numbers": [
+     -1,
+     -2,
+     -3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_dois_negativos_produto_positivo": [
+   {
+    "numbers": [
+     -2,
+     -3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_mistura_positivos_e_negativos": [
+   {
+    "numbers": [
+     -1,
+     2,
+     -3,
+     4
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_elemento_um_nao_altera_produto": [
+   {
+    "numbers": [
+     1,
+     5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_elementos_repetidos": [
+   {
+    "numbers": [
+     2,
+     2,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_ordem_dos_elementos_nao_altera_resultado": [
+   {
+    "numbers": [
+     4,
+     1,
+     3,
+     2
+    ]
+   },
+   {
+    "numbers": [
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_valores_grandes_sem_perda_de_precisao": [
+   {
+    "numbers": [
+     1000000,
+     1000000
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lista_vazia_tipos_e_valores_exatos": [
+   {
+    "numbers": []
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 4,
+  "equivalentes": 0,
+  "mortos": 4,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

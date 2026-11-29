@@ -1,0 +1,233 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 32,
+ "n_validos": 32,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_hello_comprimento_5_primo": "passed",
+  "test_gerado.py::test_r1_exemplo_abcdcba_comprimento_7_primo": "passed",
+  "test_gerado.py::test_r1_exemplo_kittens_comprimento_7_primo": "passed",
+  "test_gerado.py::test_r1_exemplo_orange_comprimento_6_nao_primo": "passed",
+  "test_gerado.py::test_r1_comprimento_0_nao_primo": "passed",
+  "test_gerado.py::test_r1_comprimento_1_nao_primo": "passed",
+  "test_gerado.py::test_r1_comprimento_2_primo_menor_primo": "passed",
+  "test_gerado.py::test_r1_comprimento_3_primo": "passed",
+  "test_gerado.py::test_r1_comprimento_4_nao_primo": "passed",
+  "test_gerado.py::test_r1_comprimentos_compostos_retornam_false[4]": "passed",
+  "test_gerado.py::test_r1_comprimentos_compostos_retornam_false[6]": "passed",
+  "test_gerado.py::test_r1_comprimentos_compostos_retornam_false[8]": "passed",
+  "test_gerado.py::test_r1_comprimentos_compostos_retornam_false[9]": "passed",
+  "test_gerado.py::test_r1_comprimentos_compostos_retornam_false[10]": "passed",
+  "test_gerado.py::test_r1_comprimentos_compostos_retornam_false[12]": "passed",
+  "test_gerado.py::test_r1_comprimentos_compostos_retornam_false[15]": "passed",
+  "test_gerado.py::test_r1_comprimentos_compostos_retornam_false[21]": "passed",
+  "test_gerado.py::test_r1_comprimentos_compostos_retornam_false[25]": "passed",
+  "test_gerado.py::test_r1_comprimentos_primos_retornam_true[2]": "passed",
+  "test_gerado.py::test_r1_comprimentos_primos_retornam_true[3]": "passed",
+  "test_gerado.py::test_r1_comprimentos_primos_retornam_true[5]": "passed",
+  "test_gerado.py::test_r1_comprimentos_primos_retornam_true[7]": "passed",
+  "test_gerado.py::test_r1_comprimentos_primos_retornam_true[11]": "passed",
+  "test_gerado.py::test_r1_comprimentos_primos_retornam_true[13]": "passed",
+  "test_gerado.py::test_r1_comprimentos_primos_retornam_true[17]": "passed",
+  "test_gerado.py::test_r1_comprimentos_primos_retornam_true[19]": "passed",
+  "test_gerado.py::test_r1_comprimentos_primos_retornam_true[23]": "passed",
+  "test_gerado.py::test_r1_comprimentos_primos_retornam_true[29]": "passed",
+  "test_gerado.py::test_r1_comprimentos_primos_retornam_true[31]": "passed",
+  "test_gerado.py::test_r1_conteudo_nao_altera_resultado_para_mesmo_comprimento": "passed",
+  "test_gerado.py::test_r1_retorno_e_booleano_para_primo": "passed",
+  "test_gerado.py::test_r1_retorno_e_booleano_para_nao_primo": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_hello_comprimento_5_primo": [
+   {
+    "string": "Hello"
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_abcdcba_comprimento_7_primo": [
+   {
+    "string": "abcdcba"
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_kittens_comprimento_7_primo": [
+   {
+    "string": "kittens"
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_orange_comprimento_6_nao_primo": [
+   {
+    "string": "orange"
+   }
+  ],
+  "test_gerado.py::test_r1_comprimento_0_nao_primo": [
+   {
+    "string": ""
+   }
+  ],
+  "test_gerado.py::test_r1_comprimento_1_nao_primo": [
+   {
+    "string": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_comprimento_2_primo_menor_primo": [
+   {
+    "string": "ab"
+   }
+  ],
+  "test_gerado.py::test_r1_comprimento_3_primo": [
+   {
+    "string": "abc"
+   }
+  ],
+  "test_gerado.py::test_r1_comprimento_4_nao_primo": [
+   {
+    "string": "abcd"
+   }
+  ],
+  "test_gerado.py::test_r1_comprimentos_compostos_retornam_false[4]": [
+   {
+    "string": "aaaa"
+   }
+  ],
+  "test_gerado.py::test_r1_comprimentos_compostos_retornam_false[6]": [
+   {
+    "string": "aaaaaa"
+   }
+  ],
+  "test_gerado.py::test_r1_comprimentos_compostos_retornam_false[8]": [
+   {
+    "string": "aaaaaaaa"
+   }
+  ],
+  "test_gerado.py::test_r1_comprimentos_compostos_retornam_false[9]": [
+   {
+    "string": "aaaaaaaaa"
+   }
+  ],
+  "test_gerado.py::test_r1_comprimentos_compostos_retornam_false[10]": [
+   {
+    "string": "aaaaaaaaaa"
+   }
+  ],
+  "test_gerado.py::test_r1_comprimentos_compostos_retornam_false[12]": [
+   {
+    "string": "aaaaaaaaaaaa"
+   }
+  ],
+  "test_gerado.py::test_r1_comprimentos_compostos_retornam_false[15]": [
+   {
+    "string": "aaaaaaaaaaaaaaa"
+   }
+  ],
+  "test_gerado.py::test_r1_comprimentos_compostos_retornam_false[21]": [
+   {
+    "string": "aaaaaaaaaaaaaaaaaaaaa"
+   }
+  ],
+  "test_gerado.py::test_r1_comprimentos_compostos_retornam_false[25]": [
+   {
+    "string": "aaaaaaaaaaaaaaaaaaaaaaaaa"
+   }
+  ],
+  "test_gerado.py::test_r1_comprimentos_primos_retornam_true[2]": [
+   {
+    "string": "aa"
+   }
+  ],
+  "test_gerado.py::test_r1_comprimentos_primos_retornam_true[3]": [
+   {
+    "string": "aaa"
+   }
+  ],
+  "test_gerado.py::test_r1_comprimentos_primos_retornam_true[5]": [
+   {
+    "string": "aaaaa"
+   }
+  ],
+  "test_gerado.py::test_r1_comprimentos_primos_retornam_true[7]": [
+   {
+    "string": "aaaaaaa"
+   }
+  ],
+  "test_gerado.py::test_r1_comprimentos_primos_retornam_true[11]": [
+   {
+    "string": "aaaaaaaaaaa"
+   }
+  ],
+  "test_gerado.py::test_r1_comprimentos_primos_retornam_true[13]": [
+   {
+    "string": "aaaaaaaaaaaaa"
+   }
+  ],
+  "test_gerado.py::test_r1_comprimentos_primos_retornam_true[17]": [
+   {
+    "string": "aaaaaaaaaaaaaaaaa"
+   }
+  ],
+  "test_gerado.py::test_r1_comprimentos_primos_retornam_true[19]": [
+   {
+    "string": "aaaaaaaaaaaaaaaaaaa"
+   }
+  ],
+  "test_gerado.py::test_r1_comprimentos_primos_retornam_true[23]": [
+   {
+    "string": "aaaaaaaaaaaaaaaaaaaaaaa"
+   }
+  ],
+  "test_gerado.py::test_r1_comprimentos_primos_retornam_true[29]": [
+   {
+    "string": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+   }
+  ],
+  "test_gerado.py::test_r1_comprimentos_primos_retornam_true[31]": [
+   {
+    "string": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+   }
+  ],
+  "test_gerado.py::test_r1_conteudo_nao_altera_resultado_para_mesmo_comprimento": [
+   {
+    "string": "xyz"
+   },
+   {
+    "string": "!@#"
+   },
+   {
+    "string": "abcd"
+   },
+   {
+    "string": "wxyz"
+   }
+  ],
+  "test_gerado.py::test_r1_retorno_e_booleano_para_primo": [
+   {
+    "string": "abc"
+   }
+  ],
+  "test_gerado.py::test_r1_retorno_e_booleano_para_nao_primo": [
+   {
+    "string": "abcd"
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 12,
+  "equivalentes": 0,
+  "mortos": 12,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

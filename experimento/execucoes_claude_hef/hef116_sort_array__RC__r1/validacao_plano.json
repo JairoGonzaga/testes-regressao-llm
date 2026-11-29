@@ -1,0 +1,13 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_r1_exemplo_docstring_1_ordena_por_bits_e_valor",
+   "test_r1_exemplo_docstring_2_negativos_ordenados_por_bits_e_valor",
+   "test_r1_exemplo_docstring_3_zero_vem_primeiro"
+  ],
+  "erro": null,
+  "mutantes_retorno": 1,
+  "sobreviventes_retorno": []
+ }
+]

@@ -1,0 +1,21 @@
+{
+ "run_id": "hef053_add__RS__r1",
+ "funcao": "hef053_add",
+ "condicao": "RS",
+ "repeticao": 1,
+ "piloto": false,
+ "provedor": "anthropic",
+ "modelo": "claude-haiku-5-5",
+ "temperatura": null,
+ "max_chamadas": 3,
+ "versao_prompts": "63328cdf9f",
+ "versao_regressao": "96ca3dde2e",
+ "data": "2026-11-28T23:08:24",
+ "status": "ok",
+ "chamadas": 1,
+ "tokens_entrada": 745,
+ "tokens_saida": 1011,
+ "tempo_modelo_s": 4.34,
+ "tempo_total_s": 9.71,
+ "origem": "hef053_add__RA__r1"
+}

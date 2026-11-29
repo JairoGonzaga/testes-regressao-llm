@@ -1,0 +1,13 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_r1_n_vinte_valores_finais"
+  ],
+  "erro": null,
+  "mutantes_retorno": 9,
+  "sobreviventes_retorno": [
+   "m009"
+  ]
+ }
+]

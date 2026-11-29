@@ -1,0 +1,188 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 26,
+ "n_validos": 26,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_da_docstring": "passed",
+  "test_gerado.py::test_r1_todos_os_digitos_em_ordem_reversa": "passed",
+  "test_gerado.py::test_r1_todos_os_digitos_ja_ordenados": "passed",
+  "test_gerado.py::test_r1_valor_minimo_zero_isolado": "passed",
+  "test_gerado.py::test_r1_valor_maximo_nine_isolado": "passed",
+  "test_gerado.py::test_r1_menor_e_maior_valor_invertidos": "passed",
+  "test_gerado.py::test_r1_menor_valor_zero_no_meio": "passed",
+  "test_gerado.py::test_r1_palavras_repetidas_sao_mantidas": "passed",
+  "test_gerado.py::test_r1_todas_iguais": "passed",
+  "test_gerado.py::test_r1_par_adjacente_fora_de_ordem": "passed",
+  "test_gerado.py::test_r1_par_adjacente_ja_ordenado": "passed",
+  "test_gerado.py::test_r1_eight_nine_fora_de_ordem": "passed",
+  "test_gerado.py::test_r1_seis_e_sete_fora_de_ordem": "passed",
+  "test_gerado.py::test_r1_espacos_duplos_entre_palavras_sao_ignorados": "passed",
+  "test_gerado.py::test_r1_espaco_no_inicio_e_ignorado": "passed",
+  "test_gerado.py::test_r1_espaco_no_fim_e_ignorado": "passed",
+  "test_gerado.py::test_r1_espacos_no_inicio_e_fim_e_ignorados": "passed",
+  "test_gerado.py::test_r1_apenas_espacos_retorna_string_vazia": "passed",
+  "test_gerado.py::test_r1_string_vazia_retorna_string_vazia": "passed",
+  "test_gerado.py::test_r1_um_unico_espaco_retorna_string_vazia": "passed",
+  "test_gerado.py::test_r1_muitos_espacos_consecutivos_retornam_string_vazia": "passed",
+  "test_gerado.py::test_r1_palavra_invalida_levanta_keyerror": "passed",
+  "test_gerado.py::test_r1_numero_em_algarismos_levanta_keyerror": "passed",
+  "test_gerado.py::test_r1_palavra_em_maiusculas_levanta_keyerror": "passed",
+  "test_gerado.py::test_r1_palavra_invalida_unica_levanta_keyerror": "passed",
+  "test_gerado.py::test_r1_palavra_valida_com_invalida_levanta_keyerror": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_da_docstring": [
+   {
+    "numbers": "three one five"
+   }
+  ],
+  "test_gerado.py::test_r1_todos_os_digitos_em_ordem_reversa": [
+   {
+    "numbers": "nine eight seven six five four three two one zero"
+   }
+  ],
+  "test_gerado.py::test_r1_todos_os_digitos_ja_ordenados": [
+   {
+    "numbers": "zero one two three four five six seven eight nine"
+   }
+  ],
+  "test_gerado.py::test_r1_valor_minimo_zero_isolado": [
+   {
+    "numbers": "zero"
+   }
+  ],
+  "test_gerado.py::test_r1_valor_maximo_nine_isolado": [
+   {
+    "numbers": "nine"
+   }
+  ],
+  "test_gerado.py::test_r1_menor_e_maior_valor_invertidos": [
+   {
+    "numbers": "nine zero"
+   }
+  ],
+  "test_gerado.py::test_r1_menor_valor_zero_no_meio": [
+   {
+    "numbers": "five zero nine"
+   }
+  ],
+  "test_gerado.py::test_r1_palavras_repetidas_sao_mantidas": [
+   {
+    "numbers": "two one two one"
+   }
+  ],
+  "test_gerado.py::test_r1_todas_iguais": [
+   {
+    "numbers": "four four four"
+   }
+  ],
+  "test_gerado.py::test_r1_par_adjacente_fora_de_ordem": [
+   {
+    "numbers": "two one"
+   }
+  ],
+  "test_gerado.py::test_r1_par_adjacente_ja_ordenado": [
+   {
+    "numbers": "one two"
+   }
+  ],
+  "test_gerado.py::test_r1_eight_nine_fora_de_ordem": [
+   {
+    "numbers": "nine eight"
+   }
+  ],
+  "test_gerado.py::test_r1_seis_e_sete_fora_de_ordem": [
+   {
+    "numbers": "seven six"
+   }
+  ],
+  "test_gerado.py::test_r1_espacos_duplos_entre_palavras_sao_ignorados": [
+   {
+    "numbers": "three  one  five"
+   }
+  ],
+  "test_gerado.py::test_r1_espaco_no_inicio_e_ignorado": [
+   {
+    "numbers": " three one"
+   }
+  ],
+  "test_gerado.py::test_r1_espaco_no_fim_e_ignorado": [
+   {
+    "numbers": "three one "
+   }
+  ],
+  "test_gerado.py::test_r1_espacos_no_inicio_e_fim_e_ignorados": [
+   {
+    "numbers": "  three one five  "
+   }
+  ],
+  "test_gerado.py::test_r1_apenas_espacos_retorna_string_vazia": [
+   {
+    "numbers": "   "
+   }
+  ],
+  "test_gerado.py::test_r1_string_vazia_retorna_string_vazia": [
+   {
+    "numbers": ""
+   }
+  ],
+  "test_gerado.py::test_r1_um_unico_espaco_retorna_string_vazia": [
+   {
+    "numbers": " "
+   }
+  ],
+  "test_gerado.py::test_r1_muitos_espacos_consecutivos_retornam_string_vazia": [
+   {
+    "numbers": "     "
+   }
+  ],
+  "test_gerado.py::test_r1_palavra_invalida_levanta_keyerror": [
+   {
+    "numbers": "three ten five"
+   }
+  ],
+  "test_gerado.py::test_r1_numero_em_algarismos_levanta_keyerror": [
+   {
+    "numbers": "3 1 5"
+   }
+  ],
+  "test_gerado.py::test_r1_palavra_em_maiusculas_levanta_keyerror": [
+   {
+    "numbers": "Three One"
+   }
+  ],
+  "test_gerado.py::test_r1_palavra_invalida_unica_levanta_keyerror": [
+   {
+    "numbers": "ten"
+   }
+  ],
+  "test_gerado.py::test_r1_palavra_valida_com_invalida_levanta_keyerror": [
+   {
+    "numbers": "one twelve"
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": null,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 22,
+  "equivalentes": 3,
+  "mortos": 19,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

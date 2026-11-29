@@ -1,0 +1,223 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 19,
+ "n_validos": 19,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_da_docstring": "passed",
+  "test_gerado.py::test_r1_dois_elementos_minimo_valido": "passed",
+  "test_gerado.py::test_r1_dois_elementos_invertidos": "passed",
+  "test_gerado.py::test_r1_menor_vira_zero_e_maior_vira_um": "passed",
+  "test_gerado.py::test_r1_transformacao_linear_preserva_proporcoes": "passed",
+  "test_gerado.py::test_r1_valores_negativos": "passed",
+  "test_gerado.py::test_r1_valores_mistos_positivos_e_negativos": "passed",
+  "test_gerado.py::test_r1_ordem_original_e_preservada": "passed",
+  "test_gerado.py::test_r1_valores_repetidos_no_minimo_e_maximo": "passed",
+  "test_gerado.py::test_r1_valores_iguais_nao_negativos_zero_divisao": "passed",
+  "test_gerado.py::test_r1_lista_com_um_elemento_levanta_zero_divisao": "passed",
+  "test_gerado.py::test_r1_lista_vazia_levanta_value_error": "passed",
+  "test_gerado.py::test_r1_inteiros_retornam_floats": "passed",
+  "test_gerado.py::test_r1_resultado_e_nova_lista_nao_altera_entrada": "passed",
+  "test_gerado.py::test_r1_tamanho_do_resultado_igual_ao_da_entrada": "passed",
+  "test_gerado.py::test_r1_valores_muito_pequenos_diferenca_pequena": "passed",
+  "test_gerado.py::test_r1_valores_grandes": "passed",
+  "test_gerado.py::test_r1_elementos_intermediarios_entre_zero_e_um": "passed",
+  "test_gerado.py::test_r1_valor_nan_propaga_resultado_nan": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_da_docstring": [
+   {
+    "numbers": [
+     1.0,
+     2.0,
+     3.0,
+     4.0,
+     5.0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_dois_elementos_minimo_valido": [
+   {
+    "numbers": [
+     0.0,
+     1.0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_dois_elementos_invertidos": [
+   {
+    "numbers": [
+     1.0,
+     0.0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_menor_vira_zero_e_maior_vira_um": [
+   {
+    "numbers": [
+     3.0,
+     -2.0,
+     7.0,
+     1.5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_transformacao_linear_preserva_proporcoes": [
+   {
+    "numbers": [
+     10.0,
+     20.0,
+     30.0,
+     40.0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_valores_negativos": [
+   {
+    "numbers": [
+     -5.0,
+     -3.0,
+     -1.0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_valores_mistos_positivos_e_negativos": [
+   {
+    "numbers": [
+     -1.0,
+     0.0,
+     1.0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_ordem_original_e_preservada": [
+   {
+    "numbers": [
+     5.0,
+     1.0,
+     3.0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_valores_repetidos_no_minimo_e_maximo": [
+   {
+    "numbers": [
+     2.0,
+     2.0,
+     5.0,
+     5.0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_valores_iguais_nao_negativos_zero_divisao": [
+   {
+    "numbers": [
+     4.0,
+     4.0,
+     4.0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lista_com_um_elemento_levanta_zero_divisao": [
+   {
+    "numbers": [
+     7.0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lista_vazia_levanta_value_error": [
+   {
+    "numbers": []
+   }
+  ],
+  "test_gerado.py::test_r1_inteiros_retornam_floats": [
+   {
+    "numbers": [
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_resultado_e_nova_lista_nao_altera_entrada": [
+   {
+    "numbers": [
+     1.0,
+     2.0,
+     3.0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_tamanho_do_resultado_igual_ao_da_entrada": [
+   {
+    "numbers": [
+     0.1,
+     0.2,
+     0.3,
+     0.4,
+     0.5,
+     0.6
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_valores_muito_pequenos_diferenca_pequena": [
+   {
+    "numbers": [
+     1e-09,
+     2e-09,
+     3e-09
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_valores_grandes": [
+   {
+    "numbers": [
+     1000000000000.0,
+     2000000000000.0,
+     3000000000000.0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_elementos_intermediarios_entre_zero_e_um": [
+   {
+    "numbers": [
+     0.0,
+     0.3,
+     0.7,
+     1.0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_valor_nan_propaga_resultado_nan": [
+   {
+    "numbers": [
+     1.0,
+     NaN,
+     3.0
+    ]
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": null,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 3,
+  "equivalentes": 0,
+  "mortos": 3,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

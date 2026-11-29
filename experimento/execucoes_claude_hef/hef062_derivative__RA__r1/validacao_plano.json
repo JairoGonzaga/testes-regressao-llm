@@ -1,0 +1,11 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_r1_entrada_com_string_gera_erro_de_tipo"
+  ],
+  "erro": null,
+  "mutantes_retorno": 1,
+  "sobreviventes_retorno": []
+ }
+]

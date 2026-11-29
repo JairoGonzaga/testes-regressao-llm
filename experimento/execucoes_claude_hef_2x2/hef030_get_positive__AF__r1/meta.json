@@ -1,0 +1,22 @@
+{
+ "run_id": "hef030_get_positive__AF__r1",
+ "funcao": "hef030_get_positive",
+ "condicao": "AF",
+ "repeticao": 1,
+ "piloto": false,
+ "provedor": "anthropic",
+ "modelo": "claude-haiku-5-5",
+ "temperatura": null,
+ "max_chamadas": 3,
+ "versao_prompts": "63328cdf9f",
+ "versao_regressao": null,
+ "data": "2026-11-28T22:59:17",
+ "status": "ok",
+ "chamadas": 1,
+ "tokens_entrada": 764,
+ "tokens_saida": 735,
+ "tempo_modelo_s": 3.21,
+ "tempo_total_s": 3.21,
+ "origem": "hef030_get_positive__A__r1",
+ "removidos_total": 0
+}

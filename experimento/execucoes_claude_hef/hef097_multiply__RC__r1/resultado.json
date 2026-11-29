@@ -1,0 +1,219 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 25,
+ "n_validos": 25,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_148_412_retorna_16": "passed",
+  "test_gerado.py::test_r1_exemplo_19_28_retorna_72": "passed",
+  "test_gerado.py::test_r1_exemplo_2020_1851_retorna_0": "passed",
+  "test_gerado.py::test_r1_exemplo_14_neg15_retorna_20": "passed",
+  "test_gerado.py::test_r1_ambos_positivos_com_unidades_nao_nulas": "passed",
+  "test_gerado.py::test_r1_ambos_zero_retorna_0": "passed",
+  "test_gerado.py::test_r1_primeiro_zero_retorna_0": "passed",
+  "test_gerado.py::test_r1_segundo_zero_retorna_0": "passed",
+  "test_gerado.py::test_r1_unidade_1_com_1": "passed",
+  "test_gerado.py::test_r1_unidade_9_com_9": "passed",
+  "test_gerado.py::test_r1_a_igual_a_10_unidade_zero": "passed",
+  "test_gerado.py::test_r1_a_igual_a_9_unidade_nove": "passed",
+  "test_gerado.py::test_r1_a_igual_a_11_unidade_um": "passed",
+  "test_gerado.py::test_r1_b_igual_a_10_unidade_zero": "passed",
+  "test_gerado.py::test_r1_b_igual_a_9_unidade_nove": "passed",
+  "test_gerado.py::test_r1_b_igual_a_11_unidade_um": "passed",
+  "test_gerado.py::test_r1_centenas_nao_influenciam_resultado": "passed",
+  "test_gerado.py::test_r1_ambos_negativos": "passed",
+  "test_gerado.py::test_r1_negativo_com_unidade_zero_retorna_0": "passed",
+  "test_gerado.py::test_r1_negativo_multiplo_de_10": "passed",
+  "test_gerado.py::test_r1_inteiros_grandes_usam_apenas_unidades": "passed",
+  "test_gerado.py::test_r1_bool_tratado_como_inteiro": "passed",
+  "test_gerado.py::test_r1_string_levanta_typeerror": "passed",
+  "test_gerado.py::test_r1_none_levanta_typeerror": "passed",
+  "test_gerado.py::test_r1_divisao_por_zero_nao_ocorre": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_148_412_retorna_16": [
+   {
+    "a": 148,
+    "b": 412
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_19_28_retorna_72": [
+   {
+    "a": 19,
+    "b": 28
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_2020_1851_retorna_0": [
+   {
+    "a": 2020,
+    "b": 1851
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_14_neg15_retorna_20": [
+   {
+    "a": 14,
+    "b": -15
+   }
+  ],
+  "test_gerado.py::test_r1_ambos_positivos_com_unidades_nao_nulas": [
+   {
+    "a": 3,
+    "b": 7
+   }
+  ],
+  "test_gerado.py::test_r1_ambos_zero_retorna_0": [
+   {
+    "a": 0,
+    "b": 0
+   }
+  ],
+  "test_gerado.py::test_r1_primeiro_zero_retorna_0": [
+   {
+    "a": 0,
+    "b": 9
+   }
+  ],
+  "test_gerado.py::test_r1_segundo_zero_retorna_0": [
+   {
+    "a": 9,
+    "b": 0
+   }
+  ],
+  "test_gerado.py::test_r1_unidade_1_com_1": [
+   {
+    "a": 1,
+    "b": 1
+   }
+  ],
+  "test_gerado.py::test_r1_unidade_9_com_9": [
+   {
+    "a": 9,
+    "b": 9
+   }
+  ],
+  "test_gerado.py::test_r1_a_igual_a_10_unidade_zero": [
+   {
+    "a": 10,
+    "b": 5
+   }
+  ],
+  "test_gerado.py::test_r1_a_igual_a_9_unidade_nove": [
+   {
+    "a": 9,
+    "b": 5
+   }
+  ],
+  "test_gerado.py::test_r1_a_igual_a_11_unidade_um": [
+   {
+    "a": 11,
+    "b": 5
+   }
+  ],
+  "test_gerado.py::test_r1_b_igual_a_10_unidade_zero": [
+   {
+    "a": 5,
+    "b": 10
+   }
+  ],
+  "test_gerado.py::test_r1_b_igual_a_9_unidade_nove": [
+   {
+    "a": 5,
+    "b": 9
+   }
+  ],
+  "test_gerado.py::test_r1_b_igual_a_11_unidade_um": [
+   {
+    "a": 5,
+    "b": 11
+   }
+  ],
+  "test_gerado.py::test_r1_centenas_nao_influenciam_resultado": [
+   {
+    "a": 100,
+    "b": 200
+   },
+   {
+    "a": 123,
+    "b": 456
+   }
+  ],
+  "test_gerado.py::test_r1_ambos_negativos": [
+   {
+    "a": -3,
+    "b": -7
+   }
+  ],
+  "test_gerado.py::test_r1_negativo_com_unidade_zero_retorna_0": [
+   {
+    "a": -20,
+    "b": -15
+   }
+  ],
+  "test_gerado.py::test_r1_negativo_multiplo_de_10": [
+   {
+    "a": -10,
+    "b": 9
+   }
+  ],
+  "test_gerado.py::test_r1_inteiros_grandes_usam_apenas_unidades": [
+   {
+    "a": 12345678901234567890,
+    "b": 987654321
+   },
+   {
+    "a": 12345678901234567891,
+    "b": 98765432101
+   }
+  ],
+  "test_gerado.py::test_r1_bool_tratado_como_inteiro": [
+   {
+    "a": true,
+    "b": 5
+   },
+   {
+    "a": false,
+    "b": 5
+   }
+  ],
+  "test_gerado.py::test_r1_string_levanta_typeerror": [
+   {
+    "a": "14",
+    "b": 15
+   }
+  ],
+  "test_gerado.py::test_r1_none_levanta_typeerror": [
+   {
+    "a": null,
+    "b": 5
+   }
+  ],
+  "test_gerado.py::test_r1_divisao_por_zero_nao_ocorre": [
+   {
+    "a": 0,
+    "b": 0
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": null,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 5,
+  "equivalentes": 0,
+  "mortos": 5,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

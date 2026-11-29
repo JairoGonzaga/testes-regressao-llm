@@ -1,0 +1,128 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 16,
+ "n_validos": 16,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_1_retorna_apenas_palavra_de_comprimento_primo": "passed",
+  "test_gerado.py::test_r1_exemplo_2_mantem_ordem_original_entre_palavras_primas": "passed",
+  "test_gerado.py::test_r1_palavra_unica_com_comprimento_primo_e_retornada": "passed",
+  "test_gerado.py::test_r1_palavra_unica_com_comprimento_nao_primo_gera_resultado_vazio": "passed",
+  "test_gerado.py::test_r1_todas_as_palavras_com_comprimento_primo_sao_mantidas_na_ordem": "passed",
+  "test_gerado.py::test_r1_nenhuma_palavra_com_comprimento_primo_gera_string_vazia": "passed",
+  "test_gerado.py::test_r1_palavras_primas_intercaladas_com_nao_primas_preservam_ordem": "passed",
+  "test_gerado.py::test_r1_comprimento_1_nao_e_primo_e_e_excluido": "passed",
+  "test_gerado.py::test_r1_comprimento_2_e_primo_e_e_incluido": "passed",
+  "test_gerado.py::test_r1_comprimento_3_e_primo_e_e_incluido": "passed",
+  "test_gerado.py::test_r1_comprimento_4_nao_e_primo_e_e_excluido": "passed",
+  "test_gerado.py::test_r1_comprimento_9_nao_e_primo_e_e_excluido": "passed",
+  "test_gerado.py::test_r1_comprimento_11_e_primo_e_e_incluido": "passed",
+  "test_gerado.py::test_r1_palavra_de_comprimento_maximo_100_com_comprimento_nao_primo_gera_vazio": "passed",
+  "test_gerado.py::test_r1_entrada_de_comprimento_limite_superior_100_com_palavras_primas": "passed",
+  "test_gerado.py::test_r1_entrada_de_comprimento_limite_inferior_1_com_letra_unica": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_1_retorna_apenas_palavra_de_comprimento_primo": [
+   {
+    "sentence": "This is a test"
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_2_mantem_ordem_original_entre_palavras_primas": [
+   {
+    "sentence": "lets go for swimming"
+   }
+  ],
+  "test_gerado.py::test_r1_palavra_unica_com_comprimento_primo_e_retornada": [
+   {
+    "sentence": "abc"
+   }
+  ],
+  "test_gerado.py::test_r1_palavra_unica_com_comprimento_nao_primo_gera_resultado_vazio": [
+   {
+    "sentence": "abcd"
+   }
+  ],
+  "test_gerado.py::test_r1_todas_as_palavras_com_comprimento_primo_sao_mantidas_na_ordem": [
+   {
+    "sentence": "ab abc abcde abcdefg"
+   }
+  ],
+  "test_gerado.py::test_r1_nenhuma_palavra_com_comprimento_primo_gera_string_vazia": [
+   {
+    "sentence": "a abcd abcdef abcdefgh abcdefghi"
+   }
+  ],
+  "test_gerado.py::test_r1_palavras_primas_intercaladas_com_nao_primas_preservam_ordem": [
+   {
+    "sentence": "one four five six"
+   }
+  ],
+  "test_gerado.py::test_r1_comprimento_1_nao_e_primo_e_e_excluido": [
+   {
+    "sentence": "a bb"
+   }
+  ],
+  "test_gerado.py::test_r1_comprimento_2_e_primo_e_e_incluido": [
+   {
+    "sentence": "ab"
+   }
+  ],
+  "test_gerado.py::test_r1_comprimento_3_e_primo_e_e_incluido": [
+   {
+    "sentence": "abc"
+   }
+  ],
+  "test_gerado.py::test_r1_comprimento_4_nao_e_primo_e_e_excluido": [
+   {
+    "sentence": "abcd"
+   }
+  ],
+  "test_gerado.py::test_r1_comprimento_9_nao_e_primo_e_e_excluido": [
+   {
+    "sentence": "abcdefghi"
+   }
+  ],
+  "test_gerado.py::test_r1_comprimento_11_e_primo_e_e_incluido": [
+   {
+    "sentence": "abcdefghijk"
+   }
+  ],
+  "test_gerado.py::test_r1_palavra_de_comprimento_maximo_100_com_comprimento_nao_primo_gera_vazio": [
+   {
+    "sentence": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_de_comprimento_limite_superior_100_com_palavras_primas": [
+   {
+    "sentence": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa bb"
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_de_comprimento_limite_inferior_1_com_letra_unica": [
+   {
+    "sentence": "a"
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 15,
+  "equivalentes": 3,
+  "mortos": 12,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

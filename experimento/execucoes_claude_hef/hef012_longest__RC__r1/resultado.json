@@ -1,0 +1,639 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 33,
+ "n_validos": 33,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_lista_vazia_retorna_none": "passed",
+  "test_gerado.py::test_r1_lista_vazia_retorna_none_tipo_explicito": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_todas_de_mesmo_tamanho_retorna_primeira": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_retorna_mais_longa": "passed",
+  "test_gerado.py::test_r1_elemento_unico_retorna_ele_mesmo": "passed",
+  "test_gerado.py::test_r1_elemento_unico_vazio_retorna_string_vazia": "passed",
+  "test_gerado.py::test_r1_string_vazia_nao_e_none": "passed",
+  "test_gerado.py::test_r1_mais_longa_no_inicio": "passed",
+  "test_gerado.py::test_r1_mais_longa_no_meio": "passed",
+  "test_gerado.py::test_r1_mais_longa_no_fim": "passed",
+  "test_gerado.py::test_r1_empate_entre_primeira_e_ultima_retorna_primeira": "passed",
+  "test_gerado.py::test_r1_empate_retorna_primeira_ocorrencia_nao_segunda": "passed",
+  "test_gerado.py::test_r1_empate_tres_elementos_retorna_primeira": "passed",
+  "test_gerado.py::test_r1_empate_no_maximo_com_menores_intercaladas_retorna_primeira_do_maximo": "passed",
+  "test_gerado.py::test_r1_empate_mesmo_conteudo_distinto_objeto_retorna_primeira": "passed",
+  "test_gerado.py::test_r1_nao_depende_de_ordem_lexicografica": "passed",
+  "test_gerado.py::test_r1_diferenca_de_um_caractere_no_limite_superior": "passed",
+  "test_gerado.py::test_r1_diferenca_de_um_caractere_empate_no_limite": "passed",
+  "test_gerado.py::test_r1_strings_com_espacos_contam_como_caracteres": "passed",
+  "test_gerado.py::test_r1_strings_com_espacos_empate_retorna_primeira": "passed",
+  "test_gerado.py::test_r1_caracteres_unicode_contam_por_comprimento_de_str": "passed",
+  "test_gerado.py::test_r1_caracteres_unicode_empate_retorna_primeira": "passed",
+  "test_gerado.py::test_r1_strings_vazias_multiplas_retorna_primeira_vazia": "passed",
+  "test_gerado.py::test_r1_string_vazia_perde_para_nao_vazia": "passed",
+  "test_gerado.py::test_r1_muitas_strings_mesmo_tamanho_retorna_primeira": "passed",
+  "test_gerado.py::test_r1_muitas_strings_maximo_unico_no_fim": "passed",
+  "test_gerado.py::test_r1_muitas_strings_maximo_unico_no_meio": "passed",
+  "test_gerado.py::test_r1_nao_modifica_lista_de_entrada": "passed",
+  "test_gerado.py::test_r1_nao_modifica_lista_vazia": "passed",
+  "test_gerado.py::test_r1_retorna_string_quando_entrada_nao_vazia": "passed",
+  "test_gerado.py::test_r1_retorna_elemento_original_da_lista": "passed",
+  "test_gerado.py::test_r1_lista_longa_de_strings_com_tamanhos_crescentes": "passed",
+  "test_gerado.py::test_r1_lista_longa_de_strings_com_tamanhos_decrescentes": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_lista_vazia_retorna_none": [
+   {
+    "strings": []
+   }
+  ],
+  "test_gerado.py::test_r1_lista_vazia_retorna_none_tipo_explicito": [
+   {
+    "strings": []
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_todas_de_mesmo_tamanho_retorna_primeira": [
+   {
+    "strings": [
+     "a",
+     "b",
+     "c"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_retorna_mais_longa": [
+   {
+    "strings": [
+     "a",
+     "bb",
+     "ccc"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_elemento_unico_retorna_ele_mesmo": [
+   {
+    "strings": [
+     "abc"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_elemento_unico_vazio_retorna_string_vazia": [
+   {
+    "strings": [
+     ""
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_string_vazia_nao_e_none": [
+   {
+    "strings": [
+     ""
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_mais_longa_no_inicio": [
+   {
+    "strings": [
+     "abcd",
+     "a",
+     "ab"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_mais_longa_no_meio": [
+   {
+    "strings": [
+     "a",
+     "abcd",
+     "ab"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_mais_longa_no_fim": [
+   {
+    "strings": [
+     "a",
+     "ab",
+     "abc"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_empate_entre_primeira_e_ultima_retorna_primeira": [
+   {
+    "strings": [
+     "aa",
+     "b",
+     "cc"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_empate_retorna_primeira_ocorrencia_nao_segunda": [
+   {
+    "strings": [
+     "xx",
+     "yy"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_empate_tres_elementos_retorna_primeira": [
+   {
+    "strings": [
+     "abc",
+     "def",
+     "ghi"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_empate_no_maximo_com_menores_intercaladas_retorna_primeira_do_maximo": [
+   {
+    "strings": [
+     "a",
+     "bbb",
+     "c",
+     "ddd",
+     "e"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_empate_mesmo_conteudo_distinto_objeto_retorna_primeira": [
+   {
+    "strings": [
+     "same",
+     "same"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_nao_depende_de_ordem_lexicografica": [
+   {
+    "strings": [
+     "aa",
+     "zzz"
+    ]
+   },
+   {
+    "strings": [
+     "zzz",
+     "aaaa"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_diferenca_de_um_caractere_no_limite_superior": [
+   {
+    "strings": [
+     "abc",
+     "abcd"
+    ]
+   },
+   {
+    "strings": [
+     "abcd",
+     "abc"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_diferenca_de_um_caractere_empate_no_limite": [
+   {
+    "strings": [
+     "abc",
+     "xyz"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_strings_com_espacos_contam_como_caracteres": [
+   {
+    "strings": [
+     "a",
+     "   "
+    ]
+   },
+   {
+    "strings": [
+     "   ",
+     "a"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_strings_com_espacos_empate_retorna_primeira": [
+   {
+    "strings": [
+     " ",
+     "a"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_caracteres_unicode_contam_por_comprimento_de_str": [
+   {
+    "strings": [
+     "é",
+     "ab"
+    ]
+   },
+   {
+    "strings": [
+     "ab",
+     "é"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_caracteres_unicode_empate_retorna_primeira": [
+   {
+    "strings": [
+     "é",
+     "ü"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_strings_vazias_multiplas_retorna_primeira_vazia": [
+   {
+    "strings": [
+     "",
+     ""
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_string_vazia_perde_para_nao_vazia": [
+   {
+    "strings": [
+     "",
+     "a"
+    ]
+   },
+   {
+    "strings": [
+     "a",
+     ""
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_muitas_strings_mesmo_tamanho_retorna_primeira": [
+   {
+    "strings": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_muitas_strings_maximo_unico_no_fim": [
+   {
+    "strings": [
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "bbbbbbbbbb"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_muitas_strings_maximo_unico_no_meio": [
+   {
+    "strings": [
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "bbbbbbbb",
+     "c",
+     "c",
+     "c",
+     "c",
+     "c",
+     "c",
+     "c",
+     "c",
+     "c",
+     "c",
+     "c",
+     "c",
+     "c",
+     "c",
+     "c",
+     "c",
+     "c",
+     "c",
+     "c",
+     "c"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_nao_modifica_lista_de_entrada": [
+   {
+    "strings": [
+     "a",
+     "bbb",
+     "cc"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_nao_modifica_lista_vazia": [
+   {
+    "strings": []
+   }
+  ],
+  "test_gerado.py::test_r1_retorna_string_quando_entrada_nao_vazia": [
+   {
+    "strings": [
+     "x"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_retorna_elemento_original_da_lista": [
+   {
+    "strings": [
+     "abc",
+     "de"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lista_longa_de_strings_com_tamanhos_crescentes": [
+   {
+    "strings": [
+     "a",
+     "aa",
+     "aaa",
+     "aaaa",
+     "aaaaa",
+     "aaaaaa",
+     "aaaaaaa",
+     "aaaaaaaa",
+     "aaaaaaaaa",
+     "aaaaaaaaaa",
+     "aaaaaaaaaaa",
+     "aaaaaaaaaaaa",
+     "aaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lista_longa_de_strings_com_tamanhos_decrescentes": [
+   {
+    "strings": [
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaaa",
+     "aaaaaaaaaaaaa",
+     "aaaaaaaaaaaa",
+     "aaaaaaaaaaa",
+     "aaaaaaaaaa",
+     "aaaaaaaaa",
+     "aaaaaaaa",
+     "aaaaaaa",
+     "aaaaaa",
+     "aaaaa",
+     "aaaa",
+     "aaa",
+     "aa",
+     "a"
+    ]
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 0.8333333333333334,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 2,
+  "equivalentes": 0,
+  "mortos": 2,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

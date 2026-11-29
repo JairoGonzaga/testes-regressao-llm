@@ -1,0 +1,235 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 20,
+ "n_validos": 20,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_docstring_exemplo_quinto_grau": "passed",
+  "test_gerado.py::test_r1_docstring_exemplo_segundo_grau": "passed",
+  "test_gerado.py::test_r1_lista_vazia_retorna_lista_vazia": "passed",
+  "test_gerado.py::test_r1_um_elemento_retorna_lista_vazia": "passed",
+  "test_gerado.py::test_r1_dois_elementos_retorna_um_elemento": "passed",
+  "test_gerado.py::test_r1_dois_elementos_coeficiente_nulo": "passed",
+  "test_gerado.py::test_r1_todos_coeficientes_zero": "passed",
+  "test_gerado.py::test_r1_coeficiente_linear_zero_nas_demais_posicoes": "passed",
+  "test_gerado.py::test_r1_primeiro_coeficiente_nao_influencia_resultado": "passed",
+  "test_gerado.py::test_r1_potencias_de_indice_multiplicadas_corretamente": "passed",
+  "test_gerado.py::test_r1_coeficientes_negativos": "passed",
+  "test_gerado.py::test_r1_coeficientes_mistos_sinal": "passed",
+  "test_gerado.py::test_r1_coeficientes_grandes": "passed",
+  "test_gerado.py::test_r1_coeficientes_float": "passed",
+  "test_gerado.py::test_r1_resultado_tem_tamanho_original_menos_um": "passed",
+  "test_gerado.py::test_r1_nao_modifica_lista_de_entrada": "passed",
+  "test_gerado.py::test_r1_retorna_lista": "passed",
+  "test_gerado.py::test_r1_entrada_none_levanta_type_error": "passed",
+  "test_gerado.py::test_r1_entrada_inteiro_levanta_type_error": "passed",
+  "test_gerado.py::test_r1_entrada_string_com_elementos_levanta_type_error": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_docstring_exemplo_quinto_grau": [
+   {
+    "xs": [
+     3,
+     1,
+     2,
+     4,
+     5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_docstring_exemplo_segundo_grau": [
+   {
+    "xs": [
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lista_vazia_retorna_lista_vazia": [
+   {
+    "xs": []
+   }
+  ],
+  "test_gerado.py::test_r1_um_elemento_retorna_lista_vazia": [
+   {
+    "xs": [
+     7
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_dois_elementos_retorna_um_elemento": [
+   {
+    "xs": [
+     5,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_dois_elementos_coeficiente_nulo": [
+   {
+    "xs": [
+     5,
+     0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_todos_coeficientes_zero": [
+   {
+    "xs": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_coeficiente_linear_zero_nas_demais_posicoes": [
+   {
+    "xs": [
+     10,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_primeiro_coeficiente_nao_influencia_resultado": [
+   {
+    "xs": [
+     100,
+     2,
+     3
+    ]
+   },
+   {
+    "xs": [
+     0,
+     2,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_potencias_de_indice_multiplicadas_corretamente": [
+   {
+    "xs": [
+     0,
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_coeficientes_negativos": [
+   {
+    "xs": [
+     0,
+     -1,
+     -2,
+     -3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_coeficientes_mistos_sinal": [
+   {
+    "xs": [
+     4,
+     -3,
+     2,
+     -1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_coeficientes_grandes": [
+   {
+    "xs": [
+     0,
+     1000000000,
+     1000000000
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_coeficientes_float": [
+   {
+    "xs": [
+     1.5,
+     2.0,
+     0.5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_resultado_tem_tamanho_original_menos_um": [
+   {
+    "xs": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_nao_modifica_lista_de_entrada": [
+   {
+    "xs": [
+     3,
+     1,
+     2,
+     4,
+     5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_retorna_lista": [
+   {
+    "xs": [
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_none_levanta_type_error": [
+   {
+    "xs": null
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_inteiro_levanta_type_error": [
+   {
+    "xs": 5
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_string_com_elementos_levanta_type_error": [
+   {
+    "xs": "abc"
+   },
+   {
+    "xs": "abc"
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": null,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 2,
+  "equivalentes": 0,
+  "mortos": 2,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

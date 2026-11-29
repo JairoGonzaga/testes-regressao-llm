@@ -1,0 +1,298 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 30,
+ "n_validos": 30,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_docstring_yes": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_no": "passed",
+  "test_gerado.py::test_r1_yes_quando_somente_ordem_original_e_boa": "passed",
+  "test_gerado.py::test_r1_yes_quando_somente_ordem_invertida_e_boa": "passed",
+  "test_gerado.py::test_r1_yes_quando_ambas_ordens_sao_boas": "passed",
+  "test_gerado.py::test_r1_no_apenas_fechamentos": "passed",
+  "test_gerado.py::test_r1_no_apenas_aberturas": "passed",
+  "test_gerado.py::test_r1_no_contagem_desbalanceada_mais_aberturas": "passed",
+  "test_gerado.py::test_r1_no_contagem_desbalanceada_mais_fechamentos": "passed",
+  "test_gerado.py::test_r1_no_ordem_inviavel_mesmo_com_contagem_igual": "passed",
+  "test_gerado.py::test_r1_no_fechamento_antes_da_abertura_em_todas_ordens": "passed",
+  "test_gerado.py::test_r1_yes_strings_vazias": "passed",
+  "test_gerado.py::test_r1_yes_uma_string_vazia_outra_balanceada": "passed",
+  "test_gerado.py::test_r1_yes_uma_string_vazia_outra_balanceada_invertida": "passed",
+  "test_gerado.py::test_r1_no_uma_string_vazia_outra_desbalanceada": "passed",
+  "test_gerado.py::test_r1_no_uma_string_vazia_outra_so_fecha": "passed",
+  "test_gerado.py::test_r1_limite_val_zero_exatamente_no_fim": "passed",
+  "test_gerado.py::test_r1_limite_val_negativo_no_primeiro_caractere": "passed",
+  "test_gerado.py::test_r1_limite_val_fica_em_zero_nao_negativo_no_meio": "passed",
+  "test_gerado.py::test_r1_limite_val_negativo_logo_apos_zero": "passed",
+  "test_gerado.py::test_r1_limite_val_final_positivo_quando_so_abre_a_mais": "passed",
+  "test_gerado.py::test_r1_limite_uma_abertura_extra_nao_resolve_por_ordem": "passed",
+  "test_gerado.py::test_r1_yes_aninhamento_separado_em_duas_strings": "passed",
+  "test_gerado.py::test_r1_yes_aninhamento_com_ordem_invertida": "passed",
+  "test_gerado.py::test_r1_yes_alternancia_longa": "passed",
+  "test_gerado.py::test_r1_no_alternancia_longa_com_um_fechamento_a_mais": "passed",
+  "test_gerado.py::test_r1_entrada_lista_vazia_levanta_indexerror": "passed",
+  "test_gerado.py::test_r1_entrada_lista_com_um_elemento_levanta_indexerror": "passed",
+  "test_gerado.py::test_r1_caracteres_invalidos_sao_tratados_como_fechamento": "passed",
+  "test_gerado.py::test_r1_caracteres_invalidos_nao_balanceados": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_docstring_yes": [
+   {
+    "lst": [
+     "()(",
+     ")"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_no": [
+   {
+    "lst": [
+     ")",
+     ")"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_yes_quando_somente_ordem_original_e_boa": [
+   {
+    "lst": [
+     "(",
+     ")"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_yes_quando_somente_ordem_invertida_e_boa": [
+   {
+    "lst": [
+     ")",
+     "("
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_yes_quando_ambas_ordens_sao_boas": [
+   {
+    "lst": [
+     "()",
+     "()"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_no_apenas_fechamentos": [
+   {
+    "lst": [
+     ")",
+     ")"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_no_apenas_aberturas": [
+   {
+    "lst": [
+     "(",
+     "("
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_no_contagem_desbalanceada_mais_aberturas": [
+   {
+    "lst": [
+     "(((",
+     ")"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_no_contagem_desbalanceada_mais_fechamentos": [
+   {
+    "lst": [
+     "(",
+     "))"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_no_ordem_inviavel_mesmo_com_contagem_igual": [
+   {
+    "lst": [
+     ")(",
+     "("
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_no_fechamento_antes_da_abertura_em_todas_ordens": [
+   {
+    "lst": [
+     ")",
+     "()"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_yes_strings_vazias": [
+   {
+    "lst": [
+     "",
+     ""
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_yes_uma_string_vazia_outra_balanceada": [
+   {
+    "lst": [
+     "",
+     "()"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_yes_uma_string_vazia_outra_balanceada_invertida": [
+   {
+    "lst": [
+     "()",
+     ""
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_no_uma_string_vazia_outra_desbalanceada": [
+   {
+    "lst": [
+     "",
+     "("
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_no_uma_string_vazia_outra_so_fecha": [
+   {
+    "lst": [
+     "",
+     ")"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_limite_val_zero_exatamente_no_fim": [
+   {
+    "lst": [
+     "(",
+     ")"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_limite_val_negativo_no_primeiro_caractere": [
+   {
+    "lst": [
+     ")",
+     "("
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_limite_val_fica_em_zero_nao_negativo_no_meio": [
+   {
+    "lst": [
+     "()",
+     "()"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_limite_val_negativo_logo_apos_zero": [
+   {
+    "lst": [
+     "())",
+     ""
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_limite_val_final_positivo_quando_so_abre_a_mais": [
+   {
+    "lst": [
+     "(()",
+     ""
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_limite_uma_abertura_extra_nao_resolve_por_ordem": [
+   {
+    "lst": [
+     "(",
+     "()"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_yes_aninhamento_separado_em_duas_strings": [
+   {
+    "lst": [
+     "(((",
+     ")))"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_yes_aninhamento_com_ordem_invertida": [
+   {
+    "lst": [
+     ")))",
+     "((("
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_yes_alternancia_longa": [
+   {
+    "lst": [
+     "()()()",
+     "()()()"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_no_alternancia_longa_com_um_fechamento_a_mais": [
+   {
+    "lst": [
+     "()()()",
+     ")"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_lista_vazia_levanta_indexerror": [
+   {
+    "lst": []
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_lista_com_um_elemento_levanta_indexerror": [
+   {
+    "lst": [
+     "()"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_caracteres_invalidos_sao_tratados_como_fechamento": [
+   {
+    "lst": [
+     "a",
+     "("
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_caracteres_invalidos_nao_balanceados": [
+   {
+    "lst": [
+     "x",
+     "y"
+    ]
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 23,
+  "equivalentes": 0,
+  "mortos": 23,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

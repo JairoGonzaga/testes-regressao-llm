@@ -1,0 +1,12 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_r1_fechamento_seguido_de_abertura_com_profundidade_negativa",
+   "test_r1_profundidade_negativa_nao_altera_maximo"
+  ],
+  "erro": null,
+  "mutantes_retorno": 4,
+  "sobreviventes_retorno": []
+ }
+]

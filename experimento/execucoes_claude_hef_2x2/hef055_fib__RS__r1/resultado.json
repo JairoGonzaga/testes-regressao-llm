@@ -1,0 +1,440 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 28,
+ "n_validos": 28,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_docstring_exemplo_fib_10_retorna_55": "passed",
+  "test_gerado.py::test_r1_docstring_exemplo_fib_1_retorna_1": "passed",
+  "test_gerado.py::test_r1_docstring_exemplo_fib_8_retorna_21": "passed",
+  "test_gerado.py::test_r1_caminho_if_n_igual_0_retorna_0": "passed",
+  "test_gerado.py::test_r1_caminho_if_n_igual_0_retorna_inteiro": "passed",
+  "test_gerado.py::test_r1_caminho_if_n_igual_1_retorna_1": "passed",
+  "test_gerado.py::test_r1_caminho_if_n_igual_1_retorna_inteiro": "passed",
+  "test_gerado.py::test_r1_recursao_n_2_retorna_1": "passed",
+  "test_gerado.py::test_r1_recursao_n_3_retorna_2": "passed",
+  "test_gerado.py::test_r1_recursao_n_4_retorna_3": "passed",
+  "test_gerado.py::test_r1_recursao_n_5_retorna_5": "passed",
+  "test_gerado.py::test_r1_recursao_n_6_retorna_8": "passed",
+  "test_gerado.py::test_r1_recursao_n_7_retorna_13": "passed",
+  "test_gerado.py::test_r1_recursao_n_9_retorna_34": "passed",
+  "test_gerado.py::test_r1_recursao_n_11_retorna_89": "passed",
+  "test_gerado.py::test_r1_recursao_n_12_retorna_144": "passed",
+  "test_gerado.py::test_r1_recursao_n_15_retorna_610": "passed",
+  "test_gerado.py::test_r1_recursao_n_20_retorna_6765": "passed",
+  "test_gerado.py::test_r1_limite_inferior_n_menos_1_nao_tem_caso_base_e_recursao_nao_termina": "passed",
+  "test_gerado.py::test_r1_limite_logo_abaixo_de_0_n_menos_2_gera_recursion_error": "passed",
+  "test_gerado.py::test_r1_limite_na_fronteira_entre_0_e_1_sequencia_consecutiva": "passed",
+  "test_gerado.py::test_r1_sequencia_dos_primeiros_10_termos": "passed",
+  "test_gerado.py::test_r1_identidade_recursiva_fib_n_igual_soma_dos_dois_anteriores": "passed",
+  "test_gerado.py::test_r1_tipo_retorno_e_int[0]": "passed",
+  "test_gerado.py::test_r1_tipo_retorno_e_int[1]": "passed",
+  "test_gerado.py::test_r1_tipo_retorno_e_int[2]": "passed",
+  "test_gerado.py::test_r1_tipo_retorno_e_int[5]": "passed",
+  "test_gerado.py::test_r1_tipo_retorno_e_int[10]": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_docstring_exemplo_fib_10_retorna_55": [
+   {
+    "n": 10
+   },
+   {
+    "n": 9
+   },
+   {
+    "n": 8
+   },
+   {
+    "n": 7
+   },
+   {
+    "n": 6
+   }
+  ],
+  "test_gerado.py::test_r1_docstring_exemplo_fib_1_retorna_1": [
+   {
+    "n": 1
+   }
+  ],
+  "test_gerado.py::test_r1_docstring_exemplo_fib_8_retorna_21": [
+   {
+    "n": 8
+   },
+   {
+    "n": 7
+   },
+   {
+    "n": 6
+   },
+   {
+    "n": 5
+   },
+   {
+    "n": 4
+   }
+  ],
+  "test_gerado.py::test_r1_caminho_if_n_igual_0_retorna_0": [
+   {
+    "n": 0
+   }
+  ],
+  "test_gerado.py::test_r1_caminho_if_n_igual_0_retorna_inteiro": [
+   {
+    "n": 0
+   }
+  ],
+  "test_gerado.py::test_r1_caminho_if_n_igual_1_retorna_1": [
+   {
+    "n": 1
+   }
+  ],
+  "test_gerado.py::test_r1_caminho_if_n_igual_1_retorna_inteiro": [
+   {
+    "n": 1
+   }
+  ],
+  "test_gerado.py::test_r1_recursao_n_2_retorna_1": [
+   {
+    "n": 2
+   },
+   {
+    "n": 1
+   },
+   {
+    "n": 0
+   }
+  ],
+  "test_gerado.py::test_r1_recursao_n_3_retorna_2": [
+   {
+    "n": 3
+   },
+   {
+    "n": 2
+   },
+   {
+    "n": 1
+   },
+   {
+    "n": 0
+   },
+   {
+    "n": 1
+   }
+  ],
+  "test_gerado.py::test_r1_recursao_n_4_retorna_3": [
+   {
+    "n": 4
+   },
+   {
+    "n": 3
+   },
+   {
+    "n": 2
+   },
+   {
+    "n": 1
+   },
+   {
+    "n": 0
+   }
+  ],
+  "test_gerado.py::test_r1_recursao_n_5_retorna_5": [
+   {
+    "n": 5
+   },
+   {
+    "n": 4
+   },
+   {
+    "n": 3
+   },
+   {
+    "n": 2
+   },
+   {
+    "n": 1
+   }
+  ],
+  "test_gerado.py::test_r1_recursao_n_6_retorna_8": [
+   {
+    "n": 6
+   },
+   {
+    "n": 5
+   },
+   {
+    "n": 4
+   },
+   {
+    "n": 3
+   },
+   {
+    "n": 2
+   }
+  ],
+  "test_gerado.py::test_r1_recursao_n_7_retorna_13": [
+   {
+    "n": 7
+   },
+   {
+    "n": 6
+   },
+   {
+    "n": 5
+   },
+   {
+    "n": 4
+   },
+   {
+    "n": 3
+   }
+  ],
+  "test_gerado.py::test_r1_recursao_n_9_retorna_34": [
+   {
+    "n": 9
+   },
+   {
+    "n": 8
+   },
+   {
+    "n": 7
+   },
+   {
+    "n": 6
+   },
+   {
+    "n": 5
+   }
+  ],
+  "test_gerado.py::test_r1_recursao_n_11_retorna_89": [
+   {
+    "n": 11
+   },
+   {
+    "n": 10
+   },
+   {
+    "n": 9
+   },
+   {
+    "n": 8
+   },
+   {
+    "n": 7
+   }
+  ],
+  "test_gerado.py::test_r1_recursao_n_12_retorna_144": [
+   {
+    "n": 12
+   },
+   {
+    "n": 11
+   },
+   {
+    "n": 10
+   },
+   {
+    "n": 9
+   },
+   {
+    "n": 8
+   }
+  ],
+  "test_gerado.py::test_r1_recursao_n_15_retorna_610": [
+   {
+    "n": 15
+   },
+   {
+    "n": 14
+   },
+   {
+    "n": 13
+   },
+   {
+    "n": 12
+   },
+   {
+    "n": 11
+   }
+  ],
+  "test_gerado.py::test_r1_recursao_n_20_retorna_6765": [
+   {
+    "n": 20
+   },
+   {
+    "n": 19
+   },
+   {
+    "n": 18
+   },
+   {
+    "n": 17
+   },
+   {
+    "n": 16
+   }
+  ],
+  "test_gerado.py::test_r1_limite_inferior_n_menos_1_nao_tem_caso_base_e_recursao_nao_termina": [
+   {
+    "n": -1
+   },
+   {
+    "n": -2
+   },
+   {
+    "n": -3
+   },
+   {
+    "n": -4
+   },
+   {
+    "n": -5
+   }
+  ],
+  "test_gerado.py::test_r1_limite_logo_abaixo_de_0_n_menos_2_gera_recursion_error": [
+   {
+    "n": -2
+   },
+   {
+    "n": -3
+   },
+   {
+    "n": -4
+   },
+   {
+    "n": -5
+   },
+   {
+    "n": -6
+   }
+  ],
+  "test_gerado.py::test_r1_limite_na_fronteira_entre_0_e_1_sequencia_consecutiva": [
+   {
+    "n": 0
+   },
+   {
+    "n": 1
+   },
+   {
+    "n": 2
+   },
+   {
+    "n": 1
+   },
+   {
+    "n": 0
+   }
+  ],
+  "test_gerado.py::test_r1_sequencia_dos_primeiros_10_termos": [
+   {
+    "n": 0
+   },
+   {
+    "n": 1
+   },
+   {
+    "n": 2
+   },
+   {
+    "n": 1
+   },
+   {
+    "n": 0
+   }
+  ],
+  "test_gerado.py::test_r1_identidade_recursiva_fib_n_igual_soma_dos_dois_anteriores": [
+   {
+    "n": 2
+   },
+   {
+    "n": 1
+   },
+   {
+    "n": 0
+   },
+   {
+    "n": 1
+   },
+   {
+    "n": 0
+   }
+  ],
+  "test_gerado.py::test_r1_tipo_retorno_e_int[0]": [
+   {
+    "n": 0
+   }
+  ],
+  "test_gerado.py::test_r1_tipo_retorno_e_int[1]": [
+   {
+    "n": 1
+   }
+  ],
+  "test_gerado.py::test_r1_tipo_retorno_e_int[2]": [
+   {
+    "n": 2
+   },
+   {
+    "n": 1
+   },
+   {
+    "n": 0
+   }
+  ],
+  "test_gerado.py::test_r1_tipo_retorno_e_int[5]": [
+   {
+    "n": 5
+   },
+   {
+    "n": 4
+   },
+   {
+    "n": 3
+   },
+   {
+    "n": 2
+   },
+   {
+    "n": 1
+   }
+  ],
+  "test_gerado.py::test_r1_tipo_retorno_e_int[10]": [
+   {
+    "n": 10
+   },
+   {
+    "n": 9
+   },
+   {
+    "n": 8
+   },
+   {
+    "n": 7
+   },
+   {
+    "n": 6
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 11,
+  "equivalentes": 0,
+  "mortos": 11,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

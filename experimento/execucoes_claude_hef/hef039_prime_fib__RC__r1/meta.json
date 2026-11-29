@@ -1,0 +1,22 @@
+{
+ "run_id": "hef039_prime_fib__RC__r1",
+ "funcao": "hef039_prime_fib",
+ "condicao": "RC",
+ "repeticao": 1,
+ "piloto": false,
+ "provedor": "anthropic",
+ "modelo": "claude-haiku-5-5",
+ "temperatura": null,
+ "max_chamadas": 3,
+ "versao_prompts": "63328cdf9f",
+ "versao_regressao": "96ca3dde2e",
+ "data": "2026-11-28T23:08:10",
+ "status": "ok",
+ "rodadas": 0,
+ "removidos_total": 0,
+ "chamadas": 1,
+ "tokens_entrada": 1104,
+ "tokens_saida": 1755,
+ "tempo_modelo_s": 7.1,
+ "tempo_total_s": 276.66
+}

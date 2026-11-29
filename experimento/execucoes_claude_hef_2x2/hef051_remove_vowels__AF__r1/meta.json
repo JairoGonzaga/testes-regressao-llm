@@ -1,0 +1,22 @@
+{
+ "run_id": "hef051_remove_vowels__AF__r1",
+ "funcao": "hef051_remove_vowels",
+ "condicao": "AF",
+ "repeticao": 1,
+ "piloto": false,
+ "provedor": "anthropic",
+ "modelo": "claude-haiku-5-5",
+ "temperatura": null,
+ "max_chamadas": 3,
+ "versao_prompts": "63328cdf9f",
+ "versao_regressao": null,
+ "data": "2026-11-28T23:10:19",
+ "status": "ok",
+ "chamadas": 1,
+ "tokens_entrada": 886,
+ "tokens_saida": 348,
+ "tempo_modelo_s": 1.62,
+ "tempo_total_s": 1.62,
+ "origem": "hef051_remove_vowels__A__r1",
+ "removidos_total": 0
+}

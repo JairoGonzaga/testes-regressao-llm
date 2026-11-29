@@ -1,0 +1,22 @@
+{
+ "run_id": "hef138_is_equal_to_sum_even__AF__r1",
+ "funcao": "hef138_is_equal_to_sum_even",
+ "condicao": "AF",
+ "repeticao": 1,
+ "piloto": false,
+ "provedor": "anthropic",
+ "modelo": "claude-haiku-5-5",
+ "temperatura": null,
+ "max_chamadas": 3,
+ "versao_prompts": "63328cdf9f",
+ "versao_regressao": null,
+ "data": "2026-11-28T23:28:35",
+ "status": "ok",
+ "chamadas": 1,
+ "tokens_entrada": 740,
+ "tokens_saida": 809,
+ "tempo_modelo_s": 3.48,
+ "tempo_total_s": 3.48,
+ "origem": "hef138_is_equal_to_sum_even__A__r1",
+ "removidos_total": 0
+}

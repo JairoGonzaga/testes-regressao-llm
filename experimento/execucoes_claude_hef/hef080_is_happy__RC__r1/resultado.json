@@ -1,0 +1,209 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 29,
+ "n_validos": 29,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_comprimento_zero_retorna_false": "passed",
+  "test_gerado.py::test_r1_comprimento_um_retorna_false": "passed",
+  "test_gerado.py::test_r1_comprimento_dois_retorna_false": "passed",
+  "test_gerado.py::test_r1_comprimento_dois_iguais_retorna_false": "passed",
+  "test_gerado.py::test_r1_comprimento_tres_distintos_retorna_true": "passed",
+  "test_gerado.py::test_r1_comprimento_tres_distintos_xyz_retorna_true": "passed",
+  "test_gerado.py::test_r1_comprimento_tres_xyy_retorna_false": "passed",
+  "test_gerado.py::test_r1_primeiros_dois_iguais_retorna_false": "passed",
+  "test_gerado.py::test_r1_ultimos_dois_iguais_retorna_false": "passed",
+  "test_gerado.py::test_r1_segundo_e_terceiro_iguais_em_janela_inicial_retorna_false": "passed",
+  "test_gerado.py::test_r1_segundo_e_terceiro_iguais_em_janela_posterior_retorna_false": "passed",
+  "test_gerado.py::test_r1_primeiro_e_terceiro_iguais_retorna_false": "passed",
+  "test_gerado.py::test_r1_primeiro_e_terceiro_iguais_em_janela_posterior_retorna_false": "passed",
+  "test_gerado.py::test_r1_repeticao_a_distancia_tres_retorna_true": "passed",
+  "test_gerado.py::test_r1_repeticao_a_distancia_maior_retorna_true": "passed",
+  "test_gerado.py::test_r1_string_longa_todas_janelas_distintas_retorna_true": "passed",
+  "test_gerado.py::test_r1_string_longa_com_janela_invalida_no_meio_retorna_false": "passed",
+  "test_gerado.py::test_r1_string_longa_com_janela_invalida_no_fim_retorna_false": "passed",
+  "test_gerado.py::test_r1_exemplos_da_docstring[a-False]": "passed",
+  "test_gerado.py::test_r1_exemplos_da_docstring[aa-False]": "passed",
+  "test_gerado.py::test_r1_exemplos_da_docstring[abcd-True]": "passed",
+  "test_gerado.py::test_r1_exemplos_da_docstring[aabb-False]": "passed",
+  "test_gerado.py::test_r1_exemplos_da_docstring[adb-True]": "passed",
+  "test_gerado.py::test_r1_exemplos_da_docstring[xyy-False]": "passed",
+  "test_gerado.py::test_r1_digitos_distintos_retorna_true": "passed",
+  "test_gerado.py::test_r1_digitos_com_repeticao_retorna_false": "passed",
+  "test_gerado.py::test_r1_espacos_sao_caracteres_comuns": "passed",
+  "test_gerado.py::test_r1_entrada_none_levanta_type_error": "passed",
+  "test_gerado.py::test_r1_entrada_inteiro_levanta_type_error": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_comprimento_zero_retorna_false": [
+   {
+    "s": ""
+   }
+  ],
+  "test_gerado.py::test_r1_comprimento_um_retorna_false": [
+   {
+    "s": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_comprimento_dois_retorna_false": [
+   {
+    "s": "ab"
+   }
+  ],
+  "test_gerado.py::test_r1_comprimento_dois_iguais_retorna_false": [
+   {
+    "s": "aa"
+   }
+  ],
+  "test_gerado.py::test_r1_comprimento_tres_distintos_retorna_true": [
+   {
+    "s": "adb"
+   }
+  ],
+  "test_gerado.py::test_r1_comprimento_tres_distintos_xyz_retorna_true": [
+   {
+    "s": "xyz"
+   }
+  ],
+  "test_gerado.py::test_r1_comprimento_tres_xyy_retorna_false": [
+   {
+    "s": "xyy"
+   }
+  ],
+  "test_gerado.py::test_r1_primeiros_dois_iguais_retorna_false": [
+   {
+    "s": "aab"
+   }
+  ],
+  "test_gerado.py::test_r1_ultimos_dois_iguais_retorna_false": [
+   {
+    "s": "xyy"
+   }
+  ],
+  "test_gerado.py::test_r1_segundo_e_terceiro_iguais_em_janela_inicial_retorna_false": [
+   {
+    "s": "xyy"
+   }
+  ],
+  "test_gerado.py::test_r1_segundo_e_terceiro_iguais_em_janela_posterior_retorna_false": [
+   {
+    "s": "abcdd"
+   }
+  ],
+  "test_gerado.py::test_r1_primeiro_e_terceiro_iguais_retorna_false": [
+   {
+    "s": "aba"
+   }
+  ],
+  "test_gerado.py::test_r1_primeiro_e_terceiro_iguais_em_janela_posterior_retorna_false": [
+   {
+    "s": "abcdbd"
+   }
+  ],
+  "test_gerado.py::test_r1_repeticao_a_distancia_tres_retorna_true": [
+   {
+    "s": "abca"
+   }
+  ],
+  "test_gerado.py::test_r1_repeticao_a_distancia_maior_retorna_true": [
+   {
+    "s": "abcdeaf"
+   }
+  ],
+  "test_gerado.py::test_r1_string_longa_todas_janelas_distintas_retorna_true": [
+   {
+    "s": "abcdefghij"
+   }
+  ],
+  "test_gerado.py::test_r1_string_longa_com_janela_invalida_no_meio_retorna_false": [
+   {
+    "s": "abcdefggh"
+   }
+  ],
+  "test_gerado.py::test_r1_string_longa_com_janela_invalida_no_fim_retorna_false": [
+   {
+    "s": "abcdefghhh"
+   }
+  ],
+  "test_gerado.py::test_r1_exemplos_da_docstring[a-False]": [
+   {
+    "s": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_exemplos_da_docstring[aa-False]": [
+   {
+    "s": "aa"
+   }
+  ],
+  "test_gerado.py::test_r1_exemplos_da_docstring[abcd-True]": [
+   {
+    "s": "abcd"
+   }
+  ],
+  "test_gerado.py::test_r1_exemplos_da_docstring[aabb-False]": [
+   {
+    "s": "aabb"
+   }
+  ],
+  "test_gerado.py::test_r1_exemplos_da_docstring[adb-True]": [
+   {
+    "s": "adb"
+   }
+  ],
+  "test_gerado.py::test_r1_exemplos_da_docstring[xyy-False]": [
+   {
+    "s": "xyy"
+   }
+  ],
+  "test_gerado.py::test_r1_digitos_distintos_retorna_true": [
+   {
+    "s": "123"
+   }
+  ],
+  "test_gerado.py::test_r1_digitos_com_repeticao_retorna_false": [
+   {
+    "s": "121"
+   }
+  ],
+  "test_gerado.py::test_r1_espacos_sao_caracteres_comuns": [
+   {
+    "s": "a a"
+   },
+   {
+    "s": "a b"
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_none_levanta_type_error": [
+   {
+    "s": null
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_inteiro_levanta_type_error": [
+   {
+    "s": 123
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 19,
+  "equivalentes": 1,
+  "mortos": 18,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

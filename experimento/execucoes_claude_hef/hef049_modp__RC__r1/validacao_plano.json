@@ -1,0 +1,14 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_r1_n_zero_com_p_1_retorna_zero",
+   "test_r1_p_zero_levanta_zero_division_error",
+   "test_r1_n_negativo_com_p_um_retorna_zero",
+   "test_r1_p_negativo_com_n_zero"
+  ],
+  "erro": null,
+  "mutantes_retorno": 2,
+  "sobreviventes_retorno": []
+ }
+]

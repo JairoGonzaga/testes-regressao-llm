@@ -1,0 +1,287 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 30,
+ "n_validos": 30,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_triangulo_3_4_5_area_6_00": "passed",
+  "test_gerado.py::test_r1_triangulo_equilatero_area_arredondada": "passed",
+  "test_gerado.py::test_r1_triangulo_isosceles_area_arredondada": "passed",
+  "test_gerado.py::test_r1_resultado_arredondado_duas_casas": "passed",
+  "test_gerado.py::test_r1_ordem_dos_lados_nao_altera_resultado": "passed",
+  "test_gerado.py::test_r1_triangulo_com_lados_decimais": "passed",
+  "test_gerado.py::test_r1_retorno_e_float": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_invalido_retorna_menos_1": "passed",
+  "test_gerado.py::test_r1_condicao_a_mais_b_menor_que_c_retorna_menos_1": "passed",
+  "test_gerado.py::test_r1_condicao_a_mais_b_igual_c_retorna_menos_1": "passed",
+  "test_gerado.py::test_r1_condicao_a_mais_b_maior_que_c_nao_invalida": "passed",
+  "test_gerado.py::test_r1_condicao_a_mais_c_menor_que_b_retorna_menos_1": "passed",
+  "test_gerado.py::test_r1_condicao_a_mais_c_igual_b_retorna_menos_1": "passed",
+  "test_gerado.py::test_r1_condicao_a_mais_c_maior_que_b_nao_invalida": "passed",
+  "test_gerado.py::test_r1_condicao_b_mais_c_menor_que_a_retorna_menos_1": "passed",
+  "test_gerado.py::test_r1_condicao_b_mais_c_igual_a_retorna_menos_1": "passed",
+  "test_gerado.py::test_r1_condicao_b_mais_c_maior_que_a_nao_invalida": "passed",
+  "test_gerado.py::test_r1_lados_zero_retornam_menos_1": "passed",
+  "test_gerado.py::test_r1_um_lado_zero_retorna_menos_1": "passed",
+  "test_gerado.py::test_r1_lado_negativo_retorna_menos_1": "passed",
+  "test_gerado.py::test_r1_todos_negativos_retornam_menos_1": "passed",
+  "test_gerado.py::test_r1_lado_nulo_com_outro_negativo_retorna_menos_1": "passed",
+  "test_gerado.py::test_r1_qualquer_condicao_isolada_invalida_triangulo[1-2-10]": "passed",
+  "test_gerado.py::test_r1_qualquer_condicao_isolada_invalida_triangulo[1-10-2]": "passed",
+  "test_gerado.py::test_r1_qualquer_condicao_isolada_invalida_triangulo[10-1-2]": "passed",
+  "test_gerado.py::test_r1_areas_validas_parametrizadas[3-4-5-6.0]": "passed",
+  "test_gerado.py::test_r1_areas_validas_parametrizadas[5-5-6-12.0]": "passed",
+  "test_gerado.py::test_r1_areas_validas_parametrizadas[2-2-2-1.73]": "passed",
+  "test_gerado.py::test_r1_areas_validas_parametrizadas[2-3-4-2.9]": "passed",
+  "test_gerado.py::test_r1_areas_validas_parametrizadas[1.5-2.0-2.5-1.5]": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_triangulo_3_4_5_area_6_00": [
+   {
+    "a": 3,
+    "b": 4,
+    "c": 5
+   }
+  ],
+  "test_gerado.py::test_r1_triangulo_equilatero_area_arredondada": [
+   {
+    "a": 2,
+    "b": 2,
+    "c": 2
+   }
+  ],
+  "test_gerado.py::test_r1_triangulo_isosceles_area_arredondada": [
+   {
+    "a": 5,
+    "b": 5,
+    "c": 6
+   }
+  ],
+  "test_gerado.py::test_r1_resultado_arredondado_duas_casas": [
+   {
+    "a": 2,
+    "b": 3,
+    "c": 4
+   }
+  ],
+  "test_gerado.py::test_r1_ordem_dos_lados_nao_altera_resultado": [
+   {
+    "a": 3,
+    "b": 4,
+    "c": 5
+   },
+   {
+    "a": 5,
+    "b": 4,
+    "c": 3
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "c": 5
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "c": 3
+   }
+  ],
+  "test_gerado.py::test_r1_triangulo_com_lados_decimais": [
+   {
+    "a": 1.5,
+    "b": 2.0,
+    "c": 2.5
+   }
+  ],
+  "test_gerado.py::test_r1_retorno_e_float": [
+   {
+    "a": 3,
+    "b": 4,
+    "c": 5
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_invalido_retorna_menos_1": [
+   {
+    "a": 1,
+    "b": 2,
+    "c": 10
+   }
+  ],
+  "test_gerado.py::test_r1_condicao_a_mais_b_menor_que_c_retorna_menos_1": [
+   {
+    "a": 1,
+    "b": 2,
+    "c": 4
+   }
+  ],
+  "test_gerado.py::test_r1_condicao_a_mais_b_igual_c_retorna_menos_1": [
+   {
+    "a": 1,
+    "b": 2,
+    "c": 3
+   }
+  ],
+  "test_gerado.py::test_r1_condicao_a_mais_b_maior_que_c_nao_invalida": [
+   {
+    "a": 1,
+    "b": 2,
+    "c": 2.999
+   }
+  ],
+  "test_gerado.py::test_r1_condicao_a_mais_c_menor_que_b_retorna_menos_1": [
+   {
+    "a": 1,
+    "b": 10,
+    "c": 2
+   }
+  ],
+  "test_gerado.py::test_r1_condicao_a_mais_c_igual_b_retorna_menos_1": [
+   {
+    "a": 1,
+    "b": 4,
+    "c": 3
+   }
+  ],
+  "test_gerado.py::test_r1_condicao_a_mais_c_maior_que_b_nao_invalida": [
+   {
+    "a": 1,
+    "b": 2.999,
+    "c": 2
+   }
+  ],
+  "test_gerado.py::test_r1_condicao_b_mais_c_menor_que_a_retorna_menos_1": [
+   {
+    "a": 10,
+    "b": 1,
+    "c": 2
+   }
+  ],
+  "test_gerado.py::test_r1_condicao_b_mais_c_igual_a_retorna_menos_1": [
+   {
+    "a": 5,
+    "b": 2,
+    "c": 3
+   }
+  ],
+  "test_gerado.py::test_r1_condicao_b_mais_c_maior_que_a_nao_invalida": [
+   {
+    "a": 2.999,
+    "b": 1,
+    "c": 2
+   }
+  ],
+  "test_gerado.py::test_r1_lados_zero_retornam_menos_1": [
+   {
+    "a": 0,
+    "b": 0,
+    "c": 0
+   }
+  ],
+  "test_gerado.py::test_r1_um_lado_zero_retorna_menos_1": [
+   {
+    "a": 0,
+    "b": 3,
+    "c": 3
+   }
+  ],
+  "test_gerado.py::test_r1_lado_negativo_retorna_menos_1": [
+   {
+    "a": -1,
+    "b": 2,
+    "c": 2
+   }
+  ],
+  "test_gerado.py::test_r1_todos_negativos_retornam_menos_1": [
+   {
+    "a": -3,
+    "b": -4,
+    "c": -5
+   }
+  ],
+  "test_gerado.py::test_r1_lado_nulo_com_outro_negativo_retorna_menos_1": [
+   {
+    "a": -1,
+    "b": 1,
+    "c": 0
+   }
+  ],
+  "test_gerado.py::test_r1_qualquer_condicao_isolada_invalida_triangulo[1-2-10]": [
+   {
+    "a": 1,
+    "b": 2,
+    "c": 10
+   }
+  ],
+  "test_gerado.py::test_r1_qualquer_condicao_isolada_invalida_triangulo[1-10-2]": [
+   {
+    "a": 1,
+    "b": 10,
+    "c": 2
+   }
+  ],
+  "test_gerado.py::test_r1_qualquer_condicao_isolada_invalida_triangulo[10-1-2]": [
+   {
+    "a": 10,
+    "b": 1,
+    "c": 2
+   }
+  ],
+  "test_gerado.py::test_r1_areas_validas_parametrizadas[3-4-5-6.0]": [
+   {
+    "a": 3,
+    "b": 4,
+    "c": 5
+   }
+  ],
+  "test_gerado.py::test_r1_areas_validas_parametrizadas[5-5-6-12.0]": [
+   {
+    "a": 5,
+    "b": 5,
+    "c": 6
+   }
+  ],
+  "test_gerado.py::test_r1_areas_validas_parametrizadas[2-2-2-1.73]": [
+   {
+    "a": 2,
+    "b": 2,
+    "c": 2
+   }
+  ],
+  "test_gerado.py::test_r1_areas_validas_parametrizadas[2-3-4-2.9]": [
+   {
+    "a": 2,
+    "b": 3,
+    "c": 4
+   }
+  ],
+  "test_gerado.py::test_r1_areas_validas_parametrizadas[1.5-2.0-2.5-1.5]": [
+   {
+    "a": 1.5,
+    "b": 2.0,
+    "c": 2.5
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 20,
+  "equivalentes": 2,
+  "mortos": 18,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

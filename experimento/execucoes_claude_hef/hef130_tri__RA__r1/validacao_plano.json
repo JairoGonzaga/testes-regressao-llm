@@ -1,0 +1,13 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_r1_ramo_impar_i_cinco_valor_fixo",
+   "test_r1_fronteira_impar_depois_de_par_em_n_cinco",
+   "test_r1_sequencia_completa_n_seis"
+  ],
+  "erro": null,
+  "mutantes_retorno": 13,
+  "sobreviventes_retorno": []
+ }
+]

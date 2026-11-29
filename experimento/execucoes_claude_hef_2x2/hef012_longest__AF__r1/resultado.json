@@ -1,0 +1,106 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 8,
+ "n_validos": 8,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_lista_vazia_retorna_none": "passed",
+  "test_gerado.py::test_r1_todas_de_mesmo_tamanho_retorna_a_primeira": "passed",
+  "test_gerado.py::test_r1_retorna_a_mais_longa": "passed",
+  "test_gerado.py::test_r1_retorna_a_mais_longa_independente_da_posicao": "passed",
+  "test_gerado.py::test_r1_empate_entre_mais_longas_retorna_a_primeira_ocorrencia": "passed",
+  "test_gerado.py::test_r1_lista_com_um_elemento_retorna_esse_elemento": "passed",
+  "test_gerado.py::test_r1_string_vazia_com_outras_retorna_a_mais_longa": "passed",
+  "test_gerado.py::test_r1_apenas_strings_vazias_retorna_a_primeira": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_lista_vazia_retorna_none": [
+   {
+    "strings": []
+   }
+  ],
+  "test_gerado.py::test_r1_todas_de_mesmo_tamanho_retorna_a_primeira": [
+   {
+    "strings": [
+     "a",
+     "b",
+     "c"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_retorna_a_mais_longa": [
+   {
+    "strings": [
+     "a",
+     "bb",
+     "ccc"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_retorna_a_mais_longa_independente_da_posicao": [
+   {
+    "strings": [
+     "ccc",
+     "a",
+     "bb"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_empate_entre_mais_longas_retorna_a_primeira_ocorrencia": [
+   {
+    "strings": [
+     "a",
+     "bbb",
+     "cc",
+     "ddd"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lista_com_um_elemento_retorna_esse_elemento": [
+   {
+    "strings": [
+     "unico"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_string_vazia_com_outras_retorna_a_mais_longa": [
+   {
+    "strings": [
+     "",
+     "a",
+     ""
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_apenas_strings_vazias_retorna_a_primeira": [
+   {
+    "strings": [
+     "",
+     ""
+    ]
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 0.8333333333333334,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 2,
+  "equivalentes": 0,
+  "mortos": 2,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

@@ -1,0 +1,22 @@
+{
+ "run_id": "hef134_check_if_last_char_is_a_letter__AF__r1",
+ "funcao": "hef134_check_if_last_char_is_a_letter",
+ "condicao": "AF",
+ "repeticao": 1,
+ "piloto": false,
+ "provedor": "anthropic",
+ "modelo": "claude-haiku-5-5",
+ "temperatura": null,
+ "max_chamadas": 3,
+ "versao_prompts": "63328cdf9f",
+ "versao_regressao": null,
+ "data": "2026-11-28T23:27:36",
+ "status": "ok",
+ "chamadas": 1,
+ "tokens_entrada": 933,
+ "tokens_saida": 885,
+ "tempo_modelo_s": 3.85,
+ "tempo_total_s": 3.85,
+ "origem": "hef134_check_if_last_char_is_a_letter__A__r1",
+ "removidos_total": 0
+}

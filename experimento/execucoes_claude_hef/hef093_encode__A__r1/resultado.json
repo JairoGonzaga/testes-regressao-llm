@@ -1,0 +1,136 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 16,
+ "n_validos": 15,
+ "falsos_alarmes": 0.0625,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_da_docstring_test": "passed",
+  "test_gerado.py::test_r1_exemplo_da_docstring_this_is_a_message": "passed",
+  "test_gerado.py::test_r1_troca_caixa_minuscula_para_maiuscula_em_consoantes": "passed",
+  "test_gerado.py::test_r1_troca_caixa_maiuscula_para_minuscula_em_consoantes": "passed",
+  "test_gerado.py::test_r1_vogal_minuscula_substituida_por_letra_duas_posicoes_a_frente": "passed",
+  "test_gerado.py::test_r1_vogal_maiuscula_substituida_por_letra_duas_posicoes_a_frente": "passed",
+  "test_gerado.py::test_r1_todas_as_vogais_minusculas": "passed",
+  "test_gerado.py::test_r1_todas_as_vogais_maiusculas": "passed",
+  "test_gerado.py::test_r1_vogais_com_caixa_mista": "passed",
+  "test_gerado.py::test_r1_vogal_u_avanca_para_w": "passed",
+  "test_gerado.py::test_r1_vogal_y_nao_e_tratada_como_vogal": "passed",
+  "test_gerado.py::test_r1_consoante_nao_e_substituida_por_letra_deslocada": "passed",
+  "test_gerado.py::test_r1_palavra_com_vogais_e_consoantes": "failed",
+  "test_gerado.py::test_r1_preserva_espacos": "passed",
+  "test_gerado.py::test_r1_string_vazia_retorna_string_vazia": "passed",
+  "test_gerado.py::test_r1_apenas_vogais_em_maiusculas_e_minusculas_se_invertem_e_deslocam": "passed"
+ },
+ "mensagens_referencia": {
+  "test_gerado.py::test_r1_palavra_com_vogais_e_consoantes": "def test_r1_palavra_com_vogais_e_consoantes():\n        # 'hello': h->H, e->g, l->L, l->L, o->q\n>       assert encode('hello') == 'HgLLQ'\nE       AssertionError: assert 'HGLLQ' == 'HgLLQ'\nE         \nE         - HgLLQ\nE         ?  ^\nE         + HGLLQ\nE         ?  ^\n\ntest_gerado.py:73: AssertionError"
+ },
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_da_docstring_test": [
+   {
+    "message": "test"
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_da_docstring_this_is_a_message": [
+   {
+    "message": "This is a message"
+   }
+  ],
+  "test_gerado.py::test_r1_troca_caixa_minuscula_para_maiuscula_em_consoantes": [
+   {
+    "message": "bcd"
+   }
+  ],
+  "test_gerado.py::test_r1_troca_caixa_maiuscula_para_minuscula_em_consoantes": [
+   {
+    "message": "BCD"
+   }
+  ],
+  "test_gerado.py::test_r1_vogal_minuscula_substituida_por_letra_duas_posicoes_a_frente": [
+   {
+    "message": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_vogal_maiuscula_substituida_por_letra_duas_posicoes_a_frente": [
+   {
+    "message": "A"
+   }
+  ],
+  "test_gerado.py::test_r1_todas_as_vogais_minusculas": [
+   {
+    "message": "aeiou"
+   }
+  ],
+  "test_gerado.py::test_r1_todas_as_vogais_maiusculas": [
+   {
+    "message": "AEIOU"
+   }
+  ],
+  "test_gerado.py::test_r1_vogais_com_caixa_mista": [
+   {
+    "message": "aEiOu"
+   }
+  ],
+  "test_gerado.py::test_r1_vogal_u_avanca_para_w": [
+   {
+    "message": "u"
+   }
+  ],
+  "test_gerado.py::test_r1_vogal_y_nao_e_tratada_como_vogal": [
+   {
+    "message": "y"
+   },
+   {
+    "message": "Y"
+   }
+  ],
+  "test_gerado.py::test_r1_consoante_nao_e_substituida_por_letra_deslocada": [
+   {
+    "message": "t"
+   },
+   {
+    "message": "s"
+   }
+  ],
+  "test_gerado.py::test_r1_palavra_com_vogais_e_consoantes": [
+   {
+    "message": "hello"
+   }
+  ],
+  "test_gerado.py::test_r1_preserva_espacos": [
+   {
+    "message": "a b"
+   }
+  ],
+  "test_gerado.py::test_r1_string_vazia_retorna_string_vazia": [
+   {
+    "message": ""
+   }
+  ],
+  "test_gerado.py::test_r1_apenas_vogais_em_maiusculas_e_minusculas_se_invertem_e_deslocam": [
+   {
+    "message": "Aa"
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": null,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 5,
+  "equivalentes": 1,
+  "mortos": 4,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

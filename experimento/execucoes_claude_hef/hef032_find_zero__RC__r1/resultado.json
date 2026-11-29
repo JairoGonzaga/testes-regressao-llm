@@ -1,0 +1,252 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 37,
+ "n_validos": 37,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_retorna_um_unico_float": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_linear_1_2": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_cubico": "passed",
+  "test_gerado.py::test_r1_raiz_satisfaz_poly_linear": "passed",
+  "test_gerado.py::test_r1_raiz_satisfaz_poly_cubico": "passed",
+  "test_gerado.py::test_r1_retorna_apenas_uma_raiz_quando_ha_varias": "passed",
+  "test_gerado.py::test_r1_resultado_e_raiz_de_polinomio_de_grau_2": "passed",
+  "test_gerado.py::test_r1_sinais_opostos_no_intervalo_inicial_nao_expande": "passed",
+  "test_gerado.py::test_r1_expande_intervalo_quando_produto_positivo_em_1_e_menos_1": "passed",
+  "test_gerado.py::test_r1_expande_intervalo_para_raiz_distante": "passed",
+  "test_gerado.py::test_r1_expande_intervalo_para_raiz_negativa_distante": "passed",
+  "test_gerado.py::test_r1_raiz_exatamente_em_begin_inicial": "passed",
+  "test_gerado.py::test_r1_raiz_exatamente_em_end_inicial": "passed",
+  "test_gerado.py::test_r1_raiz_na_origem_produto_zero": "passed",
+  "test_gerado.py::test_r1_bisseccao_ramo_begin_atualizado": "passed",
+  "test_gerado.py::test_r1_bisseccao_ramo_end_atualizado": "passed",
+  "test_gerado.py::test_r1_precisao_da_bisseccao_limite_superior": "passed",
+  "test_gerado.py::test_r1_polinomio_constante_nao_nulo_nao_termina_bisseccao_padrao": "passed",
+  "test_gerado.py::test_r1_numero_par_de_coeficientes_com_raiz": "passed",
+  "test_gerado.py::test_r1_maior_coeficiente_nao_nulo_com_raiz": "passed",
+  "test_gerado.py::test_r1_lista_vazia_retorna_begin_inicial": "passed",
+  "test_gerado.py::test_poly_avalia_polinomio_linear": "passed",
+  "test_gerado.py::test_poly_avalia_polinomio_cubico_na_raiz": "passed",
+  "test_gerado.py::test_poly_lista_vazia_retorna_zero": "passed",
+  "test_gerado.py::test_poly_coeficiente_unico": "passed",
+  "test_gerado.py::test_r1_poly_lista_vazia_soma_inicial_e_zero_exato": "passed",
+  "test_gerado.py::test_r1_poly_soma_inicial_nao_adiciona_constante_extra": "passed",
+  "test_gerado.py::test_r1_poly_coeficiente_zero_nao_deixa_offset": "passed",
+  "test_gerado.py::test_r1_poly_valor_exato_quadratico_sem_offset": "passed",
+  "test_gerado.py::test_r1_poly_valor_exato_em_zero_retorna_termo_constante": "passed",
+  "test_gerado.py::test_r1_find_zero_termo_constante_zero_raiz_na_origem_exata": "passed",
+  "test_gerado.py::test_r1_poly_lista_vazia_nao_e_um": "passed",
+  "test_gerado.py::test_r1_poly_valor_exato_com_coeficiente_constante_positivo": "passed",
+  "test_gerado.py::test_r1_poly_valor_exato_com_termos_negativos": "passed",
+  "test_gerado.py::test_r1_poly_valor_exato_em_x_zero_depende_so_do_termo_constante": "passed",
+  "test_gerado.py::test_r1_poly_diferenca_de_avaliacoes_independe_de_offset": "passed",
+  "test_gerado.py::test_r1_find_zero_nao_se_desloca_com_offset_em_polinomio_constante_nao_nulo_de_raiz_conhecida": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_retorna_um_unico_float": [
+   {
+    "xs": [
+     1,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_linear_1_2": [
+   {
+    "xs": [
+     1,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_cubico": [
+   {
+    "xs": [
+     -6,
+     11,
+     -6,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_raiz_satisfaz_poly_linear": [
+   {
+    "xs": [
+     1,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_raiz_satisfaz_poly_cubico": [
+   {
+    "xs": [
+     -6,
+     11,
+     -6,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_retorna_apenas_uma_raiz_quando_ha_varias": [
+   {
+    "xs": [
+     -6,
+     11,
+     -6,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_resultado_e_raiz_de_polinomio_de_grau_2": [
+   {
+    "xs": [
+     -4,
+     0,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_sinais_opostos_no_intervalo_inicial_nao_expande": [
+   {
+    "xs": [
+     1,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_expande_intervalo_quando_produto_positivo_em_1_e_menos_1": [
+   {
+    "xs": [
+     -4,
+     0,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_expande_intervalo_para_raiz_distante": [
+   {
+    "xs": [
+     -100,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_expande_intervalo_para_raiz_negativa_distante": [
+   {
+    "xs": [
+     50,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_raiz_exatamente_em_begin_inicial": [
+   {
+    "xs": [
+     1,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_raiz_exatamente_em_end_inicial": [
+   {
+    "xs": [
+     -1,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_raiz_na_origem_produto_zero": [
+   {
+    "xs": [
+     0,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_bisseccao_ramo_begin_atualizado": [
+   {
+    "xs": [
+     -3,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_bisseccao_ramo_end_atualizado": [
+   {
+    "xs": [
+     3,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_precisao_da_bisseccao_limite_superior": [
+   {
+    "xs": [
+     -2,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_numero_par_de_coeficientes_com_raiz": [
+   {
+    "xs": [
+     4,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_maior_coeficiente_nao_nulo_com_raiz": [
+   {
+    "xs": [
+     -6,
+     11,
+     -6,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lista_vazia_retorna_begin_inicial": [
+   {
+    "xs": []
+   }
+  ],
+  "test_gerado.py::test_r1_find_zero_termo_constante_zero_raiz_na_origem_exata": [
+   {
+    "xs": [
+     0,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_find_zero_nao_se_desloca_com_offset_em_polinomio_constante_nao_nulo_de_raiz_conhecida": [
+   {
+    "xs": [
+     -1,
+     1
+    ]
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 13,
+  "equivalentes": 3,
+  "mortos": 10,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

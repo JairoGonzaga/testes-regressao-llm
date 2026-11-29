@@ -1,0 +1,16 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_r1_length_prime_with_negative_coordinates_returns_yes",
+   "test_r1_float_coordinates_length_prime_returns_yes"
+  ],
+  "erro": null,
+  "mutantes_retorno": 12,
+  "sobreviventes_retorno": [
+   "m007",
+   "m021",
+   "m022"
+  ]
+ }
+]

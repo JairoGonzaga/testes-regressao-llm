@@ -1,0 +1,22 @@
+{
+ "run_id": "hef113_odd_count__AF__r1",
+ "funcao": "hef113_odd_count",
+ "condicao": "AF",
+ "repeticao": 1,
+ "piloto": false,
+ "provedor": "anthropic",
+ "modelo": "claude-haiku-5-5",
+ "temperatura": null,
+ "max_chamadas": 3,
+ "versao_prompts": "63328cdf9f",
+ "versao_regressao": null,
+ "data": "2026-11-28T23:25:33",
+ "status": "ok",
+ "chamadas": 1,
+ "tokens_entrada": 946,
+ "tokens_saida": 1907,
+ "tempo_modelo_s": 7.04,
+ "tempo_total_s": 7.04,
+ "origem": "hef113_odd_count__A__r1",
+ "removidos_total": 1
+}

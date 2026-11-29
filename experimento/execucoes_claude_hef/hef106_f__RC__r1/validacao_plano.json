@@ -1,0 +1,29 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [],
+  "erro": null,
+  "mutantes_retorno": 9,
+  "sobreviventes_retorno": [
+   "m009"
+  ]
+ },
+ {
+  "rodada": 1,
+  "removidos": [],
+  "erro": null,
+  "mutantes_retorno": 9,
+  "sobreviventes_retorno": [
+   "m009"
+  ]
+ },
+ {
+  "rodada": 2,
+  "removidos": [],
+  "erro": null,
+  "mutantes_retorno": 9,
+  "sobreviventes_retorno": [
+   "m009"
+  ]
+ }
+]

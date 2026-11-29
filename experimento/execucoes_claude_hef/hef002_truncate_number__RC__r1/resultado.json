@@ -1,0 +1,163 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 20,
+ "n_validos": 20,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_da_docstring": "passed",
+  "test_gerado.py::test_r1_parte_decimal_de_numero_com_fracao_pequena": "passed",
+  "test_gerado.py::test_r1_parte_decimal_de_numero_com_fracao_grande": "passed",
+  "test_gerado.py::test_r1_inteiro_positivo_retorna_zero": "passed",
+  "test_gerado.py::test_r1_zero_retorna_zero": "passed",
+  "test_gerado.py::test_r1_numero_menor_que_um_retorna_ele_mesmo": "passed",
+  "test_gerado.py::test_r1_resultado_sempre_menor_que_um_para_positivos": "passed",
+  "test_gerado.py::test_r1_inteiro_valor_limite_logo_abaixo_de_inteiro": "passed",
+  "test_gerado.py::test_r1_valor_limite_exatamente_um": "passed",
+  "test_gerado.py::test_r1_valor_limite_logo_acima_de_inteiro": "passed",
+  "test_gerado.py::test_r1_negativo_com_fracao_usa_modulo_python": "passed",
+  "test_gerado.py::test_r1_negativo_inteiro_retorna_zero": "passed",
+  "test_gerado.py::test_r1_negativo_pequeno_retorna_complemento": "passed",
+  "test_gerado.py::test_r1_negativo_com_parte_inteira_nao_nula": "passed",
+  "test_gerado.py::test_r1_infinito_positivo_retorna_nan": "passed",
+  "test_gerado.py::test_r1_infinito_negativo_retorna_nan": "passed",
+  "test_gerado.py::test_r1_nan_retorna_nan": "passed",
+  "test_gerado.py::test_r1_none_levanta_type_error": "passed",
+  "test_gerado.py::test_r1_string_levanta_type_error": "passed",
+  "test_gerado.py::test_r1_lista_levanta_type_error": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_da_docstring": [
+   {
+    "number": 3.5
+   }
+  ],
+  "test_gerado.py::test_r1_parte_decimal_de_numero_com_fracao_pequena": [
+   {
+    "number": 1.25
+   }
+  ],
+  "test_gerado.py::test_r1_parte_decimal_de_numero_com_fracao_grande": [
+   {
+    "number": 7.9
+   }
+  ],
+  "test_gerado.py::test_r1_inteiro_positivo_retorna_zero": [
+   {
+    "number": 4.0
+   }
+  ],
+  "test_gerado.py::test_r1_zero_retorna_zero": [
+   {
+    "number": 0.0
+   }
+  ],
+  "test_gerado.py::test_r1_numero_menor_que_um_retorna_ele_mesmo": [
+   {
+    "number": 0.75
+   }
+  ],
+  "test_gerado.py::test_r1_resultado_sempre_menor_que_um_para_positivos": [
+   {
+    "number": 0.1
+   },
+   {
+    "number": 2.7
+   },
+   {
+    "number": 10.99
+   },
+   {
+    "number": 123.456
+   }
+  ],
+  "test_gerado.py::test_r1_inteiro_valor_limite_logo_abaixo_de_inteiro": [
+   {
+    "number": 2.9999999
+   }
+  ],
+  "test_gerado.py::test_r1_valor_limite_exatamente_um": [
+   {
+    "number": 1.0
+   }
+  ],
+  "test_gerado.py::test_r1_valor_limite_logo_acima_de_inteiro": [
+   {
+    "number": 5.0000001
+   }
+  ],
+  "test_gerado.py::test_r1_negativo_com_fracao_usa_modulo_python": [
+   {
+    "number": -3.5
+   }
+  ],
+  "test_gerado.py::test_r1_negativo_inteiro_retorna_zero": [
+   {
+    "number": -4.0
+   }
+  ],
+  "test_gerado.py::test_r1_negativo_pequeno_retorna_complemento": [
+   {
+    "number": -0.25
+   }
+  ],
+  "test_gerado.py::test_r1_negativo_com_parte_inteira_nao_nula": [
+   {
+    "number": -7.9
+   }
+  ],
+  "test_gerado.py::test_r1_infinito_positivo_retorna_nan": [
+   {
+    "number": Infinity
+   }
+  ],
+  "test_gerado.py::test_r1_infinito_negativo_retorna_nan": [
+   {
+    "number": -Infinity
+   }
+  ],
+  "test_gerado.py::test_r1_nan_retorna_nan": [
+   {
+    "number": NaN
+   }
+  ],
+  "test_gerado.py::test_r1_none_levanta_type_error": [
+   {
+    "number": null
+   }
+  ],
+  "test_gerado.py::test_r1_string_levanta_type_error": [
+   {
+    "number": "3.5"
+   }
+  ],
+  "test_gerado.py::test_r1_lista_levanta_type_error": [
+   {
+    "number": [
+     3.5
+    ]
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": null,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 1,
+  "equivalentes": 0,
+  "mortos": 1,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

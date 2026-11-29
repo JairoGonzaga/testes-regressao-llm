@@ -1,0 +1,12 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_r1_negativos_retornam_maximo_divisor_em_modulo_pelo_resto_python[12--18-6]",
+   "test_r1_negativos_retornam_maximo_divisor_em_modulo_pelo_resto_python[-12--18-6]"
+  ],
+  "erro": null,
+  "mutantes_retorno": 0,
+  "sobreviventes_retorno": []
+ }
+]

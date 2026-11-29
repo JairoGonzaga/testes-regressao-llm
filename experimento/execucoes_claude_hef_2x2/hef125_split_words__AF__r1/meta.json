@@ -1,0 +1,22 @@
+{
+ "run_id": "hef125_split_words__AF__r1",
+ "funcao": "hef125_split_words",
+ "condicao": "AF",
+ "repeticao": 1,
+ "piloto": false,
+ "provedor": "anthropic",
+ "modelo": "claude-haiku-5-5",
+ "temperatura": null,
+ "max_chamadas": 3,
+ "versao_prompts": "63328cdf9f",
+ "versao_regressao": null,
+ "data": "2026-11-28T23:24:46",
+ "status": "ok",
+ "chamadas": 1,
+ "tokens_entrada": 887,
+ "tokens_saida": 1391,
+ "tempo_modelo_s": 5.33,
+ "tempo_total_s": 5.33,
+ "origem": "hef125_split_words__A__r1",
+ "removidos_total": 1
+}

@@ -1,0 +1,22 @@
+{
+ "run_id": "hef067_fruit_distribution__AF__r1",
+ "funcao": "hef067_fruit_distribution",
+ "condicao": "AF",
+ "repeticao": 1,
+ "piloto": false,
+ "provedor": "anthropic",
+ "modelo": "claude-haiku-5-5",
+ "temperatura": null,
+ "max_chamadas": 3,
+ "versao_prompts": "63328cdf9f",
+ "versao_regressao": null,
+ "data": "2026-11-28T23:16:47",
+ "status": "ok",
+ "chamadas": 1,
+ "tokens_entrada": 1118,
+ "tokens_saida": 722,
+ "tempo_modelo_s": 2.98,
+ "tempo_total_s": 2.98,
+ "origem": "hef067_fruit_distribution__A__r1",
+ "removidos_total": 0
+}

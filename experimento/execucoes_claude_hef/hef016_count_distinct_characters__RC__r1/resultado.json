@@ -1,0 +1,175 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 23,
+ "n_validos": 23,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_docstring_example_xyzXYZ_returns_3": "passed",
+  "test_gerado.py::test_r1_docstring_example_jerry_returns_4": "passed",
+  "test_gerado.py::test_r1_empty_string_returns_0": "passed",
+  "test_gerado.py::test_r1_single_character_returns_1": "passed",
+  "test_gerado.py::test_r1_single_uppercase_character_returns_1": "passed",
+  "test_gerado.py::test_r1_all_same_character_returns_1": "passed",
+  "test_gerado.py::test_r1_same_letter_different_case_counts_once": "passed",
+  "test_gerado.py::test_r1_mixed_case_repetitions_counts_once": "passed",
+  "test_gerado.py::test_r1_all_distinct_lowercase_returns_length": "passed",
+  "test_gerado.py::test_r1_all_distinct_mixed_case_returns_half_length": "passed",
+  "test_gerado.py::test_r1_digits_are_counted": "passed",
+  "test_gerado.py::test_r1_symbols_are_counted": "passed",
+  "test_gerado.py::test_r1_spaces_are_counted_as_characters": "passed",
+  "test_gerado.py::test_r1_only_spaces_returns_1": "passed",
+  "test_gerado.py::test_r1_accented_characters_case_insensitive": "passed",
+  "test_gerado.py::test_r1_unicode_non_ascii_letters_distinct": "passed",
+  "test_gerado.py::test_r1_mixed_alphanumeric_and_symbols": "passed",
+  "test_gerado.py::test_r1_non_string_input_raises_attribute_error[None]": "passed",
+  "test_gerado.py::test_r1_non_string_input_raises_attribute_error[123]": "passed",
+  "test_gerado.py::test_r1_non_string_input_raises_attribute_error[3.14]": "passed",
+  "test_gerado.py::test_r1_non_string_input_raises_attribute_error[value3]": "passed",
+  "test_gerado.py::test_r1_non_string_input_raises_attribute_error[value4]": "passed",
+  "test_gerado.py::test_r1_bytes_input_raises_type_error": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_docstring_example_xyzXYZ_returns_3": [
+   {
+    "string": "xyzXYZ"
+   }
+  ],
+  "test_gerado.py::test_r1_docstring_example_jerry_returns_4": [
+   {
+    "string": "Jerry"
+   }
+  ],
+  "test_gerado.py::test_r1_empty_string_returns_0": [
+   {
+    "string": ""
+   }
+  ],
+  "test_gerado.py::test_r1_single_character_returns_1": [
+   {
+    "string": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_single_uppercase_character_returns_1": [
+   {
+    "string": "A"
+   }
+  ],
+  "test_gerado.py::test_r1_all_same_character_returns_1": [
+   {
+    "string": "aaaaaa"
+   }
+  ],
+  "test_gerado.py::test_r1_same_letter_different_case_counts_once": [
+   {
+    "string": "aA"
+   }
+  ],
+  "test_gerado.py::test_r1_mixed_case_repetitions_counts_once": [
+   {
+    "string": "aAbBcC"
+   }
+  ],
+  "test_gerado.py::test_r1_all_distinct_lowercase_returns_length": [
+   {
+    "string": "abcdef"
+   }
+  ],
+  "test_gerado.py::test_r1_all_distinct_mixed_case_returns_half_length": [
+   {
+    "string": "abcABC"
+   }
+  ],
+  "test_gerado.py::test_r1_digits_are_counted": [
+   {
+    "string": "12321"
+   }
+  ],
+  "test_gerado.py::test_r1_symbols_are_counted": [
+   {
+    "string": "!@!@"
+   }
+  ],
+  "test_gerado.py::test_r1_spaces_are_counted_as_characters": [
+   {
+    "string": "a a"
+   }
+  ],
+  "test_gerado.py::test_r1_only_spaces_returns_1": [
+   {
+    "string": "   "
+   }
+  ],
+  "test_gerado.py::test_r1_accented_characters_case_insensitive": [
+   {
+    "string": "ÁáÉé"
+   }
+  ],
+  "test_gerado.py::test_r1_unicode_non_ascii_letters_distinct": [
+   {
+    "string": "ñç"
+   }
+  ],
+  "test_gerado.py::test_r1_mixed_alphanumeric_and_symbols": [
+   {
+    "string": "Hello, World! 123"
+   }
+  ],
+  "test_gerado.py::test_r1_non_string_input_raises_attribute_error[None]": [
+   {
+    "string": null
+   }
+  ],
+  "test_gerado.py::test_r1_non_string_input_raises_attribute_error[123]": [
+   {
+    "string": 123
+   }
+  ],
+  "test_gerado.py::test_r1_non_string_input_raises_attribute_error[3.14]": [
+   {
+    "string": 3.14
+   }
+  ],
+  "test_gerado.py::test_r1_non_string_input_raises_attribute_error[value3]": [
+   {
+    "string": [
+     "a",
+     "b"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_non_string_input_raises_attribute_error[value4]": [
+   {
+    "string": [
+     "a"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_bytes_input_raises_type_error": [
+   {
+    "string": "b'aA'"
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": null,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 0,
+  "equivalentes": 0,
+  "mortos": 0,
+  "sobreviventes": []
+ },
+ "mutation_score": null
+}

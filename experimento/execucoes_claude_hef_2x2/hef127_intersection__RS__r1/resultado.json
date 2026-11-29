@@ -1,0 +1,471 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 32,
+ "n_validos": 30,
+ "falsos_alarmes": 0.0625,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_sample_adjacent_intervals_no_overlap_point_returns_no": "passed",
+  "test_gerado.py::test_r1_sample_negative_intersection_length_two_crossing_zero_returns_no": "passed",
+  "test_gerado.py::test_r1_sample_negative_coordinates_prime_length_returns_yes": "passed",
+  "test_gerado.py::test_r1_docstring_example_length_one_returns_no": "passed",
+  "test_gerado.py::test_r1_disjoint_intervals_first_left_returns_no": "passed",
+  "test_gerado.py::test_r1_disjoint_intervals_first_right_returns_no": "passed",
+  "test_gerado.py::test_r1_disjoint_intervals_with_negative_coordinates_returns_no": "passed",
+  "test_gerado.py::test_r1_touching_at_single_point_length_zero_returns_no": "passed",
+  "test_gerado.py::test_r1_touching_at_single_point_reversed_order_returns_no": "passed",
+  "test_gerado.py::test_r1_identical_single_point_intervals_returns_no": "passed",
+  "test_gerado.py::test_r1_point_interval_inside_other_interval_returns_no": "passed",
+  "test_gerado.py::test_r1_point_interval_outside_other_interval_returns_no": "passed",
+  "test_gerado.py::test_r1_length_two_is_prime_returns_yes": "passed",
+  "test_gerado.py::test_r1_length_three_prime_returns_yes": "passed",
+  "test_gerado.py::test_r1_length_five_prime_returns_yes": "passed",
+  "test_gerado.py::test_r1_length_seven_prime_returns_yes": "passed",
+  "test_gerado.py::test_r1_length_prime_with_identical_intervals_returns_yes": "passed",
+  "test_gerado.py::test_r1_length_prime_with_negative_coordinates_returns_yes": "failed",
+  "test_gerado.py::test_r1_length_prime_large_returns_yes": "passed",
+  "test_gerado.py::test_r1_length_one_not_prime_returns_no": "passed",
+  "test_gerado.py::test_r1_length_four_composite_returns_no": "passed",
+  "test_gerado.py::test_r1_length_six_composite_returns_no": "passed",
+  "test_gerado.py::test_r1_length_nine_composite_returns_no": "passed",
+  "test_gerado.py::test_r1_length_square_of_prime_returns_no": "passed",
+  "test_gerado.py::test_r1_length_composite_large_returns_no": "passed",
+  "test_gerado.py::test_r1_symmetry_prime_result_swapped_arguments": "passed",
+  "test_gerado.py::test_r1_symmetry_no_result_swapped_arguments": "passed",
+  "test_gerado.py::test_r1_length_zero_via_full_overlap_returns_no": "passed",
+  "test_gerado.py::test_r1_invalid_start_greater_than_end_first_interval_returns_no": "passed",
+  "test_gerado.py::test_r1_invalid_start_greater_than_end_second_interval_returns_no": "passed",
+  "test_gerado.py::test_r1_float_coordinates_length_prime_returns_yes": "failed",
+  "test_gerado.py::test_r1_non_integer_input_raises_type_error": "passed"
+ },
+ "mensagens_referencia": {
+  "test_gerado.py::test_r1_length_prime_with_negative_coordinates_returns_yes": "def test_r1_length_prime_with_negative_coordinates_returns_yes():\n>       assert intersection((-7, 0), (-10, -1)) == \"YES\"\nE       AssertionError: assert 'NO' == 'YES'\nE         \nE         - YES\nE         + NO\n\ntest_gerado.py:94: AssertionError",
+  "test_gerado.py::test_r1_float_coordinates_length_prime_returns_yes": "def test_r1_float_coordinates_length_prime_returns_yes():\n        # Código opera com aritmética genérica; 2.0 é primo para o is_prime?\n        # is_prime(2.0): 2.0 != 2 (int), entra no laço range(2, 2.0) -> TypeError.\n        # Por isso o comportamento com float é tratado no teste abaixo.\n>       with pytest.raises(TypeError):\n             ^^^^^^^^^^^^^^^^^^^^^^^^\nE       Failed: DID NOT RAISE TypeError\n\ntest_gerado.py:171: Failed"
+ },
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_sample_adjacent_intervals_no_overlap_point_returns_no": [
+   {
+    "interval1": [
+     1,
+     2
+    ],
+    "interval2": [
+     2,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_sample_negative_intersection_length_two_crossing_zero_returns_no": [
+   {
+    "interval1": [
+     -1,
+     1
+    ],
+    "interval2": [
+     0,
+     4
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_sample_negative_coordinates_prime_length_returns_yes": [
+   {
+    "interval1": [
+     -3,
+     -1
+    ],
+    "interval2": [
+     -5,
+     5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_docstring_example_length_one_returns_no": [
+   {
+    "interval1": [
+     1,
+     3
+    ],
+    "interval2": [
+     2,
+     4
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_disjoint_intervals_first_left_returns_no": [
+   {
+    "interval1": [
+     1,
+     2
+    ],
+    "interval2": [
+     5,
+     7
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_disjoint_intervals_first_right_returns_no": [
+   {
+    "interval1": [
+     5,
+     7
+    ],
+    "interval2": [
+     1,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_disjoint_intervals_with_negative_coordinates_returns_no": [
+   {
+    "interval1": [
+     -10,
+     -5
+    ],
+    "interval2": [
+     0,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_touching_at_single_point_length_zero_returns_no": [
+   {
+    "interval1": [
+     0,
+     5
+    ],
+    "interval2": [
+     5,
+     10
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_touching_at_single_point_reversed_order_returns_no": [
+   {
+    "interval1": [
+     5,
+     10
+    ],
+    "interval2": [
+     0,
+     5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_identical_single_point_intervals_returns_no": [
+   {
+    "interval1": [
+     4,
+     4
+    ],
+    "interval2": [
+     4,
+     4
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_point_interval_inside_other_interval_returns_no": [
+   {
+    "interval1": [
+     3,
+     3
+    ],
+    "interval2": [
+     1,
+     5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_point_interval_outside_other_interval_returns_no": [
+   {
+    "interval1": [
+     10,
+     10
+    ],
+    "interval2": [
+     1,
+     5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_length_two_is_prime_returns_yes": [
+   {
+    "interval1": [
+     0,
+     2
+    ],
+    "interval2": [
+     0,
+     5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_length_three_prime_returns_yes": [
+   {
+    "interval1": [
+     0,
+     3
+    ],
+    "interval2": [
+     0,
+     10
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_length_five_prime_returns_yes": [
+   {
+    "interval1": [
+     1,
+     6
+    ],
+    "interval2": [
+     0,
+     10
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_length_seven_prime_returns_yes": [
+   {
+    "interval1": [
+     0,
+     7
+    ],
+    "interval2": [
+     -2,
+     7
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_length_prime_with_identical_intervals_returns_yes": [
+   {
+    "interval1": [
+     0,
+     11
+    ],
+    "interval2": [
+     0,
+     11
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_length_prime_with_negative_coordinates_returns_yes": [
+   {
+    "interval1": [
+     -7,
+     0
+    ],
+    "interval2": [
+     -10,
+     -1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_length_prime_large_returns_yes": [
+   {
+    "interval1": [
+     0,
+     97
+    ],
+    "interval2": [
+     -5,
+     200
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_length_one_not_prime_returns_no": [
+   {
+    "interval1": [
+     0,
+     1
+    ],
+    "interval2": [
+     0,
+     10
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_length_four_composite_returns_no": [
+   {
+    "interval1": [
+     0,
+     4
+    ],
+    "interval2": [
+     0,
+     10
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_length_six_composite_returns_no": [
+   {
+    "interval1": [
+     0,
+     6
+    ],
+    "interval2": [
+     -1,
+     10
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_length_nine_composite_returns_no": [
+   {
+    "interval1": [
+     0,
+     9
+    ],
+    "interval2": [
+     0,
+     9
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_length_square_of_prime_returns_no": [
+   {
+    "interval1": [
+     0,
+     25
+    ],
+    "interval2": [
+     0,
+     100
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_length_composite_large_returns_no": [
+   {
+    "interval1": [
+     0,
+     100
+    ],
+    "interval2": [
+     -50,
+     200
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_symmetry_prime_result_swapped_arguments": [
+   {
+    "interval1": [
+     -3,
+     -1
+    ],
+    "interval2": [
+     -5,
+     5
+    ]
+   },
+   {
+    "interval1": [
+     -5,
+     5
+    ],
+    "interval2": [
+     -3,
+     -1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_symmetry_no_result_swapped_arguments": [
+   {
+    "interval1": [
+     1,
+     3
+    ],
+    "interval2": [
+     2,
+     4
+    ]
+   },
+   {
+    "interval1": [
+     2,
+     4
+    ],
+    "interval2": [
+     1,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_length_zero_via_full_overlap_returns_no": [
+   {
+    "interval1": [
+     2,
+     2
+    ],
+    "interval2": [
+     0,
+     10
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_invalid_start_greater_than_end_first_interval_returns_no": [
+   {
+    "interval1": [
+     5,
+     1
+    ],
+    "interval2": [
+     0,
+     10
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_invalid_start_greater_than_end_second_interval_returns_no": [
+   {
+    "interval1": [
+     0,
+     10
+    ],
+    "interval2": [
+     5,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_float_coordinates_length_prime_returns_yes": [
+   {
+    "interval1": [
+     0.0,
+     2.0
+    ],
+    "interval2": [
+     0.0,
+     5.0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_non_integer_input_raises_type_error": [
+   {
+    "interval1": [
+     0,
+     2.5
+    ],
+    "interval2": [
+     0,
+     5
+    ]
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 25,
+  "equivalentes": 11,
+  "mortos": 14,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

@@ -1,0 +1,12 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [],
+  "erro": null,
+  "mutantes_retorno": 10,
+  "sobreviventes_retorno": [
+   "m008",
+   "m014"
+  ]
+ }
+]

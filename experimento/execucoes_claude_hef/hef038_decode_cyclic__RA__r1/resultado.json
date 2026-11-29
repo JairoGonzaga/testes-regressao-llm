@@ -1,0 +1,140 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 17,
+ "n_validos": 17,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_decodifica_string_vazia": "passed",
+  "test_gerado.py::test_r1_decodifica_um_caractere": "passed",
+  "test_gerado.py::test_r1_decodifica_dois_caracteres": "passed",
+  "test_gerado.py::test_r1_decode_de_encode_retorna_original[]": "passed",
+  "test_gerado.py::test_r1_decode_de_encode_retorna_original[a]": "passed",
+  "test_gerado.py::test_r1_decode_de_encode_retorna_original[ab]": "passed",
+  "test_gerado.py::test_r1_decode_de_encode_retorna_original[abc]": "passed",
+  "test_gerado.py::test_r1_decode_de_encode_retorna_original[abcd]": "passed",
+  "test_gerado.py::test_r1_decode_de_encode_retorna_original[abcde]": "passed",
+  "test_gerado.py::test_r1_decode_de_encode_retorna_original[abcdef]": "passed",
+  "test_gerado.py::test_r1_decode_de_encode_retorna_original[abcdefg]": "passed",
+  "test_gerado.py::test_r1_decode_de_encode_retorna_original[hello world]": "passed",
+  "test_gerado.py::test_r1_decode_de_encode_retorna_original[xyz123!?]": "passed",
+  "test_gerado.py::test_r1_entrada_none_levanta_erro": "passed",
+  "test_gerado.py::test_r1_entrada_inteiro_levanta_erro": "passed",
+  "test_gerado.py::test_r1_entrada_lista_nao_levanta_erro_e_retorna_lista": "passed",
+  "test_gerado.py::test_r1_entrada_bytes_levanta_erro": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_decodifica_string_vazia": [
+   {
+    "s": ""
+   }
+  ],
+  "test_gerado.py::test_r1_decodifica_um_caractere": [
+   {
+    "s": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_decodifica_dois_caracteres": [
+   {
+    "s": "ab"
+   }
+  ],
+  "test_gerado.py::test_r1_decode_de_encode_retorna_original[]": [
+   {
+    "s": ""
+   }
+  ],
+  "test_gerado.py::test_r1_decode_de_encode_retorna_original[a]": [
+   {
+    "s": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_decode_de_encode_retorna_original[ab]": [
+   {
+    "s": "ab"
+   }
+  ],
+  "test_gerado.py::test_r1_decode_de_encode_retorna_original[abc]": [
+   {
+    "s": "bca"
+   }
+  ],
+  "test_gerado.py::test_r1_decode_de_encode_retorna_original[abcd]": [
+   {
+    "s": "bcad"
+   }
+  ],
+  "test_gerado.py::test_r1_decode_de_encode_retorna_original[abcde]": [
+   {
+    "s": "bcade"
+   }
+  ],
+  "test_gerado.py::test_r1_decode_de_encode_retorna_original[abcdef]": [
+   {
+    "s": "bcaefd"
+   }
+  ],
+  "test_gerado.py::test_r1_decode_de_encode_retorna_original[abcdefg]": [
+   {
+    "s": "bcaefdg"
+   }
+  ],
+  "test_gerado.py::test_r1_decode_de_encode_retorna_original[hello world]": [
+   {
+    "s": "elho lorwld"
+   }
+  ],
+  "test_gerado.py::test_r1_decode_de_encode_retorna_original[xyz123!?]": [
+   {
+    "s": "yzx231!?"
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_none_levanta_erro": [
+   {
+    "s": null
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_inteiro_levanta_erro": [
+   {
+    "s": 123
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_lista_nao_levanta_erro_e_retorna_lista": [
+   {
+    "s": [
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_bytes_levanta_erro": [
+   {
+    "s": "b'abc'"
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": null,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 16,
+  "equivalentes": 1,
+  "mortos": 14,
+  "sobreviventes": [
+   "m011"
+  ]
+ },
+ "mutation_score": 0.9333333333333333
+}

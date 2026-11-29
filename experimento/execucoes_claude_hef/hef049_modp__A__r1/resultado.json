@@ -1,0 +1,115 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 9,
+ "n_validos": 9,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_3_mod_5": "passed",
+  "test_gerado.py::test_r1_exemplo_grande_expoente_1101_mod_101": "passed",
+  "test_gerado.py::test_r1_exemplo_zero_expoente_mod_101": "passed",
+  "test_gerado.py::test_r1_exemplo_3_mod_11": "passed",
+  "test_gerado.py::test_r1_exemplo_100_mod_101": "passed",
+  "test_gerado.py::test_r1_resultado_sempre_menor_que_p": "passed",
+  "test_gerado.py::test_r1_expoente_1_retorna_2_quando_p_maior_que_2": "passed",
+  "test_gerado.py::test_r1_p_igual_a_2_resultado_zero": "passed",
+  "test_gerado.py::test_r1_valor_grande_de_n_consistente_com_potenciacao_modular": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_3_mod_5": [
+   {
+    "n": 3,
+    "p": 5
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_grande_expoente_1101_mod_101": [
+   {
+    "n": 1101,
+    "p": 101
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_zero_expoente_mod_101": [
+   {
+    "n": 0,
+    "p": 101
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_3_mod_11": [
+   {
+    "n": 3,
+    "p": 11
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_100_mod_101": [
+   {
+    "n": 100,
+    "p": 101
+   }
+  ],
+  "test_gerado.py::test_r1_resultado_sempre_menor_que_p": [
+   {
+    "n": 0,
+    "p": 7
+   },
+   {
+    "n": 1,
+    "p": 7
+   },
+   {
+    "n": 2,
+    "p": 7
+   },
+   {
+    "n": 3,
+    "p": 7
+   },
+   {
+    "n": 4,
+    "p": 7
+   }
+  ],
+  "test_gerado.py::test_r1_expoente_1_retorna_2_quando_p_maior_que_2": [
+   {
+    "n": 1,
+    "p": 5
+   }
+  ],
+  "test_gerado.py::test_r1_p_igual_a_2_resultado_zero": [
+   {
+    "n": 1,
+    "p": 2
+   },
+   {
+    "n": 5,
+    "p": 2
+   }
+  ],
+  "test_gerado.py::test_r1_valor_grande_de_n_consistente_com_potenciacao_modular": [
+   {
+    "n": 2000,
+    "p": 997
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 4,
+  "equivalentes": 0,
+  "mortos": 4,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

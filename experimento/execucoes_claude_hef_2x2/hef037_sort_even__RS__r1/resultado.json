@@ -1,0 +1,272 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 22,
+ "n_validos": 19,
+ "falsos_alarmes": 0.13636363636363635,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_docstring_exemplo_1": "passed",
+  "test_gerado.py::test_r1_docstring_exemplo_2": "passed",
+  "test_gerado.py::test_r1_lista_vazia": "passed",
+  "test_gerado.py::test_r1_um_elemento": "passed",
+  "test_gerado.py::test_r1_dois_elementos_ordenados": "passed",
+  "test_gerado.py::test_r1_dois_elementos_invertidos_nao_mexe_no_impar": "failed",
+  "test_gerado.py::test_r1_par_com_impares_fixos": "passed",
+  "test_gerado.py::test_r1_tamanho_impar_ultimo_elemento_par_entra_no_if_final": "passed",
+  "test_gerado.py::test_r1_tamanho_impar_ja_ordenado": "passed",
+  "test_gerado.py::test_r1_tamanho_impar_pares_descendentes": "passed",
+  "test_gerado.py::test_r1_pares_com_valores_repetidos": "failed",
+  "test_gerado.py::test_r1_valores_negativos": "passed",
+  "test_gerado.py::test_r1_valores_zero_e_negativos_nos_pares": "passed",
+  "test_gerado.py::test_r1_floats_nos_pares": "passed",
+  "test_gerado.py::test_r1_strings_nos_pares": "passed",
+  "test_gerado.py::test_r1_nao_modifica_lista_de_entrada": "passed",
+  "test_gerado.py::test_r1_retorna_nova_lista": "passed",
+  "test_gerado.py::test_r1_lista_com_mesmo_tamanho_de_pares_e_impares_grande": "passed",
+  "test_gerado.py::test_r1_tamanho_par_grande_com_ultimo_par_maior": "passed",
+  "test_gerado.py::test_r1_entrada_none_levanta_type_error": "passed",
+  "test_gerado.py::test_r1_entrada_inteiro_levanta_type_error": "passed",
+  "test_gerado.py::test_r1_tipos_misturados_nos_pares_levanta_type_error": "failed"
+ },
+ "mensagens_referencia": {
+  "test_gerado.py::test_r1_dois_elementos_invertidos_nao_mexe_no_impar": "def test_r1_dois_elementos_invertidos_nao_mexe_no_impar():\n        # Índice ímpar (2) não deve ser alterado\n>       assert sort_even([2, 1]) == [1, 2]\nE       assert [2, 1] == [1, 2]\nE         \nE         At index 0 diff: 2 != 1\nE         Use -v to get more diff\n\ntest_gerado.py:36: AssertionError",
+  "test_gerado.py::test_r1_pares_com_valores_repetidos": "def test_r1_pares_com_valores_repetidos():\n>       assert sort_even([3, 1, 3, 1, 1, 1]) == [1, 1, 1, 1, 3, 1]\nE       assert [1, 1, 3, 1, 3, 1] == [1, 1, 1, 1, 3, 1]\nE         \nE         At index 2 diff: 3 != 1\nE         Use -v to get more diff\n\ntest_gerado.py:58: AssertionError",
+  "test_gerado.py::test_r1_tipos_misturados_nos_pares_levanta_type_error": "def test_r1_tipos_misturados_nos_pares_levanta_type_error():\n        # sort() compara elementos; inteiro vs string não é comparável\n>       with pytest.raises(TypeError):\n             ^^^^^^^^^^^^^^^^^^^^^^^^\nE       Failed: DID NOT RAISE TypeError\n\ntest_gerado.py:115: Failed"
+ },
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_docstring_exemplo_1": [
+   {
+    "l": [
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_docstring_exemplo_2": [
+   {
+    "l": [
+     5,
+     6,
+     3,
+     4
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lista_vazia": [
+   {
+    "l": []
+   }
+  ],
+  "test_gerado.py::test_r1_um_elemento": [
+   {
+    "l": [
+     7
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_dois_elementos_ordenados": [
+   {
+    "l": [
+     1,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_dois_elementos_invertidos_nao_mexe_no_impar": [
+   {
+    "l": [
+     2,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_par_com_impares_fixos": [
+   {
+    "l": [
+     4,
+     9,
+     2,
+     8
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_tamanho_impar_ultimo_elemento_par_entra_no_if_final": [
+   {
+    "l": [
+     9,
+     1,
+     5,
+     2,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_tamanho_impar_ja_ordenado": [
+   {
+    "l": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_tamanho_impar_pares_descendentes": [
+   {
+    "l": [
+     5,
+     0,
+     4,
+     0,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_pares_com_valores_repetidos": [
+   {
+    "l": [
+     3,
+     1,
+     3,
+     1,
+     1,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_valores_negativos": [
+   {
+    "l": [
+     -1,
+     -5,
+     -3,
+     -2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_valores_zero_e_negativos_nos_pares": [
+   {
+    "l": [
+     0,
+     10,
+     -4,
+     20,
+     2,
+     30
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_floats_nos_pares": [
+   {
+    "l": [
+     2.5,
+     1.0,
+     1.5,
+     3.0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_strings_nos_pares": [
+   {
+    "l": [
+     "c",
+     "x",
+     "a",
+     "y",
+     "b",
+     "z"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_nao_modifica_lista_de_entrada": [
+   {
+    "l": [
+     5,
+     6,
+     3,
+     4
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_retorna_nova_lista": [
+   {
+    "l": [
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lista_com_mesmo_tamanho_de_pares_e_impares_grande": [
+   {
+    "l": [
+     9,
+     0,
+     8,
+     1,
+     7,
+     2,
+     6,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_tamanho_par_grande_com_ultimo_par_maior": [
+   {
+    "l": [
+     10,
+     1,
+     2,
+     2,
+     3,
+     3,
+     4,
+     4,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_none_levanta_type_error": [
+   {
+    "l": null
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_inteiro_levanta_type_error": [
+   {
+    "l": 5
+   }
+  ],
+  "test_gerado.py::test_r1_tipos_misturados_nos_pares_levanta_type_error": [
+   {
+    "l": [
+     1,
+     "a",
+     2,
+     "b"
+    ]
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 5,
+  "equivalentes": 0,
+  "mortos": 5,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

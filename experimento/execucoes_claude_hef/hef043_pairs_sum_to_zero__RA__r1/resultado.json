@@ -1,0 +1,362 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 35,
+ "n_validos": 35,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_docstring_sem_par_com_zero_isolado": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_duplicata_sem_soma_zero": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_todos_positivos": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_par_existente_no_meio": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_lista_unitaria": "passed",
+  "test_gerado.py::test_r1_lista_vazia_retorna_false": "passed",
+  "test_gerado.py::test_r1_par_nas_duas_primeiras_posicoes_retorna_true": "passed",
+  "test_gerado.py::test_r1_par_com_ultimo_elemento_retorna_true": "passed",
+  "test_gerado.py::test_r1_par_primeiro_com_ultimo_retorna_true": "passed",
+  "test_gerado.py::test_r1_par_no_meio_da_lista_retorna_true": "passed",
+  "test_gerado.py::test_r1_nenhum_par_soma_zero_retorna_false": "passed",
+  "test_gerado.py::test_r1_somas_proximas_de_zero_sem_zero_exato_retorna_false": "passed",
+  "test_gerado.py::test_r1_limite_soma_exatamente_zero_retorna_true": "passed",
+  "test_gerado.py::test_r1_limite_soma_um_acima_de_zero_retorna_false": "passed",
+  "test_gerado.py::test_r1_limite_soma_um_abaixo_de_zero_retorna_false": "passed",
+  "test_gerado.py::test_r1_limite_dois_zeros_retorna_true": "passed",
+  "test_gerado.py::test_r1_limite_zero_unico_retorna_false": "passed",
+  "test_gerado.py::test_r1_limite_zero_sem_par_retorna_false": "passed",
+  "test_gerado.py::test_r1_limite_zero_com_negativo_sem_zero_retorna_false": "passed",
+  "test_gerado.py::test_r1_elemento_nao_pareia_consigo_mesmo_retorna_false": "passed",
+  "test_gerado.py::test_r1_valores_iguais_em_posicoes_distintas_retorna_true_se_soma_zero": "passed",
+  "test_gerado.py::test_r1_duplicatas_sem_soma_zero_retorna_false": "passed",
+  "test_gerado.py::test_r1_ordem_negativo_antes_do_positivo_retorna_true": "passed",
+  "test_gerado.py::test_r1_ordem_positivo_antes_do_negativo_retorna_true": "passed",
+  "test_gerado.py::test_r1_par_apenas_no_final_de_lista_longa_retorna_true": "passed",
+  "test_gerado.py::test_r1_inteiros_grandes_com_soma_zero_retorna_true": "passed",
+  "test_gerado.py::test_r1_inteiros_grandes_sem_soma_zero_retorna_false": "passed",
+  "test_gerado.py::test_r1_somente_negativos_retorna_false": "passed",
+  "test_gerado.py::test_r1_somente_positivos_retorna_false": "passed",
+  "test_gerado.py::test_r1_retorno_e_booleano_true": "passed",
+  "test_gerado.py::test_r1_retorno_e_booleano_false": "passed",
+  "test_gerado.py::test_r1_entrada_none_levanta_type_error": "passed",
+  "test_gerado.py::test_r1_entrada_inteiro_levanta_type_error": "passed",
+  "test_gerado.py::test_r1_entrada_string_sem_erro_retorna_false": "passed",
+  "test_gerado.py::test_r1_entrada_mista_int_str_levanta_type_error": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_docstring_sem_par_com_zero_isolado": [
+   {
+    "l": [
+     1,
+     3,
+     5,
+     0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_duplicata_sem_soma_zero": [
+   {
+    "l": [
+     1,
+     3,
+     -2,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_todos_positivos": [
+   {
+    "l": [
+     1,
+     2,
+     3,
+     7
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_par_existente_no_meio": [
+   {
+    "l": [
+     2,
+     4,
+     -5,
+     3,
+     5,
+     7
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_lista_unitaria": [
+   {
+    "l": [
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lista_vazia_retorna_false": [
+   {
+    "l": []
+   }
+  ],
+  "test_gerado.py::test_r1_par_nas_duas_primeiras_posicoes_retorna_true": [
+   {
+    "l": [
+     3,
+     -3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_par_com_ultimo_elemento_retorna_true": [
+   {
+    "l": [
+     1,
+     2,
+     3,
+     -3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_par_primeiro_com_ultimo_retorna_true": [
+   {
+    "l": [
+     -7,
+     1,
+     2,
+     7
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_par_no_meio_da_lista_retorna_true": [
+   {
+    "l": [
+     9,
+     4,
+     -4,
+     8
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_nenhum_par_soma_zero_retorna_false": [
+   {
+    "l": [
+     1,
+     2,
+     4,
+     8
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_somas_proximas_de_zero_sem_zero_exato_retorna_false": [
+   {
+    "l": [
+     1,
+     -2,
+     3,
+     -4
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_limite_soma_exatamente_zero_retorna_true": [
+   {
+    "l": [
+     5,
+     -5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_limite_soma_um_acima_de_zero_retorna_false": [
+   {
+    "l": [
+     5,
+     -4
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_limite_soma_um_abaixo_de_zero_retorna_false": [
+   {
+    "l": [
+     -5,
+     4
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_limite_dois_zeros_retorna_true": [
+   {
+    "l": [
+     0,
+     0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_limite_zero_unico_retorna_false": [
+   {
+    "l": [
+     0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_limite_zero_sem_par_retorna_false": [
+   {
+    "l": [
+     0,
+     1,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_limite_zero_com_negativo_sem_zero_retorna_false": [
+   {
+    "l": [
+     0,
+     -1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_elemento_nao_pareia_consigo_mesmo_retorna_false": [
+   {
+    "l": [
+     0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_valores_iguais_em_posicoes_distintas_retorna_true_se_soma_zero": [
+   {
+    "l": [
+     0,
+     0,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_duplicatas_sem_soma_zero_retorna_false": [
+   {
+    "l": [
+     2,
+     2,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_ordem_negativo_antes_do_positivo_retorna_true": [
+   {
+    "l": [
+     -3,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_ordem_positivo_antes_do_negativo_retorna_true": [
+   {
+    "l": [
+     3,
+     -3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_par_apenas_no_final_de_lista_longa_retorna_true": [
+   {
+    "l": [
+     1,
+     2,
+     4,
+     8,
+     16,
+     32,
+     -16
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_inteiros_grandes_com_soma_zero_retorna_true": [
+   {
+    "l": [
+     1000000000000,
+     -1000000000000
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_inteiros_grandes_sem_soma_zero_retorna_false": [
+   {
+    "l": [
+     1000000000000,
+     -999999999999
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_somente_negativos_retorna_false": [
+   {
+    "l": [
+     -1,
+     -2,
+     -3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_somente_positivos_retorna_false": [
+   {
+    "l": [
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_retorno_e_booleano_true": [
+   {
+    "l": [
+     1,
+     -1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_retorno_e_booleano_false": [
+   {
+    "l": [
+     1,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_none_levanta_type_error": [
+   {
+    "l": null
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_inteiro_levanta_type_error": [
+   {
+    "l": 5
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_string_sem_erro_retorna_false": [
+   {
+    "l": "ab"
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_mista_int_str_levanta_type_error": [
+   {
+    "l": [
+     1,
+     "a"
+    ]
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 7,
+  "equivalentes": 1,
+  "mortos": 6,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

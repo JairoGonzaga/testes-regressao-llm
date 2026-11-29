@@ -1,0 +1,12 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_r1_numero_grande_shift_dentro_do_intervalo",
+   "test_r1_x_float_lanca_excecao_por_tipo_str_ok_mas_slice_com_shift_float"
+  ],
+  "erro": null,
+  "mutantes_retorno": 2,
+  "sobreviventes_retorno": []
+ }
+]

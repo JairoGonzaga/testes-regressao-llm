@@ -1,0 +1,12 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_r1_tamanhos_diferentes_trunca_no_menor_primeira_menor",
+   "test_r1_string_com_mistura_binario_e_nao_binario"
+  ],
+  "erro": null,
+  "mutantes_retorno": 2,
+  "sobreviventes_retorno": []
+ }
+]

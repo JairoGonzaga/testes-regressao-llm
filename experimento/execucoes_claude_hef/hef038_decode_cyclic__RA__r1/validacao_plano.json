@@ -1,0 +1,23 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_r1_decodifica_tres_caracteres_grupo_completo",
+   "test_r1_decodifica_quatro_caracteres_grupo_completo_mais_parcial",
+   "test_r1_decodifica_cinco_caracteres",
+   "test_r1_decodifica_seis_caracteres_dois_grupos_completos",
+   "test_r1_decodifica_sete_caracteres",
+   "test_r1_decodifica_string_com_espacos_e_pontuacao",
+   "test_r1_decodifica_string_com_digitos_e_simbolos",
+   "test_r1_decodifica_unicode_acentuado",
+   "test_r1_decodifica_unicode_emoji",
+   "test_r1_decodifica_string_longa"
+  ],
+  "erro": null,
+  "mutantes_retorno": 8,
+  "sobreviventes_retorno": [
+   "m007",
+   "m011"
+  ]
+ }
+]

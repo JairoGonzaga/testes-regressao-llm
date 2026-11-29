@@ -1,0 +1,12 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_r1_espaco_e_deslocado_pela_formula",
+   "test_r1_entrada_lista_de_strings_levanta_type_error"
+  ],
+  "erro": null,
+  "mutantes_retorno": 9,
+  "sobreviventes_retorno": []
+ }
+]

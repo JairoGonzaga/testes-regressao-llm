@@ -1,0 +1,177 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 19,
+ "n_validos": 19,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_docstring_3_5_resulta_1": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_25_15_resulta_5": "passed",
+  "test_gerado.py::test_r1_laço_executa_uma_iteracao_quando_b_nao_zero": "passed",
+  "test_gerado.py::test_r1_laço_executa_multiplas_iteracoes": "passed",
+  "test_gerado.py::test_r1_b_zero_retorna_a_sem_iterar": "passed",
+  "test_gerado.py::test_r1_b_zero_com_a_zero_retorna_zero": "passed",
+  "test_gerado.py::test_r1_a_zero_b_positivo_retorna_b": "passed",
+  "test_gerado.py::test_r1_a_multiplo_de_b_retorna_b": "passed",
+  "test_gerado.py::test_r1_b_multiplo_de_a_retorna_a": "passed",
+  "test_gerado.py::test_r1_a_igual_b_retorna_o_proprio_valor": "passed",
+  "test_gerado.py::test_r1_coprimos_retornam_1": "passed",
+  "test_gerado.py::test_r1_1_com_qualquer_valor_retorna_1": "passed",
+  "test_gerado.py::test_r1_a_maior_que_b_e_b_maior_que_a_sao_simetricos": "passed",
+  "test_gerado.py::test_r1_valores_grandes": "passed",
+  "test_gerado.py::test_r1_potencias_de_dois": "passed",
+  "test_gerado.py::test_r1_resultado_pode_ser_negativo_quando_a_negativo_e_b_zero": "passed",
+  "test_gerado.py::test_r1_float_nao_e_validado_e_retorna_float": "passed",
+  "test_gerado.py::test_r1_none_levanta_type_error": "passed",
+  "test_gerado.py::test_r1_string_levanta_type_error": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_docstring_3_5_resulta_1": [
+   {
+    "a": 3,
+    "b": 5
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_25_15_resulta_5": [
+   {
+    "a": 25,
+    "b": 15
+   }
+  ],
+  "test_gerado.py::test_r1_laço_executa_uma_iteracao_quando_b_nao_zero": [
+   {
+    "a": 10,
+    "b": 4
+   }
+  ],
+  "test_gerado.py::test_r1_laço_executa_multiplas_iteracoes": [
+   {
+    "a": 48,
+    "b": 18
+   }
+  ],
+  "test_gerado.py::test_r1_b_zero_retorna_a_sem_iterar": [
+   {
+    "a": 7,
+    "b": 0
+   }
+  ],
+  "test_gerado.py::test_r1_b_zero_com_a_zero_retorna_zero": [
+   {
+    "a": 0,
+    "b": 0
+   }
+  ],
+  "test_gerado.py::test_r1_a_zero_b_positivo_retorna_b": [
+   {
+    "a": 0,
+    "b": 9
+   }
+  ],
+  "test_gerado.py::test_r1_a_multiplo_de_b_retorna_b": [
+   {
+    "a": 15,
+    "b": 5
+   }
+  ],
+  "test_gerado.py::test_r1_b_multiplo_de_a_retorna_a": [
+   {
+    "a": 5,
+    "b": 15
+   }
+  ],
+  "test_gerado.py::test_r1_a_igual_b_retorna_o_proprio_valor": [
+   {
+    "a": 12,
+    "b": 12
+   }
+  ],
+  "test_gerado.py::test_r1_coprimos_retornam_1": [
+   {
+    "a": 35,
+    "b": 64
+   }
+  ],
+  "test_gerado.py::test_r1_1_com_qualquer_valor_retorna_1": [
+   {
+    "a": 1,
+    "b": 997
+   },
+   {
+    "a": 997,
+    "b": 1
+   }
+  ],
+  "test_gerado.py::test_r1_a_maior_que_b_e_b_maior_que_a_sao_simetricos": [
+   {
+    "a": 54,
+    "b": 24
+   },
+   {
+    "a": 24,
+    "b": 54
+   }
+  ],
+  "test_gerado.py::test_r1_valores_grandes": [
+   {
+    "a": 2147483647,
+    "b": 65537
+   },
+   {
+    "a": 1000000000000000000,
+    "b": 1000000000000
+   }
+  ],
+  "test_gerado.py::test_r1_potencias_de_dois": [
+   {
+    "a": 1048576,
+    "b": 4096
+   }
+  ],
+  "test_gerado.py::test_r1_resultado_pode_ser_negativo_quando_a_negativo_e_b_zero": [
+   {
+    "a": -8,
+    "b": 0
+   }
+  ],
+  "test_gerado.py::test_r1_float_nao_e_validado_e_retorna_float": [
+   {
+    "a": 12.0,
+    "b": 8.0
+   }
+  ],
+  "test_gerado.py::test_r1_none_levanta_type_error": [
+   {
+    "a": null,
+    "b": 5
+   }
+  ],
+  "test_gerado.py::test_r1_string_levanta_type_error": [
+   {
+    "a": "12",
+    "b": 8
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 1,
+  "equivalentes": 0,
+  "mortos": 1,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

@@ -1,0 +1,358 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 30,
+ "n_validos": 30,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_docstring_retorna_false": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_retorna_true": "passed",
+  "test_gerado.py::test_r1_lista_vazia_retorna_false": "passed",
+  "test_gerado.py::test_r1_lista_com_um_elemento_retorna_false": "passed",
+  "test_gerado.py::test_r1_dois_elementos_dentro_do_threshold_retorna_true": "passed",
+  "test_gerado.py::test_r1_dois_elementos_fora_do_threshold_retorna_false": "passed",
+  "test_gerado.py::test_r1_distancia_igual_ao_threshold_retorna_false": "passed",
+  "test_gerado.py::test_r1_distancia_um_pouco_menor_que_threshold_retorna_true": "passed",
+  "test_gerado.py::test_r1_distancia_um_pouco_maior_que_threshold_retorna_false": "passed",
+  "test_gerado.py::test_r1_threshold_zero_retorna_false_mesmo_com_elementos_iguais": "passed",
+  "test_gerado.py::test_r1_threshold_zero_com_elementos_distintos_retorna_false": "passed",
+  "test_gerado.py::test_r1_threshold_negativo_retorna_false": "passed",
+  "test_gerado.py::test_r1_threshold_muito_grande_retorna_true_com_dois_elementos": "passed",
+  "test_gerado.py::test_r1_ordem_decrescente_tambem_detecta_par": "passed",
+  "test_gerado.py::test_r1_distancia_usa_valor_absoluto_com_negativos": "passed",
+  "test_gerado.py::test_r1_par_negativo_e_positivo_longe_retorna_false": "passed",
+  "test_gerado.py::test_r1_par_negativo_e_positivo_perto_de_zero_retorna_true": "passed",
+  "test_gerado.py::test_r1_par_no_inicio_da_lista_retorna_true": "passed",
+  "test_gerado.py::test_r1_par_no_fim_da_lista_retorna_true": "passed",
+  "test_gerado.py::test_r1_par_no_meio_da_lista_retorna_true": "passed",
+  "test_gerado.py::test_r1_nenhum_par_em_lista_longa_retorna_false": "passed",
+  "test_gerado.py::test_r1_valores_duplicados_retornam_true_mesmo_com_threshold_pequeno": "passed",
+  "test_gerado.py::test_r1_valor_duplicado_com_threshold_zero_retorna_false": "passed",
+  "test_gerado.py::test_r1_inteiros_sao_aceitos_como_entrada": "passed",
+  "test_gerado.py::test_r1_floats_muito_proximos_retornam_true": "passed",
+  "test_gerado.py::test_r1_retorno_e_sempre_bool": "passed",
+  "test_gerado.py::test_r1_entrada_com_string_levanta_type_error": "passed",
+  "test_gerado.py::test_r1_entrada_com_none_na_lista_levanta_type_error": "passed",
+  "test_gerado.py::test_r1_threshold_none_com_dois_elementos_levanta_type_error": "passed",
+  "test_gerado.py::test_r1_numbers_none_levanta_type_error": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_docstring_retorna_false": [
+   {
+    "numbers": [
+     1.0,
+     2.0,
+     3.0
+    ],
+    "threshold": 0.5
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_retorna_true": [
+   {
+    "numbers": [
+     1.0,
+     2.8,
+     3.0,
+     4.0,
+     5.0,
+     2.0
+    ],
+    "threshold": 0.3
+   }
+  ],
+  "test_gerado.py::test_r1_lista_vazia_retorna_false": [
+   {
+    "numbers": [],
+    "threshold": 1.0
+   }
+  ],
+  "test_gerado.py::test_r1_lista_com_um_elemento_retorna_false": [
+   {
+    "numbers": [
+     5.0
+    ],
+    "threshold": 10.0
+   }
+  ],
+  "test_gerado.py::test_r1_dois_elementos_dentro_do_threshold_retorna_true": [
+   {
+    "numbers": [
+     1.0,
+     1.4
+    ],
+    "threshold": 0.5
+   }
+  ],
+  "test_gerado.py::test_r1_dois_elementos_fora_do_threshold_retorna_false": [
+   {
+    "numbers": [
+     1.0,
+     2.0
+    ],
+    "threshold": 0.5
+   }
+  ],
+  "test_gerado.py::test_r1_distancia_igual_ao_threshold_retorna_false": [
+   {
+    "numbers": [
+     1.0,
+     2.0
+    ],
+    "threshold": 1.0
+   }
+  ],
+  "test_gerado.py::test_r1_distancia_um_pouco_menor_que_threshold_retorna_true": [
+   {
+    "numbers": [
+     1.0,
+     1.9
+    ],
+    "threshold": 1.0
+   }
+  ],
+  "test_gerado.py::test_r1_distancia_um_pouco_maior_que_threshold_retorna_false": [
+   {
+    "numbers": [
+     1.0,
+     2.1
+    ],
+    "threshold": 1.0
+   }
+  ],
+  "test_gerado.py::test_r1_threshold_zero_retorna_false_mesmo_com_elementos_iguais": [
+   {
+    "numbers": [
+     1.0,
+     1.0
+    ],
+    "threshold": 0.0
+   }
+  ],
+  "test_gerado.py::test_r1_threshold_zero_com_elementos_distintos_retorna_false": [
+   {
+    "numbers": [
+     1.0,
+     2.0,
+     3.0
+    ],
+    "threshold": 0.0
+   }
+  ],
+  "test_gerado.py::test_r1_threshold_negativo_retorna_false": [
+   {
+    "numbers": [
+     1.0,
+     1.0
+    ],
+    "threshold": -1.0
+   }
+  ],
+  "test_gerado.py::test_r1_threshold_muito_grande_retorna_true_com_dois_elementos": [
+   {
+    "numbers": [
+     0.0,
+     1000000000.0
+    ],
+    "threshold": 10000000000.0
+   }
+  ],
+  "test_gerado.py::test_r1_ordem_decrescente_tambem_detecta_par": [
+   {
+    "numbers": [
+     3.0,
+     2.8,
+     1.0
+    ],
+    "threshold": 0.3
+   }
+  ],
+  "test_gerado.py::test_r1_distancia_usa_valor_absoluto_com_negativos": [
+   {
+    "numbers": [
+     -1.0,
+     -1.2
+    ],
+    "threshold": 0.3
+   }
+  ],
+  "test_gerado.py::test_r1_par_negativo_e_positivo_longe_retorna_false": [
+   {
+    "numbers": [
+     -5.0,
+     5.0
+    ],
+    "threshold": 1.0
+   }
+  ],
+  "test_gerado.py::test_r1_par_negativo_e_positivo_perto_de_zero_retorna_true": [
+   {
+    "numbers": [
+     -0.1,
+     0.1
+    ],
+    "threshold": 0.5
+   }
+  ],
+  "test_gerado.py::test_r1_par_no_inicio_da_lista_retorna_true": [
+   {
+    "numbers": [
+     1.0,
+     1.1,
+     10.0,
+     20.0
+    ],
+    "threshold": 0.5
+   }
+  ],
+  "test_gerado.py::test_r1_par_no_fim_da_lista_retorna_true": [
+   {
+    "numbers": [
+     10.0,
+     20.0,
+     30.0,
+     30.1
+    ],
+    "threshold": 0.5
+   }
+  ],
+  "test_gerado.py::test_r1_par_no_meio_da_lista_retorna_true": [
+   {
+    "numbers": [
+     1.0,
+     10.0,
+     10.2,
+     50.0
+    ],
+    "threshold": 0.5
+   }
+  ],
+  "test_gerado.py::test_r1_nenhum_par_em_lista_longa_retorna_false": [
+   {
+    "numbers": [
+     0.0,
+     2.0,
+     4.0,
+     6.0,
+     8.0
+    ],
+    "threshold": 1.5
+   }
+  ],
+  "test_gerado.py::test_r1_valores_duplicados_retornam_true_mesmo_com_threshold_pequeno": [
+   {
+    "numbers": [
+     2.0,
+     2.0
+    ],
+    "threshold": 0.001
+   }
+  ],
+  "test_gerado.py::test_r1_valor_duplicado_com_threshold_zero_retorna_false": [
+   {
+    "numbers": [
+     2.0,
+     2.0,
+     2.0
+    ],
+    "threshold": 0.0
+   }
+  ],
+  "test_gerado.py::test_r1_inteiros_sao_aceitos_como_entrada": [
+   {
+    "numbers": [
+     1,
+     2,
+     3
+    ],
+    "threshold": 1
+   },
+   {
+    "numbers": [
+     1,
+     2,
+     3
+    ],
+    "threshold": 2
+   }
+  ],
+  "test_gerado.py::test_r1_floats_muito_proximos_retornam_true": [
+   {
+    "numbers": [
+     0.1,
+     0.100000001
+    ],
+    "threshold": 1e-06
+   }
+  ],
+  "test_gerado.py::test_r1_retorno_e_sempre_bool": [
+   {
+    "numbers": [
+     1.0,
+     2.0
+    ],
+    "threshold": 0.5
+   },
+   {
+    "numbers": [
+     1.0,
+     1.1
+    ],
+    "threshold": 0.5
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_com_string_levanta_type_error": [
+   {
+    "numbers": [
+     "a",
+     "b"
+    ],
+    "threshold": 0.5
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_com_none_na_lista_levanta_type_error": [
+   {
+    "numbers": [
+     1.0,
+     null
+    ],
+    "threshold": 0.5
+   }
+  ],
+  "test_gerado.py::test_r1_threshold_none_com_dois_elementos_levanta_type_error": [
+   {
+    "numbers": [
+     1.0,
+     2.0
+    ],
+    "threshold": null
+   }
+  ],
+  "test_gerado.py::test_r1_numbers_none_levanta_type_error": [
+   {
+    "numbers": null,
+    "threshold": 0.5
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 5,
+  "equivalentes": 1,
+  "mortos": 4,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

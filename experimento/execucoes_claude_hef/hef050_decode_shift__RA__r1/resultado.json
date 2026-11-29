@@ -1,0 +1,179 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 20,
+ "n_validos": 20,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_decodifica_palavra_simples": "passed",
+  "test_gerado.py::test_r1_decodifica_string_vazia": "passed",
+  "test_gerado.py::test_r1_decodifica_string_de_um_caractere": "passed",
+  "test_gerado.py::test_r1_roundtrip_encode_depois_decode_retorna_original": "passed",
+  "test_gerado.py::test_r1_roundtrip_decode_depois_encode_retorna_original": "passed",
+  "test_gerado.py::test_r1_limite_inferior_a_envolve_para_v": "passed",
+  "test_gerado.py::test_r1_limite_inferior_b_envolve_para_w": "passed",
+  "test_gerado.py::test_r1_limite_inferior_e_envolve_para_z": "passed",
+  "test_gerado.py::test_r1_limite_f_primeiro_sem_wrap": "passed",
+  "test_gerado.py::test_r1_limite_superior_z_sem_wrap": "passed",
+  "test_gerado.py::test_r1_alfabeto_completo_minusculo": "passed",
+  "test_gerado.py::test_r1_cada_letra_individual_mapeia_para_valor_fixo": "passed",
+  "test_gerado.py::test_r1_maiusculas_sao_deslocadas_pela_formula": "passed",
+  "test_gerado.py::test_r1_digitos_sao_deslocados_pela_formula": "passed",
+  "test_gerado.py::test_r1_mistura_letras_e_nao_letras_preserva_ordem": "passed",
+  "test_gerado.py::test_r1_caractere_unicode_nao_ascii_e_tratado_pela_formula": "passed",
+  "test_gerado.py::test_r1_nao_gera_caracteres_fora_do_intervalo_minusculo_para_letras": "passed",
+  "test_gerado.py::test_r1_entrada_none_levanta_type_error": "passed",
+  "test_gerado.py::test_r1_entrada_inteiro_levanta_type_error": "passed",
+  "test_gerado.py::test_r1_tamanho_da_saida_igual_ao_da_entrada": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_decodifica_palavra_simples": [
+   {
+    "s": "mjqqt"
+   }
+  ],
+  "test_gerado.py::test_r1_decodifica_string_vazia": [
+   {
+    "s": ""
+   }
+  ],
+  "test_gerado.py::test_r1_decodifica_string_de_um_caractere": [
+   {
+    "s": "f"
+   }
+  ],
+  "test_gerado.py::test_r1_roundtrip_encode_depois_decode_retorna_original": [
+   {
+    "s": "ymjvznhpgwtbsktc"
+   }
+  ],
+  "test_gerado.py::test_r1_roundtrip_decode_depois_encode_retorna_original": [
+   {
+    "s": "mjqqt"
+   }
+  ],
+  "test_gerado.py::test_r1_limite_inferior_a_envolve_para_v": [
+   {
+    "s": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_limite_inferior_b_envolve_para_w": [
+   {
+    "s": "b"
+   }
+  ],
+  "test_gerado.py::test_r1_limite_inferior_e_envolve_para_z": [
+   {
+    "s": "e"
+   }
+  ],
+  "test_gerado.py::test_r1_limite_f_primeiro_sem_wrap": [
+   {
+    "s": "f"
+   }
+  ],
+  "test_gerado.py::test_r1_limite_superior_z_sem_wrap": [
+   {
+    "s": "z"
+   }
+  ],
+  "test_gerado.py::test_r1_alfabeto_completo_minusculo": [
+   {
+    "s": "abcdefghijklmnopqrstuvwxyz"
+   },
+   {
+    "s": "abcdefghijklmnopqrstuvwxyz"
+   }
+  ],
+  "test_gerado.py::test_r1_cada_letra_individual_mapeia_para_valor_fixo": [
+   {
+    "s": "a"
+   },
+   {
+    "s": "b"
+   },
+   {
+    "s": "c"
+   },
+   {
+    "s": "d"
+   },
+   {
+    "s": "e"
+   }
+  ],
+  "test_gerado.py::test_r1_maiusculas_sao_deslocadas_pela_formula": [
+   {
+    "s": "A"
+   }
+  ],
+  "test_gerado.py::test_r1_digitos_sao_deslocados_pela_formula": [
+   {
+    "s": "0"
+   }
+  ],
+  "test_gerado.py::test_r1_mistura_letras_e_nao_letras_preserva_ordem": [
+   {
+    "s": "a b1Z"
+   }
+  ],
+  "test_gerado.py::test_r1_caractere_unicode_nao_ascii_e_tratado_pela_formula": [
+   {
+    "s": "é"
+   }
+  ],
+  "test_gerado.py::test_r1_nao_gera_caracteres_fora_do_intervalo_minusculo_para_letras": [
+   {
+    "s": "a"
+   },
+   {
+    "s": "b"
+   },
+   {
+    "s": "c"
+   },
+   {
+    "s": "d"
+   },
+   {
+    "s": "e"
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_none_levanta_type_error": [
+   {
+    "s": null
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_inteiro_levanta_type_error": [
+   {
+    "s": 123
+   }
+  ],
+  "test_gerado.py::test_r1_tamanho_da_saida_igual_ao_da_entrada": [
+   {
+    "s": "qwertyuiopasdfghjklzxcvbnm"
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": null,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 18,
+  "equivalentes": 9,
+  "mortos": 9,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

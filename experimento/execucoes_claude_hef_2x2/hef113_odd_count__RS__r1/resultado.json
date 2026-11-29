@@ -1,0 +1,165 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 16,
+ "n_validos": 15,
+ "falsos_alarmes": 0.0625,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_docstring_uma_string": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_duas_strings": "passed",
+  "test_gerado.py::test_r1_lista_vazia_retorna_lista_vazia": "passed",
+  "test_gerado.py::test_r1_string_vazia_conta_zero": "passed",
+  "test_gerado.py::test_r1_apenas_pares_conta_zero": "passed",
+  "test_gerado.py::test_r1_apenas_impares_conta_tamanho_da_string": "passed",
+  "test_gerado.py::test_r1_limite_digito_zero_e_par": "passed",
+  "test_gerado.py::test_r1_limite_digito_nove_e_impar": "passed",
+  "test_gerado.py::test_r1_limite_digito_um_e_impar": "passed",
+  "test_gerado.py::test_r1_mistura_pares_e_impares": "failed",
+  "test_gerado.py::test_r1_preserva_ordem_das_entradas": "passed",
+  "test_gerado.py::test_r1_retorna_lista_do_mesmo_tamanho_da_entrada": "passed",
+  "test_gerado.py::test_r1_retorno_e_do_tipo_lista": "passed",
+  "test_gerado.py::test_r1_contagem_com_dois_digitos_usa_str_do_inteiro": "passed",
+  "test_gerado.py::test_r1_entrada_invalida_nao_digito_levanta_valueerror": "passed",
+  "test_gerado.py::test_r1_entrada_invalida_nao_lista_levanta_erro": "passed"
+ },
+ "mensagens_referencia": {
+  "test_gerado.py::test_r1_mistura_pares_e_impares": "def test_r1_mistura_pares_e_impares():\n        # '2468' pares e '13' ímpares -> 2 ímpares\n>       assert odd_count(['246813']) == [\n            \"the number of odd elements 3n the str3ng 3 of the 3nput.\"\n        ]\nE       AssertionError: assert ['the number ...f the 2nput.'] == ['the number ...f the 3nput.']\nE         \nE         At index 0 diff: 'the number of odd elements 2n the str2ng 2 of the 2nput.' != 'the number of odd elements 3n the str3ng 3 of the 3nput.'\nE         Use -v to get more diff\n\ntest_gerado.py:73: AssertionError"
+ },
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_docstring_uma_string": [
+   {
+    "lst": [
+     "1234567"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_duas_strings": [
+   {
+    "lst": [
+     "3",
+     "11111111"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lista_vazia_retorna_lista_vazia": [
+   {
+    "lst": []
+   }
+  ],
+  "test_gerado.py::test_r1_string_vazia_conta_zero": [
+   {
+    "lst": [
+     ""
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_apenas_pares_conta_zero": [
+   {
+    "lst": [
+     "02468"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_apenas_impares_conta_tamanho_da_string": [
+   {
+    "lst": [
+     "13579"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_limite_digito_zero_e_par": [
+   {
+    "lst": [
+     "0"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_limite_digito_nove_e_impar": [
+   {
+    "lst": [
+     "9"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_limite_digito_um_e_impar": [
+   {
+    "lst": [
+     "1"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_mistura_pares_e_impares": [
+   {
+    "lst": [
+     "246813"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_preserva_ordem_das_entradas": [
+   {
+    "lst": [
+     "1",
+     "",
+     "22",
+     "135"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_retorna_lista_do_mesmo_tamanho_da_entrada": [
+   {
+    "lst": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_retorno_e_do_tipo_lista": [
+   {
+    "lst": [
+     "12"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_contagem_com_dois_digitos_usa_str_do_inteiro": [
+   {
+    "lst": [
+     "1111111111"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_invalida_nao_digito_levanta_valueerror": [
+   {
+    "lst": [
+     "12a4"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_invalida_nao_lista_levanta_erro": [
+   {
+    "lst": null
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 17,
+  "equivalentes": 0,
+  "mortos": 17,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

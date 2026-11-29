@@ -1,0 +1,315 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 39,
+ "n_validos": 39,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_little_com_4_consoantes": "passed",
+  "test_gerado.py::test_r1_exemplo_mary_e_lamb_com_3_consoantes": "passed",
+  "test_gerado.py::test_r1_exemplo_sem_palavras_correspondentes": "passed",
+  "test_gerado.py::test_r1_exemplo_hello_world_com_4_consoantes": "passed",
+  "test_gerado.py::test_r1_exemplo_uncle_sam_com_3_consoantes": "passed",
+  "test_gerado.py::test_r1_string_vazia_retorna_lista_vazia": "passed",
+  "test_gerado.py::test_r1_string_vazia_com_n_positivo_retorna_lista_vazia": "passed",
+  "test_gerado.py::test_r1_apenas_espacos_retorna_lista_vazia": "passed",
+  "test_gerado.py::test_r1_preserva_ordem_de_aparecimento": "passed",
+  "test_gerado.py::test_r1_palavras_repetidas_sao_todas_incluidas": "passed",
+  "test_gerado.py::test_r1_split_ignora_espacos_multiplos_e_nas_bordas": "passed",
+  "test_gerado.py::test_r1_palavra_unica_que_nao_satisfaz": "passed",
+  "test_gerado.py::test_r1_palavra_so_de_vogais_tem_zero_consoantes": "passed",
+  "test_gerado.py::test_r1_palavra_so_de_vogais_nao_casa_com_1": "passed",
+  "test_gerado.py::test_r1_vogais_maiusculas_nao_contam_como_consoantes": "passed",
+  "test_gerado.py::test_r1_mistura_maiusculas_e_minusculas_de_vogais": "passed",
+  "test_gerado.py::test_r1_consoantes_maiusculas_sao_contadas": "passed",
+  "test_gerado.py::test_r1_consoantes_mistas_maiusculas_minusculas": "passed",
+  "test_gerado.py::test_r1_palavra_com_todas_as_vogais_minusculas_e_consoantes_separadas": "passed",
+  "test_gerado.py::test_r1_todas_as_cinco_vogais_sao_excluidas_da_contagem": "passed",
+  "test_gerado.py::test_r1_letra_y_e_tratada_como_consoante": "passed",
+  "test_gerado.py::test_r1_n_zero_seleciona_palavras_so_de_vogais": "passed",
+  "test_gerado.py::test_r1_n_zero_sem_palavras_so_de_vogais_retorna_vazio": "passed",
+  "test_gerado.py::test_r1_n_maior_que_tamanho_da_palavra_nao_casa": "passed",
+  "test_gerado.py::test_r1_n_igual_ao_tamanho_da_palavra_com_todas_consoantes": "passed",
+  "test_gerado.py::test_r1_n_um_menos_que_consoantes_nao_casa": "passed",
+  "test_gerado.py::test_r1_n_um_mais_que_consoantes_nao_casa": "passed",
+  "test_gerado.py::test_r1_n_negativo_nunca_casa": "passed",
+  "test_gerado.py::test_r1_n_muito_grande_nunca_casa": "passed",
+  "test_gerado.py::test_r1_uma_unica_letra_consoante": "passed",
+  "test_gerado.py::test_r1_uma_unica_letra_vogal": "passed",
+  "test_gerado.py::test_r1_uma_unica_letra_vogal_nao_casa_com_1": "passed",
+  "test_gerado.py::test_r1_s_none_levanta_attribute_error": "passed",
+  "test_gerado.py::test_r1_s_inteiro_levanta_attribute_error": "passed",
+  "test_gerado.py::test_r1_s_lista_levanta_attribute_error": "passed",
+  "test_gerado.py::test_r1_n_nao_inteiro_nunca_casa_mas_nao_levanta": "passed",
+  "test_gerado.py::test_r1_n_none_nunca_casa_mas_nao_levanta": "passed",
+  "test_gerado.py::test_r1_n_float_equivalente_a_inteiro_casa": "passed",
+  "test_gerado.py::test_r1_n_float_nao_inteiro_nao_casa": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_little_com_4_consoantes": [
+   {
+    "s": "Mary had a little lamb",
+    "n": 4
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_mary_e_lamb_com_3_consoantes": [
+   {
+    "s": "Mary had a little lamb",
+    "n": 3
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_sem_palavras_correspondentes": [
+   {
+    "s": "simple white space",
+    "n": 2
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_hello_world_com_4_consoantes": [
+   {
+    "s": "Hello world",
+    "n": 4
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_uncle_sam_com_3_consoantes": [
+   {
+    "s": "Uncle sam",
+    "n": 3
+   }
+  ],
+  "test_gerado.py::test_r1_string_vazia_retorna_lista_vazia": [
+   {
+    "s": "",
+    "n": 0
+   }
+  ],
+  "test_gerado.py::test_r1_string_vazia_com_n_positivo_retorna_lista_vazia": [
+   {
+    "s": "",
+    "n": 3
+   }
+  ],
+  "test_gerado.py::test_r1_apenas_espacos_retorna_lista_vazia": [
+   {
+    "s": "     ",
+    "n": 1
+   }
+  ],
+  "test_gerado.py::test_r1_preserva_ordem_de_aparecimento": [
+   {
+    "s": "bcd fgh jkl",
+    "n": 3
+   }
+  ],
+  "test_gerado.py::test_r1_palavras_repetidas_sao_todas_incluidas": [
+   {
+    "s": "bcd bcd bcd",
+    "n": 3
+   }
+  ],
+  "test_gerado.py::test_r1_split_ignora_espacos_multiplos_e_nas_bordas": [
+   {
+    "s": "  bcd    fgh  ",
+    "n": 3
+   }
+  ],
+  "test_gerado.py::test_r1_palavra_unica_que_nao_satisfaz": [
+   {
+    "s": "strength",
+    "n": 5
+   }
+  ],
+  "test_gerado.py::test_r1_palavra_so_de_vogais_tem_zero_consoantes": [
+   {
+    "s": "aeiou",
+    "n": 0
+   }
+  ],
+  "test_gerado.py::test_r1_palavra_so_de_vogais_nao_casa_com_1": [
+   {
+    "s": "aeiou",
+    "n": 1
+   }
+  ],
+  "test_gerado.py::test_r1_vogais_maiusculas_nao_contam_como_consoantes": [
+   {
+    "s": "AEIOU",
+    "n": 0
+   }
+  ],
+  "test_gerado.py::test_r1_mistura_maiusculas_e_minusculas_de_vogais": [
+   {
+    "s": "AeIoU",
+    "n": 0
+   }
+  ],
+  "test_gerado.py::test_r1_consoantes_maiusculas_sao_contadas": [
+   {
+    "s": "BCD",
+    "n": 3
+   }
+  ],
+  "test_gerado.py::test_r1_consoantes_mistas_maiusculas_minusculas": [
+   {
+    "s": "BcD",
+    "n": 3
+   }
+  ],
+  "test_gerado.py::test_r1_palavra_com_todas_as_vogais_minusculas_e_consoantes_separadas": [
+   {
+    "s": "banana",
+    "n": 3
+   },
+   {
+    "s": "banana",
+    "n": 2
+   }
+  ],
+  "test_gerado.py::test_r1_todas_as_cinco_vogais_sao_excluidas_da_contagem": [
+   {
+    "s": "education",
+    "n": 4
+   }
+  ],
+  "test_gerado.py::test_r1_letra_y_e_tratada_como_consoante": [
+   {
+    "s": "rhythm",
+    "n": 6
+   },
+   {
+    "s": "rhythm",
+    "n": 5
+   }
+  ],
+  "test_gerado.py::test_r1_n_zero_seleciona_palavras_so_de_vogais": [
+   {
+    "s": "aa ee bc",
+    "n": 0
+   }
+  ],
+  "test_gerado.py::test_r1_n_zero_sem_palavras_so_de_vogais_retorna_vazio": [
+   {
+    "s": "bc dd",
+    "n": 0
+   }
+  ],
+  "test_gerado.py::test_r1_n_maior_que_tamanho_da_palavra_nao_casa": [
+   {
+    "s": "bcd",
+    "n": 4
+   }
+  ],
+  "test_gerado.py::test_r1_n_igual_ao_tamanho_da_palavra_com_todas_consoantes": [
+   {
+    "s": "bcd",
+    "n": 3
+   }
+  ],
+  "test_gerado.py::test_r1_n_um_menos_que_consoantes_nao_casa": [
+   {
+    "s": "bcd",
+    "n": 2
+   }
+  ],
+  "test_gerado.py::test_r1_n_um_mais_que_consoantes_nao_casa": [
+   {
+    "s": "bcd",
+    "n": 4
+   }
+  ],
+  "test_gerado.py::test_r1_n_negativo_nunca_casa": [
+   {
+    "s": "bcd aeiou",
+    "n": -1
+   }
+  ],
+  "test_gerado.py::test_r1_n_muito_grande_nunca_casa": [
+   {
+    "s": "bcd aeiou",
+    "n": 1000000
+   }
+  ],
+  "test_gerado.py::test_r1_uma_unica_letra_consoante": [
+   {
+    "s": "b",
+    "n": 1
+   }
+  ],
+  "test_gerado.py::test_r1_uma_unica_letra_vogal": [
+   {
+    "s": "a",
+    "n": 0
+   }
+  ],
+  "test_gerado.py::test_r1_uma_unica_letra_vogal_nao_casa_com_1": [
+   {
+    "s": "a",
+    "n": 1
+   }
+  ],
+  "test_gerado.py::test_r1_s_none_levanta_attribute_error": [
+   {
+    "s": null,
+    "n": 1
+   }
+  ],
+  "test_gerado.py::test_r1_s_inteiro_levanta_attribute_error": [
+   {
+    "s": 123,
+    "n": 1
+   }
+  ],
+  "test_gerado.py::test_r1_s_lista_levanta_attribute_error": [
+   {
+    "s": [
+     "bcd"
+    ],
+    "n": 3
+   }
+  ],
+  "test_gerado.py::test_r1_n_nao_inteiro_nunca_casa_mas_nao_levanta": [
+   {
+    "s": "bcd",
+    "n": "3"
+   }
+  ],
+  "test_gerado.py::test_r1_n_none_nunca_casa_mas_nao_levanta": [
+   {
+    "s": "bcd",
+    "n": null
+   }
+  ],
+  "test_gerado.py::test_r1_n_float_equivalente_a_inteiro_casa": [
+   {
+    "s": "bcd",
+    "n": 3.0
+   }
+  ],
+  "test_gerado.py::test_r1_n_float_nao_inteiro_nao_casa": [
+   {
+    "s": "bcd",
+    "n": 3.5
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 11,
+  "equivalentes": 0,
+  "mortos": 11,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

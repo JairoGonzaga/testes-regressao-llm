@@ -1,0 +1,116 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 11,
+ "n_validos": 11,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_zero_cars_gives_zero_collisions": "passed",
+  "test_gerado.py::test_r1_one_car_each_way_gives_one_collision": "passed",
+  "test_gerado.py::test_r1_two_cars_each_way_gives_four_collisions": "passed",
+  "test_gerado.py::test_r1_three_cars_each_way_gives_nine_collisions": "passed",
+  "test_gerado.py::test_r1_ten_cars_each_way_gives_hundred_collisions": "passed",
+  "test_gerado.py::test_r1_large_n_matches_square": "passed",
+  "test_gerado.py::test_r1_result_is_integer_type": "passed",
+  "test_gerado.py::test_r1_is_quadratic_growth_between_consecutive_values": "passed",
+  "test_gerado.py::test_r1_boundary_just_above_zero": "passed",
+  "test_gerado.py::test_r1_negative_input_returns_square_of_negative": "passed",
+  "test_gerado.py::test_r1_negative_zero_boundary": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_zero_cars_gives_zero_collisions": [
+   {
+    "n": 0
+   }
+  ],
+  "test_gerado.py::test_r1_one_car_each_way_gives_one_collision": [
+   {
+    "n": 1
+   }
+  ],
+  "test_gerado.py::test_r1_two_cars_each_way_gives_four_collisions": [
+   {
+    "n": 2
+   }
+  ],
+  "test_gerado.py::test_r1_three_cars_each_way_gives_nine_collisions": [
+   {
+    "n": 3
+   }
+  ],
+  "test_gerado.py::test_r1_ten_cars_each_way_gives_hundred_collisions": [
+   {
+    "n": 10
+   }
+  ],
+  "test_gerado.py::test_r1_large_n_matches_square": [
+   {
+    "n": 1000
+   }
+  ],
+  "test_gerado.py::test_r1_result_is_integer_type": [
+   {
+    "n": 5
+   }
+  ],
+  "test_gerado.py::test_r1_is_quadratic_growth_between_consecutive_values": [
+   {
+    "n": 1
+   },
+   {
+    "n": 0
+   },
+   {
+    "n": 2
+   },
+   {
+    "n": 1
+   },
+   {
+    "n": 3
+   }
+  ],
+  "test_gerado.py::test_r1_boundary_just_above_zero": [
+   {
+    "n": 1
+   },
+   {
+    "n": 0
+   }
+  ],
+  "test_gerado.py::test_r1_negative_input_returns_square_of_negative": [
+   {
+    "n": -1
+   },
+   {
+    "n": -3
+   }
+  ],
+  "test_gerado.py::test_r1_negative_zero_boundary": [
+   {
+    "n": 0
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": null,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 2,
+  "equivalentes": 0,
+  "mortos": 2,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

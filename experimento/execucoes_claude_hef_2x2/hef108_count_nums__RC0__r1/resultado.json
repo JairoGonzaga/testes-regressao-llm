@@ -1,0 +1,359 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 35,
+ "n_validos": 35,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_lista_vazia_retorna_zero": "passed",
+  "test_gerado.py::test_r1_exemplo_da_docstring_com_negativo_e_positivos": "passed",
+  "test_gerado.py::test_r1_exemplo_da_docstring_todos_positivos": "passed",
+  "test_gerado.py::test_r1_zero_isolado_nao_conta": "passed",
+  "test_gerado.py::test_r1_zeros_misturados_com_positivos": "passed",
+  "test_gerado.py::test_r1_lista_so_com_negativos_de_um_digito": "passed",
+  "test_gerado.py::test_r2_negativo_com_soma_positiva_conta": "passed",
+  "test_gerado.py::test_r2_negativo_com_soma_exatamente_zero_nao_conta": "passed",
+  "test_gerado.py::test_r2_negativo_com_soma_negativa_nao_conta": "passed",
+  "test_gerado.py::test_r2_negativo_sinal_so_no_primeiro_digito": "passed",
+  "test_gerado.py::test_r2_negativo_de_um_digito_nunca_conta": "passed",
+  "test_gerado.py::test_r2_negativo_zero_tratado_como_nao_negativo": "passed",
+  "test_gerado.py::test_r2_negativo_com_primeiro_digito_compensando_resto": "passed",
+  "test_gerado.py::test_r2_negativo_grande_cujo_primeiro_digito_domina": "passed",
+  "test_gerado.py::test_r1_positivo_de_um_digito_conta": "passed",
+  "test_gerado.py::test_r1_positivo_soma_dos_digitos_maior_que_zero_conta": "passed",
+  "test_gerado.py::test_r1_positivo_grande": "passed",
+  "test_gerado.py::test_r1_lista_mista_contagem_correta": "passed",
+  "test_gerado.py::test_r1_lista_com_um_elemento_que_nao_conta_e_outro_que_conta": "passed",
+  "test_gerado.py::test_r1_todos_os_elementos_contam": "passed",
+  "test_gerado.py::test_r1_nenhum_elemento_conta": "passed",
+  "test_gerado.py::test_r1_elementos_repetidos_sao_contados_individualmente": "passed",
+  "test_gerado.py::test_r1_ordem_dos_elementos_nao_altera_contagem": "passed",
+  "test_gerado.py::test_limite_soma_exatamente_zero_nao_conta": "passed",
+  "test_gerado.py::test_limite_soma_um_conta": "passed",
+  "test_gerado.py::test_limite_soma_menos_um_nao_conta": "passed",
+  "test_gerado.py::test_limite_n_igual_a_zero_vai_pelo_ramo_nao_negativo": "passed",
+  "test_gerado.py::test_limite_n_igual_a_menos_um_vai_pelo_ramo_negativo": "passed",
+  "test_gerado.py::test_limite_n_igual_a_um_vai_pelo_ramo_nao_negativo": "passed",
+  "test_gerado.py::test_entrada_tupla_funciona_como_iteravel": "passed",
+  "test_gerado.py::test_entrada_gerador_funciona_como_iteravel": "passed",
+  "test_gerado.py::test_entrada_nao_iteravel_levanta_type_error": "passed",
+  "test_gerado.py::test_entrada_none_levanta_type_error": "passed",
+  "test_gerado.py::test_entrada_com_float_levanta_value_error": "passed",
+  "test_gerado.py::test_entrada_com_string_levanta_type_error": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_lista_vazia_retorna_zero": [
+   {
+    "arr": []
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_da_docstring_com_negativo_e_positivos": [
+   {
+    "arr": [
+     -1,
+     11,
+     -11
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_da_docstring_todos_positivos": [
+   {
+    "arr": [
+     1,
+     1,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_zero_isolado_nao_conta": [
+   {
+    "arr": [
+     0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_zeros_misturados_com_positivos": [
+   {
+    "arr": [
+     0,
+     0,
+     5,
+     0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lista_so_com_negativos_de_um_digito": [
+   {
+    "arr": [
+     -1,
+     -2,
+     -3,
+     -9
+    ]
+   }
+  ],
+  "test_gerado.py::test_r2_negativo_com_soma_positiva_conta": [
+   {
+    "arr": [
+     -123
+    ]
+   }
+  ],
+  "test_gerado.py::test_r2_negativo_com_soma_exatamente_zero_nao_conta": [
+   {
+    "arr": [
+     -11
+    ]
+   }
+  ],
+  "test_gerado.py::test_r2_negativo_com_soma_negativa_nao_conta": [
+   {
+    "arr": [
+     -91
+    ]
+   },
+   {
+    "arr": [
+     -91
+    ]
+   }
+  ],
+  "test_gerado.py::test_r2_negativo_sinal_so_no_primeiro_digito": [
+   {
+    "arr": [
+     -100
+    ]
+   },
+   {
+    "arr": [
+     -101
+    ]
+   },
+   {
+    "arr": [
+     -102
+    ]
+   }
+  ],
+  "test_gerado.py::test_r2_negativo_de_um_digito_nunca_conta": [
+   {
+    "arr": [
+     -5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r2_negativo_zero_tratado_como_nao_negativo": [
+   {
+    "arr": [
+     0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r2_negativo_com_primeiro_digito_compensando_resto": [
+   {
+    "arr": [
+     -999
+    ]
+   }
+  ],
+  "test_gerado.py::test_r2_negativo_grande_cujo_primeiro_digito_domina": [
+   {
+    "arr": [
+     -9000
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_positivo_de_um_digito_conta": [
+   {
+    "arr": [
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_positivo_soma_dos_digitos_maior_que_zero_conta": [
+   {
+    "arr": [
+     10
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_positivo_grande": [
+   {
+    "arr": [
+     987654321
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lista_mista_contagem_correta": [
+   {
+    "arr": [
+     -123,
+     -11,
+     0,
+     7,
+     -5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lista_com_um_elemento_que_nao_conta_e_outro_que_conta": [
+   {
+    "arr": [
+     -11,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_todos_os_elementos_contam": [
+   {
+    "arr": [
+     1,
+     2,
+     3,
+     -102
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_nenhum_elemento_conta": [
+   {
+    "arr": [
+     0,
+     -5,
+     -11,
+     -91
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_elementos_repetidos_sao_contados_individualmente": [
+   {
+    "arr": [
+     7,
+     7,
+     7
+    ]
+   },
+   {
+    "arr": [
+     -102,
+     -102
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_ordem_dos_elementos_nao_altera_contagem": [
+   {
+    "arr": [
+     1,
+     -11,
+     2
+    ]
+   },
+   {
+    "arr": [
+     2,
+     1,
+     -11
+    ]
+   }
+  ],
+  "test_gerado.py::test_limite_soma_exatamente_zero_nao_conta": [
+   {
+    "arr": [
+     -11
+    ]
+   }
+  ],
+  "test_gerado.py::test_limite_soma_um_conta": [
+   {
+    "arr": [
+     -102
+    ]
+   }
+  ],
+  "test_gerado.py::test_limite_soma_menos_um_nao_conta": [
+   {
+    "arr": [
+     -100
+    ]
+   }
+  ],
+  "test_gerado.py::test_limite_n_igual_a_zero_vai_pelo_ramo_nao_negativo": [
+   {
+    "arr": [
+     0
+    ]
+   }
+  ],
+  "test_gerado.py::test_limite_n_igual_a_menos_um_vai_pelo_ramo_negativo": [
+   {
+    "arr": [
+     -1
+    ]
+   }
+  ],
+  "test_gerado.py::test_limite_n_igual_a_um_vai_pelo_ramo_nao_negativo": [
+   {
+    "arr": [
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_entrada_tupla_funciona_como_iteravel": [
+   {
+    "arr": [
+     1,
+     -11,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_entrada_gerador_funciona_como_iteravel": [
+   {
+    "arr": "<generator object test_entrada_gerador_funciona_como_iteravel.<locals>.<genexpr> at 0x000001E403C3AB50>"
+   }
+  ],
+  "test_gerado.py::test_entrada_nao_iteravel_levanta_type_error": [
+   {
+    "arr": 5
+   }
+  ],
+  "test_gerado.py::test_entrada_none_levanta_type_error": [
+   {
+    "arr": null
+   }
+  ],
+  "test_gerado.py::test_entrada_com_float_levanta_value_error": [
+   {
+    "arr": [
+     1.5
+    ]
+   }
+  ],
+  "test_gerado.py::test_entrada_com_string_levanta_type_error": [
+   {
+    "arr": [
+     "12"
+    ]
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": null,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 11,
+  "equivalentes": 4,
+  "mortos": 7,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

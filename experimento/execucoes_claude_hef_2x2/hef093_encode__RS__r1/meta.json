@@ -1,0 +1,21 @@
+{
+ "run_id": "hef093_encode__RS__r1",
+ "funcao": "hef093_encode",
+ "condicao": "RS",
+ "repeticao": 1,
+ "piloto": false,
+ "provedor": "anthropic",
+ "modelo": "claude-haiku-5-5",
+ "temperatura": null,
+ "max_chamadas": 3,
+ "versao_prompts": "63328cdf9f",
+ "versao_regressao": "96ca3dde2e",
+ "data": "2026-11-28T23:16:36",
+ "status": "ok",
+ "chamadas": 1,
+ "tokens_entrada": 1125,
+ "tokens_saida": 2700,
+ "tempo_modelo_s": 10.14,
+ "tempo_total_s": 26.95,
+ "origem": "hef093_encode__RA__r1"
+}

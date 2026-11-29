@@ -1,0 +1,20 @@
+{
+ "run_id": "hef143_words_in_sentence__A__r1",
+ "funcao": "hef143_words_in_sentence",
+ "condicao": "A",
+ "repeticao": 1,
+ "piloto": false,
+ "provedor": "anthropic",
+ "modelo": "claude-haiku-5-5",
+ "temperatura": null,
+ "max_chamadas": 3,
+ "versao_prompts": "63328cdf9f",
+ "versao_regressao": null,
+ "data": "2026-11-28T23:29:14",
+ "status": "ok",
+ "chamadas": 1,
+ "tokens_entrada": 918,
+ "tokens_saida": 1357,
+ "tempo_modelo_s": 5.35,
+ "tempo_total_s": 5.35
+}

@@ -1,0 +1,98 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 11,
+ "n_validos": 11,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_docstring_virgula_e_espaco": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_somente_virgulas_com_espaco": "passed",
+  "test_gerado.py::test_r1_separa_somente_por_espacos": "passed",
+  "test_gerado.py::test_r1_separa_somente_por_virgulas": "passed",
+  "test_gerado.py::test_r1_palavra_unica_sem_separadores": "passed",
+  "test_gerado.py::test_r1_preserva_ordem_das_palavras": "passed",
+  "test_gerado.py::test_r1_retorna_lista_de_strings": "passed",
+  "test_gerado.py::test_r1_combinacoes_de_separadores[a,b-esperado0]": "passed",
+  "test_gerado.py::test_r1_combinacoes_de_separadores[a, b-esperado1]": "passed",
+  "test_gerado.py::test_r1_combinacoes_de_separadores[a b-esperado2]": "passed",
+  "test_gerado.py::test_r1_combinacoes_de_separadores[a , b-esperado3]": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_docstring_virgula_e_espaco": [
+   {
+    "s": "Hi, my name is John"
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_somente_virgulas_com_espaco": [
+   {
+    "s": "One, two, three, four, five, six"
+   }
+  ],
+  "test_gerado.py::test_r1_separa_somente_por_espacos": [
+   {
+    "s": "alpha beta gamma"
+   }
+  ],
+  "test_gerado.py::test_r1_separa_somente_por_virgulas": [
+   {
+    "s": "alpha,beta,gamma"
+   }
+  ],
+  "test_gerado.py::test_r1_palavra_unica_sem_separadores": [
+   {
+    "s": "palavra"
+   }
+  ],
+  "test_gerado.py::test_r1_preserva_ordem_das_palavras": [
+   {
+    "s": "c, b, a"
+   }
+  ],
+  "test_gerado.py::test_r1_retorna_lista_de_strings": [
+   {
+    "s": "um, dois"
+   }
+  ],
+  "test_gerado.py::test_r1_combinacoes_de_separadores[a,b-esperado0]": [
+   {
+    "s": "a,b"
+   }
+  ],
+  "test_gerado.py::test_r1_combinacoes_de_separadores[a, b-esperado1]": [
+   {
+    "s": "a, b"
+   }
+  ],
+  "test_gerado.py::test_r1_combinacoes_de_separadores[a b-esperado2]": [
+   {
+    "s": "a b"
+   }
+  ],
+  "test_gerado.py::test_r1_combinacoes_de_separadores[a , b-esperado3]": [
+   {
+    "s": "a , b"
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 0.8333333333333334,
+ "cobertura_linhas": 0.9,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 5,
+  "equivalentes": 0,
+  "mortos": 5,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

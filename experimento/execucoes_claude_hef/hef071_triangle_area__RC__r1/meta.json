@@ -1,0 +1,23 @@
+{
+ "run_id": "hef071_triangle_area__RC__r1",
+ "funcao": "hef071_triangle_area",
+ "condicao": "RC",
+ "repeticao": 1,
+ "piloto": false,
+ "provedor": "anthropic",
+ "modelo": "claude-haiku-5-5",
+ "temperatura": null,
+ "max_chamadas": 3,
+ "versao_prompts": "63328cdf9f",
+ "versao_regressao": "96ca3dde2e",
+ "data": "2026-11-28T23:09:42",
+ "status": "ok",
+ "rodadas": 0,
+ "removidos_total": 0,
+ "aviso": "filtro: test_gerado.py:174: in <module>\n    EOF\nE   NameError: name 'EOF' is not defined",
+ "chamadas": 1,
+ "tokens_entrada": 1155,
+ "tokens_saida": 2520,
+ "tempo_modelo_s": 9.73,
+ "tempo_total_s": 12.52
+}

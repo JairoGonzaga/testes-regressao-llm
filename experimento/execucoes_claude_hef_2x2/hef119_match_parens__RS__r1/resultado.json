@@ -1,0 +1,340 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 31,
+ "n_validos": 30,
+ "falsos_alarmes": 0.03225806451612903,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_docstring_example_yes": "passed",
+  "test_gerado.py::test_r1_docstring_example_no": "passed",
+  "test_gerado.py::test_r1_both_empty_strings_is_yes": "passed",
+  "test_gerado.py::test_r1_one_empty_string_balanced_other_is_yes": "passed",
+  "test_gerado.py::test_r1_one_empty_string_unbalanced_is_no": "passed",
+  "test_gerado.py::test_r1_single_open_parens_is_no": "passed",
+  "test_gerado.py::test_r1_single_close_parens_is_no": "passed",
+  "test_gerado.py::test_r1_open_then_close_balanced_is_yes": "passed",
+  "test_gerado.py::test_r1_close_before_open_only_order_fixes_it": "passed",
+  "test_gerado.py::test_r1_val_exactly_zero_not_negative_is_not_rejected": "passed",
+  "test_gerado.py::test_r1_val_hits_minus_one_is_rejected_early": "passed",
+  "test_gerado.py::test_r1_val_minus_one_then_recovers_still_rejected": "passed",
+  "test_gerado.py::test_r1_final_val_positive_is_rejected": "passed",
+  "test_gerado.py::test_r1_final_val_one_is_rejected": "passed",
+  "test_gerado.py::test_r1_final_val_zero_is_accepted": "passed",
+  "test_gerado.py::test_r1_non_open_char_counted_as_close_when_unbalanced": "passed",
+  "test_gerado.py::test_r1_non_open_char_counted_as_close_balanced_with_open": "passed",
+  "test_gerado.py::test_r1_only_s1_order_valid": "passed",
+  "test_gerado.py::test_r1_only_s2_order_valid_when_s1_fails": "passed",
+  "test_gerado.py::test_r1_s2_rescues_when_s1_invalid": "passed",
+  "test_gerado.py::test_r1_s1_rescues_when_s2_invalid": "passed",
+  "test_gerado.py::test_r1_neither_order_valid_is_no": "failed",
+  "test_gerado.py::test_r1_longer_balanced_inputs_is_yes": "passed",
+  "test_gerado.py::test_r1_longer_unbalanced_inputs_is_no": "passed",
+  "test_gerado.py::test_r1_nested_balanced_across_boundary_is_yes": "passed",
+  "test_gerado.py::test_r1_balanced_only_via_reversed_concatenation": "passed",
+  "test_gerado.py::test_invalid_empty_list_raises_index_error": "passed",
+  "test_gerado.py::test_invalid_single_element_list_raises_index_error": "passed",
+  "test_gerado.py::test_invalid_non_string_element_raises_type_error": "passed",
+  "test_gerado.py::test_invalid_none_element_raises_type_error": "passed",
+  "test_gerado.py::test_invalid_three_elements_ignores_extra": "passed"
+ },
+ "mensagens_referencia": {
+  "test_gerado.py::test_r1_neither_order_valid_is_no": "def test_r1_neither_order_valid_is_no():\n>       assert match_parens(['))', '((']) == 'No'\nE       AssertionError: assert 'Yes' == 'No'\nE         \nE         - No\nE         + Yes\n\ntest_gerado.py:137: AssertionError"
+ },
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_docstring_example_yes": [
+   {
+    "lst": [
+     "()(",
+     ")"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_docstring_example_no": [
+   {
+    "lst": [
+     ")",
+     ")"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_both_empty_strings_is_yes": [
+   {
+    "lst": [
+     "",
+     ""
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_one_empty_string_balanced_other_is_yes": [
+   {
+    "lst": [
+     "",
+     "()"
+    ]
+   },
+   {
+    "lst": [
+     "()",
+     ""
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_one_empty_string_unbalanced_is_no": [
+   {
+    "lst": [
+     "",
+     "("
+    ]
+   },
+   {
+    "lst": [
+     ")",
+     ""
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_single_open_parens_is_no": [
+   {
+    "lst": [
+     "(",
+     "("
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_single_close_parens_is_no": [
+   {
+    "lst": [
+     ")",
+     ")"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_open_then_close_balanced_is_yes": [
+   {
+    "lst": [
+     "(",
+     ")"
+    ]
+   },
+   {
+    "lst": [
+     ")",
+     "("
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_close_before_open_only_order_fixes_it": [
+   {
+    "lst": [
+     ")",
+     "("
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_val_exactly_zero_not_negative_is_not_rejected": [
+   {
+    "lst": [
+     "()",
+     ""
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_val_hits_minus_one_is_rejected_early": [
+   {
+    "lst": [
+     ")",
+     ""
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_val_minus_one_then_recovers_still_rejected": [
+   {
+    "lst": [
+     ")(",
+     ")"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_final_val_positive_is_rejected": [
+   {
+    "lst": [
+     "((",
+     ""
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_final_val_one_is_rejected": [
+   {
+    "lst": [
+     "(",
+     "()"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_final_val_zero_is_accepted": [
+   {
+    "lst": [
+     "((",
+     "))"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_non_open_char_counted_as_close_when_unbalanced": [
+   {
+    "lst": [
+     "x",
+     ""
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_non_open_char_counted_as_close_balanced_with_open": [
+   {
+    "lst": [
+     "(x",
+     ""
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_only_s1_order_valid": [
+   {
+    "lst": [
+     "()",
+     ")"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_only_s2_order_valid_when_s1_fails": [
+   {
+    "lst": [
+     "(",
+     "()"
+    ]
+   },
+   {
+    "lst": [
+     ")(",
+     "()"
+    ]
+   },
+   {
+    "lst": [
+     "()(",
+     ")"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_s2_rescues_when_s1_invalid": [
+   {
+    "lst": [
+     ")",
+     "("
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_s1_rescues_when_s2_invalid": [
+   {
+    "lst": [
+     "(",
+     ")"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_neither_order_valid_is_no": [
+   {
+    "lst": [
+     "))",
+     "(("
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_longer_balanced_inputs_is_yes": [
+   {
+    "lst": [
+     "(())",
+     "()()"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_longer_unbalanced_inputs_is_no": [
+   {
+    "lst": [
+     "(())(",
+     "()()("
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_nested_balanced_across_boundary_is_yes": [
+   {
+    "lst": [
+     "((",
+     "))"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_balanced_only_via_reversed_concatenation": [
+   {
+    "lst": [
+     ")",
+     "()("
+    ]
+   }
+  ],
+  "test_gerado.py::test_invalid_empty_list_raises_index_error": [
+   {
+    "lst": []
+   }
+  ],
+  "test_gerado.py::test_invalid_single_element_list_raises_index_error": [
+   {
+    "lst": [
+     "()"
+    ]
+   }
+  ],
+  "test_gerado.py::test_invalid_non_string_element_raises_type_error": [
+   {
+    "lst": [
+     "()",
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_invalid_none_element_raises_type_error": [
+   {
+    "lst": [
+     null,
+     "()"
+    ]
+   }
+  ],
+  "test_gerado.py::test_invalid_three_elements_ignores_extra": [
+   {
+    "lst": [
+     "()",
+     ")",
+     "("
+    ]
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 23,
+  "equivalentes": 0,
+  "mortos": 23,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

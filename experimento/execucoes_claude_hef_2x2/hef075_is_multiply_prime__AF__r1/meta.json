@@ -1,0 +1,23 @@
+{
+ "run_id": "hef075_is_multiply_prime__AF__r1",
+ "funcao": "hef075_is_multiply_prime",
+ "condicao": "AF",
+ "repeticao": 1,
+ "piloto": false,
+ "provedor": "anthropic",
+ "modelo": "claude-haiku-5-5",
+ "temperatura": null,
+ "max_chamadas": 3,
+ "versao_prompts": "63328cdf9f",
+ "versao_regressao": null,
+ "data": "2026-11-28T23:09:47",
+ "status": "ok",
+ "chamadas": 1,
+ "tokens_entrada": 725,
+ "tokens_saida": 1368,
+ "tempo_modelo_s": 5.43,
+ "tempo_total_s": 5.43,
+ "origem": "hef075_is_multiply_prime__A__r1",
+ "removidos_total": 0,
+ "aviso": "filtro: SyntaxError: invalid syntax (t.py, line 93)"
+}

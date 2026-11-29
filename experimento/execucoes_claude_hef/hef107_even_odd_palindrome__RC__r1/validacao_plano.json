@@ -1,0 +1,20 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_r1_limite_superior_n_1000",
+   "test_r1_n_999_ultimo_de_tres_digitos",
+   "test_r1_n_100_fronteira_tres_digitos",
+   "test_r1_n_101_primeiro_palindromo_tres_digitos",
+   "test_r1_n_200_intervalo_centenas",
+   "test_r1_n_1000_pares_e_impares_totais",
+   "test_r1_ramo_impar_nao_palindromo_nao_conta",
+   "test_r1_ramo_impar_nao_palindromo_isolado_em_13",
+   "test_r1_ramo_impar_palindromo_tres_digitos",
+   "test_r1_ramo_par_palindromo_tres_digitos"
+  ],
+  "erro": null,
+  "mutantes_retorno": 10,
+  "sobreviventes_retorno": []
+ }
+]

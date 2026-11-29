@@ -1,0 +1,92 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 10,
+ "n_validos": 10,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_n1_retorna_1": "passed",
+  "test_gerado.py::test_r1_n2_retorna_19": "passed",
+  "test_gerado.py::test_r1_n3_formula_geral": "passed",
+  "test_gerado.py::test_r1_n4_formula_geral": "passed",
+  "test_gerado.py::test_r1_n5_formula_geral": "passed",
+  "test_gerado.py::test_r1_formula_fechada_para_n_maior_que_1[2]": "passed",
+  "test_gerado.py::test_r1_formula_fechada_para_n_maior_que_1[3]": "passed",
+  "test_gerado.py::test_r1_formula_fechada_para_n_maior_que_1[4]": "passed",
+  "test_gerado.py::test_r1_formula_fechada_para_n_maior_que_1[5]": "passed",
+  "test_gerado.py::test_r1_formula_fechada_para_n_maior_que_1[6]": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_n1_retorna_1": [
+   {
+    "n": 1
+   }
+  ],
+  "test_gerado.py::test_r1_n2_retorna_19": [
+   {
+    "n": 2
+   }
+  ],
+  "test_gerado.py::test_r1_n3_formula_geral": [
+   {
+    "n": 3
+   }
+  ],
+  "test_gerado.py::test_r1_n4_formula_geral": [
+   {
+    "n": 4
+   }
+  ],
+  "test_gerado.py::test_r1_n5_formula_geral": [
+   {
+    "n": 5
+   }
+  ],
+  "test_gerado.py::test_r1_formula_fechada_para_n_maior_que_1[2]": [
+   {
+    "n": 2
+   }
+  ],
+  "test_gerado.py::test_r1_formula_fechada_para_n_maior_que_1[3]": [
+   {
+    "n": 3
+   }
+  ],
+  "test_gerado.py::test_r1_formula_fechada_para_n_maior_que_1[4]": [
+   {
+    "n": 4
+   }
+  ],
+  "test_gerado.py::test_r1_formula_fechada_para_n_maior_que_1[5]": [
+   {
+    "n": 5
+   }
+  ],
+  "test_gerado.py::test_r1_formula_fechada_para_n_maior_que_1[6]": [
+   {
+    "n": 6
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 9,
+  "equivalentes": 0,
+  "mortos": 9,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

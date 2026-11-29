@@ -1,0 +1,232 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 25,
+ "n_validos": 25,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_soma_direta_true": "passed",
+  "test_gerado.py::test_r1_exemplo_sem_relacao_false": "passed",
+  "test_gerado.py::test_r1_exemplo_com_negativo_true": "passed",
+  "test_gerado.py::test_r1_exemplo_com_nao_inteiro_false": "passed",
+  "test_gerado.py::test_r1_soma_no_primeiro_argumento_true": "passed",
+  "test_gerado.py::test_r1_soma_no_segundo_argumento_true": "passed",
+  "test_gerado.py::test_r1_soma_no_terceiro_argumento_true": "passed",
+  "test_gerado.py::test_r1_nenhuma_relacao_false": "passed",
+  "test_gerado.py::test_r1_todos_iguais_false": "passed",
+  "test_gerado.py::test_r1_zeros_true": "passed",
+  "test_gerado.py::test_r1_zero_como_soma_de_inteiros_opostos_true": "passed",
+  "test_gerado.py::test_r1_negativos_true": "passed",
+  "test_gerado.py::test_r1_inteiros_grandes_true": "passed",
+  "test_gerado.py::test_r1_inteiros_grandes_false": "passed",
+  "test_gerado.py::test_r1_float_que_satisfaz_soma_mas_nao_e_inteiro_false": "passed",
+  "test_gerado.py::test_r1_float_no_primeiro_argumento_false": "passed",
+  "test_gerado.py::test_r1_float_no_segundo_argumento_false": "passed",
+  "test_gerado.py::test_r1_float_no_terceiro_argumento_false": "passed",
+  "test_gerado.py::test_r1_uma_entrada_nao_inteira_com_relacao_valida_false": "passed",
+  "test_gerado.py::test_r1_qualquer_nao_inteiro_resulta_false[args0]": "passed",
+  "test_gerado.py::test_r1_qualquer_nao_inteiro_resulta_false[args1]": "passed",
+  "test_gerado.py::test_r1_qualquer_nao_inteiro_resulta_false[args2]": "passed",
+  "test_gerado.py::test_r1_qualquer_nao_inteiro_resulta_false[args3]": "passed",
+  "test_gerado.py::test_r1_retorno_e_booleano_quando_verdadeiro": "passed",
+  "test_gerado.py::test_r1_retorno_e_booleano_quando_falso": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_soma_direta_true": [
+   {
+    "x": 5,
+    "y": 2,
+    "z": 7
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_sem_relacao_false": [
+   {
+    "x": 3,
+    "y": 2,
+    "z": 2
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_com_negativo_true": [
+   {
+    "x": 3,
+    "y": -2,
+    "z": 1
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_com_nao_inteiro_false": [
+   {
+    "x": 3.6,
+    "y": -2.2,
+    "z": 2
+   }
+  ],
+  "test_gerado.py::test_r1_soma_no_primeiro_argumento_true": [
+   {
+    "x": 7,
+    "y": 2,
+    "z": 5
+   }
+  ],
+  "test_gerado.py::test_r1_soma_no_segundo_argumento_true": [
+   {
+    "x": 2,
+    "y": 7,
+    "z": 5
+   }
+  ],
+  "test_gerado.py::test_r1_soma_no_terceiro_argumento_true": [
+   {
+    "x": 2,
+    "y": 5,
+    "z": 7
+   }
+  ],
+  "test_gerado.py::test_r1_nenhuma_relacao_false": [
+   {
+    "x": 1,
+    "y": 2,
+    "z": 4
+   }
+  ],
+  "test_gerado.py::test_r1_todos_iguais_false": [
+   {
+    "x": 2,
+    "y": 2,
+    "z": 2
+   }
+  ],
+  "test_gerado.py::test_r1_zeros_true": [
+   {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   }
+  ],
+  "test_gerado.py::test_r1_zero_como_soma_de_inteiros_opostos_true": [
+   {
+    "x": 0,
+    "y": 5,
+    "z": -5
+   }
+  ],
+  "test_gerado.py::test_r1_negativos_true": [
+   {
+    "x": -5,
+    "y": -2,
+    "z": -3
+   }
+  ],
+  "test_gerado.py::test_r1_inteiros_grandes_true": [
+   {
+    "x": 1000000000000,
+    "y": 999999999999,
+    "z": 1
+   }
+  ],
+  "test_gerado.py::test_r1_inteiros_grandes_false": [
+   {
+    "x": 1000000000000,
+    "y": 1000000000000,
+    "z": 1
+   }
+  ],
+  "test_gerado.py::test_r1_float_que_satisfaz_soma_mas_nao_e_inteiro_false": [
+   {
+    "x": 3.0,
+    "y": 1,
+    "z": 2
+   }
+  ],
+  "test_gerado.py::test_r1_float_no_primeiro_argumento_false": [
+   {
+    "x": 2.5,
+    "y": 1.5,
+    "z": 4
+   }
+  ],
+  "test_gerado.py::test_r1_float_no_segundo_argumento_false": [
+   {
+    "x": 1,
+    "y": 2.5,
+    "z": 3.5
+   }
+  ],
+  "test_gerado.py::test_r1_float_no_terceiro_argumento_false": [
+   {
+    "x": 1,
+    "y": 2,
+    "z": 3.0
+   }
+  ],
+  "test_gerado.py::test_r1_uma_entrada_nao_inteira_com_relacao_valida_false": [
+   {
+    "x": 1,
+    "y": 0.5,
+    "z": 0.5
+   }
+  ],
+  "test_gerado.py::test_r1_qualquer_nao_inteiro_resulta_false[args0]": [
+   {
+    "x": 1.0,
+    "y": 2,
+    "z": 3
+   }
+  ],
+  "test_gerado.py::test_r1_qualquer_nao_inteiro_resulta_false[args1]": [
+   {
+    "x": 1,
+    "y": 2.0,
+    "z": 3
+   }
+  ],
+  "test_gerado.py::test_r1_qualquer_nao_inteiro_resulta_false[args2]": [
+   {
+    "x": 1,
+    "y": 2,
+    "z": 3.0
+   }
+  ],
+  "test_gerado.py::test_r1_qualquer_nao_inteiro_resulta_false[args3]": [
+   {
+    "x": -2.2,
+    "y": 3.6,
+    "z": 1.4
+   }
+  ],
+  "test_gerado.py::test_r1_retorno_e_booleano_quando_verdadeiro": [
+   {
+    "x": 5,
+    "y": 2,
+    "z": 7
+   }
+  ],
+  "test_gerado.py::test_r1_retorno_e_booleano_quando_falso": [
+   {
+    "x": 1,
+    "y": 2,
+    "z": 4
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 11,
+  "equivalentes": 0,
+  "mortos": 11,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

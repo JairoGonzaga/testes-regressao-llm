@@ -1,0 +1,29 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_r1_n_igual_99_todos_palindromos_ate_dois_digitos",
+   "test_r1_n_igual_100_nao_muda_com_centena_nao_palindromo",
+   "test_r1_n_igual_101_primeiro_palindromo_tres_digitos",
+   "test_r1_n_igual_111_palindromo_tres_digitos_impar",
+   "test_r1_n_igual_121_palindromo_tres_digitos_impar_extra",
+   "test_r1_limite_superior_n_igual_1000",
+   "test_r1_ramo_par_palindromo_dois_digitos",
+   "test_r1_ramo_par_palindromo_tres_digitos_202",
+   "test_r1_ramo_impar_palindromo_tres_digitos_303",
+   "test_r1_is_palindrome_verdadeiro_dois_digitos_mesmo_digito",
+   "test_r1_is_palindrome_falso_tres_digitos_distintos",
+   "test_r1_is_palindrome_verdadeiro_tres_digitos_pontas_iguais",
+   "test_r2_soma_pares_impares_igual_total_palindromos_ate_1000",
+   "test_r2_fronteira_n_igual_99_antes_da_centena",
+   "test_r2_fronteira_n_igual_100_depois_da_centena",
+   "test_r2_fronteira_n_igual_999_antes_do_milhar",
+   "test_r2_fronteira_n_igual_1000_limite_superior",
+   "test_r1_parametrizado_valores_conhecidos[101-esperado9]",
+   "test_r1_parametrizado_valores_conhecidos[1000-esperado10]"
+  ],
+  "erro": null,
+  "mutantes_retorno": 10,
+  "sobreviventes_retorno": []
+ }
+]

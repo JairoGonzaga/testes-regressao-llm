@@ -1,0 +1,11 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_r1_mistura_pares_e_impares"
+  ],
+  "erro": null,
+  "mutantes_retorno": 8,
+  "sobreviventes_retorno": []
+ }
+]

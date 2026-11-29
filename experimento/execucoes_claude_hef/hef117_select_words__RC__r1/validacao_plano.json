@@ -1,0 +1,11 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_r1_palavra_unica_que_satisfaz"
+  ],
+  "erro": null,
+  "mutantes_retorno": 5,
+  "sobreviventes_retorno": []
+ }
+]

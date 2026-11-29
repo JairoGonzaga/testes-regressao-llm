@@ -1,0 +1,200 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 23,
+ "n_validos": 23,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_15_retorna_db1111db": "passed",
+  "test_gerado.py::test_r1_exemplo_32_retorna_db100000db": "passed",
+  "test_gerado.py::test_r1_retorna_string": "passed",
+  "test_gerado.py::test_r1_comeca_com_db": "passed",
+  "test_gerado.py::test_r1_termina_com_db": "passed",
+  "test_gerado.py::test_r1_contem_apenas_0_1_entre_prefixo_e_sufixo": "passed",
+  "test_gerado.py::test_r1_comprimento_total_e_tamanho_binario_mais_quatro": "passed",
+  "test_gerado.py::test_r1_zero_retorna_db0db": "passed",
+  "test_gerado.py::test_r1_um_retorna_db1db": "passed",
+  "test_gerado.py::test_r1_dois_retorna_db10db": "passed",
+  "test_gerado.py::test_r1_tres_retorna_db11db": "passed",
+  "test_gerado.py::test_r1_potencia_de_dois_menos_um_todos_uns": "passed",
+  "test_gerado.py::test_r1_potencia_de_dois_limite_inferior_de_comprimento": "passed",
+  "test_gerado.py::test_r1_fronteira_entre_comprimentos_binarios": "passed",
+  "test_gerado.py::test_r1_valor_grande": "passed",
+  "test_gerado.py::test_r1_resultado_e_determinístico": "passed",
+  "test_gerado.py::test_r1_negativo_gera_sinal_no_meio_do_formato": "passed",
+  "test_gerado.py::test_r1_negativo_um_fixa_comportamento_atual": "passed",
+  "test_gerado.py::test_r1_float_levanta_type_error": "passed",
+  "test_gerado.py::test_r1_string_levanta_type_error": "passed",
+  "test_gerado.py::test_r1_none_levanta_type_error": "passed",
+  "test_gerado.py::test_r1_bool_true_tratado_como_inteiro": "passed",
+  "test_gerado.py::test_r1_bool_false_tratado_como_inteiro": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_15_retorna_db1111db": [
+   {
+    "decimal": 15
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_32_retorna_db100000db": [
+   {
+    "decimal": 32
+   }
+  ],
+  "test_gerado.py::test_r1_retorna_string": [
+   {
+    "decimal": 5
+   }
+  ],
+  "test_gerado.py::test_r1_comeca_com_db": [
+   {
+    "decimal": 10
+   }
+  ],
+  "test_gerado.py::test_r1_termina_com_db": [
+   {
+    "decimal": 10
+   }
+  ],
+  "test_gerado.py::test_r1_contem_apenas_0_1_entre_prefixo_e_sufixo": [
+   {
+    "decimal": 202
+   }
+  ],
+  "test_gerado.py::test_r1_comprimento_total_e_tamanho_binario_mais_quatro": [
+   {
+    "decimal": 1
+   },
+   {
+    "decimal": 1
+   },
+   {
+    "decimal": 2
+   },
+   {
+    "decimal": 2
+   },
+   {
+    "decimal": 7
+   }
+  ],
+  "test_gerado.py::test_r1_zero_retorna_db0db": [
+   {
+    "decimal": 0
+   }
+  ],
+  "test_gerado.py::test_r1_um_retorna_db1db": [
+   {
+    "decimal": 1
+   }
+  ],
+  "test_gerado.py::test_r1_dois_retorna_db10db": [
+   {
+    "decimal": 2
+   }
+  ],
+  "test_gerado.py::test_r1_tres_retorna_db11db": [
+   {
+    "decimal": 3
+   }
+  ],
+  "test_gerado.py::test_r1_potencia_de_dois_menos_um_todos_uns": [
+   {
+    "decimal": 7
+   },
+   {
+    "decimal": 255
+   }
+  ],
+  "test_gerado.py::test_r1_potencia_de_dois_limite_inferior_de_comprimento": [
+   {
+    "decimal": 8
+   },
+   {
+    "decimal": 16
+   },
+   {
+    "decimal": 128
+   }
+  ],
+  "test_gerado.py::test_r1_fronteira_entre_comprimentos_binarios": [
+   {
+    "decimal": 3
+   },
+   {
+    "decimal": 4
+   }
+  ],
+  "test_gerado.py::test_r1_valor_grande": [
+   {
+    "decimal": 1024
+   },
+   {
+    "decimal": 1000
+   }
+  ],
+  "test_gerado.py::test_r1_resultado_e_determinístico": [
+   {
+    "decimal": 42
+   },
+   {
+    "decimal": 42
+   }
+  ],
+  "test_gerado.py::test_r1_negativo_gera_sinal_no_meio_do_formato": [
+   {
+    "decimal": -5
+   }
+  ],
+  "test_gerado.py::test_r1_negativo_um_fixa_comportamento_atual": [
+   {
+    "decimal": -1
+   }
+  ],
+  "test_gerado.py::test_r1_float_levanta_type_error": [
+   {
+    "decimal": 3.5
+   }
+  ],
+  "test_gerado.py::test_r1_string_levanta_type_error": [
+   {
+    "decimal": "15"
+   }
+  ],
+  "test_gerado.py::test_r1_none_levanta_type_error": [
+   {
+    "decimal": null
+   }
+  ],
+  "test_gerado.py::test_r1_bool_true_tratado_como_inteiro": [
+   {
+    "decimal": true
+   }
+  ],
+  "test_gerado.py::test_r1_bool_false_tratado_como_inteiro": [
+   {
+    "decimal": false
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": null,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 5,
+  "equivalentes": 0,
+  "mortos": 5,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

@@ -1,0 +1,20 @@
+{
+ "run_id": "hef004_mean_absolute_deviation__A__r1",
+ "funcao": "hef004_mean_absolute_deviation",
+ "condicao": "A",
+ "repeticao": 1,
+ "piloto": false,
+ "provedor": "anthropic",
+ "modelo": "claude-haiku-5-5",
+ "temperatura": null,
+ "max_chamadas": 3,
+ "versao_prompts": "63328cdf9f",
+ "versao_regressao": null,
+ "data": "2026-11-28T22:39:21",
+ "status": "ok",
+ "chamadas": 1,
+ "tokens_entrada": 848,
+ "tokens_saida": 1365,
+ "tempo_modelo_s": 5.22,
+ "tempo_total_s": 5.22
+}

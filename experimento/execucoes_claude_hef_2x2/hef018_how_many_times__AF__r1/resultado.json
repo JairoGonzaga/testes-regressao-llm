@@ -1,0 +1,88 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 8,
+ "n_validos": 8,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_empty_string_returns_zero": "passed",
+  "test_gerado.py::test_r1_overlapping_single_char_occurrences": "passed",
+  "test_gerado.py::test_r1_overlapping_two_char_occurrences": "passed",
+  "test_gerado.py::test_r1_non_overlapping_pattern_counted_once_each": "passed",
+  "test_gerado.py::test_r1_substring_not_present_returns_zero": "passed",
+  "test_gerado.py::test_r1_substring_equal_to_string_returns_one": "passed",
+  "test_gerado.py::test_r1_substring_longer_than_string_returns_zero": "passed",
+  "test_gerado.py::test_r1_overlapping_occurrences_in_mixed_string": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_empty_string_returns_zero": [
+   {
+    "string": "",
+    "substring": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_overlapping_single_char_occurrences": [
+   {
+    "string": "aaa",
+    "substring": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_overlapping_two_char_occurrences": [
+   {
+    "string": "aaaa",
+    "substring": "aa"
+   }
+  ],
+  "test_gerado.py::test_r1_non_overlapping_pattern_counted_once_each": [
+   {
+    "string": "abcabcabc",
+    "substring": "abc"
+   }
+  ],
+  "test_gerado.py::test_r1_substring_not_present_returns_zero": [
+   {
+    "string": "abcdef",
+    "substring": "xyz"
+   }
+  ],
+  "test_gerado.py::test_r1_substring_equal_to_string_returns_one": [
+   {
+    "string": "abc",
+    "substring": "abc"
+   }
+  ],
+  "test_gerado.py::test_r1_substring_longer_than_string_returns_zero": [
+   {
+    "string": "ab",
+    "substring": "abc"
+   }
+  ],
+  "test_gerado.py::test_r1_overlapping_occurrences_in_mixed_string": [
+   {
+    "string": "ababa",
+    "substring": "aba"
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 8,
+  "equivalentes": 2,
+  "mortos": 6,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

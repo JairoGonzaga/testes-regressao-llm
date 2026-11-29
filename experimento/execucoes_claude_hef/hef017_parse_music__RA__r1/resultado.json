@@ -1,0 +1,206 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 27,
+ "n_validos": 27,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_whole_note_o_lasts_four_beats": "passed",
+  "test_gerado.py::test_r1_half_note_o_pipe_lasts_two_beats": "passed",
+  "test_gerado.py::test_r1_quarter_note_dot_pipe_lasts_one_beat": "passed",
+  "test_gerado.py::test_r1_docstring_example_is_preserved": "passed",
+  "test_gerado.py::test_r1_repeated_same_symbol": "passed",
+  "test_gerado.py::test_r2_tokens_are_split_by_single_space": "passed",
+  "test_gerado.py::test_r2_multiple_consecutive_spaces_are_ignored": "passed",
+  "test_gerado.py::test_r2_leading_space_is_ignored": "passed",
+  "test_gerado.py::test_r2_trailing_space_is_ignored": "passed",
+  "test_gerado.py::test_r2_leading_and_trailing_multiple_spaces_are_ignored": "passed",
+  "test_gerado.py::test_r2_only_spaces_returns_empty_list": "passed",
+  "test_gerado.py::test_r3_empty_string_returns_empty_list": "passed",
+  "test_gerado.py::test_r3_single_space_returns_empty_list": "passed",
+  "test_gerado.py::test_r3_unknown_token_raises_key_error": "passed",
+  "test_gerado.py::test_r3_unknown_token_among_valid_raises_key_error": "passed",
+  "test_gerado.py::test_r3_token_without_space_separator_is_unknown": "passed",
+  "test_gerado.py::test_r3_token_o_pipe_without_space_is_not_split": "passed",
+  "test_gerado.py::test_r3_lowercase_variants_are_case_sensitive_unknown": "passed",
+  "test_gerado.py::test_r3_pipe_only_is_unknown": "passed",
+  "test_gerado.py::test_r3_dot_only_is_unknown": "passed",
+  "test_gerado.py::test_r3_tab_is_not_a_separator_and_is_unknown": "passed",
+  "test_gerado.py::test_r3_newline_is_not_a_separator_and_is_unknown": "passed",
+  "test_gerado.py::test_r4_returns_list_type": "passed",
+  "test_gerado.py::test_r4_elements_are_ints": "passed",
+  "test_gerado.py::test_r4_preserves_input_order": "passed",
+  "test_gerado.py::test_r4_length_matches_number_of_tokens": "passed",
+  "test_gerado.py::test_r4_each_call_returns_new_list": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_whole_note_o_lasts_four_beats": [
+   {
+    "music_string": "o"
+   }
+  ],
+  "test_gerado.py::test_r1_half_note_o_pipe_lasts_two_beats": [
+   {
+    "music_string": "o|"
+   }
+  ],
+  "test_gerado.py::test_r1_quarter_note_dot_pipe_lasts_one_beat": [
+   {
+    "music_string": ".|"
+   }
+  ],
+  "test_gerado.py::test_r1_docstring_example_is_preserved": [
+   {
+    "music_string": "o o| .| o| o| .| .| .| .| o o"
+   }
+  ],
+  "test_gerado.py::test_r1_repeated_same_symbol": [
+   {
+    "music_string": "o o o"
+   },
+   {
+    "music_string": "o| o| o|"
+   },
+   {
+    "music_string": ".| .| .|"
+   }
+  ],
+  "test_gerado.py::test_r2_tokens_are_split_by_single_space": [
+   {
+    "music_string": "o .|"
+   }
+  ],
+  "test_gerado.py::test_r2_multiple_consecutive_spaces_are_ignored": [
+   {
+    "music_string": "o    .|"
+   }
+  ],
+  "test_gerado.py::test_r2_leading_space_is_ignored": [
+   {
+    "music_string": " o .|"
+   }
+  ],
+  "test_gerado.py::test_r2_trailing_space_is_ignored": [
+   {
+    "music_string": "o .| "
+   }
+  ],
+  "test_gerado.py::test_r2_leading_and_trailing_multiple_spaces_are_ignored": [
+   {
+    "music_string": "   o .|   "
+   }
+  ],
+  "test_gerado.py::test_r2_only_spaces_returns_empty_list": [
+   {
+    "music_string": "     "
+   }
+  ],
+  "test_gerado.py::test_r3_empty_string_returns_empty_list": [
+   {
+    "music_string": ""
+   }
+  ],
+  "test_gerado.py::test_r3_single_space_returns_empty_list": [
+   {
+    "music_string": " "
+   }
+  ],
+  "test_gerado.py::test_r3_unknown_token_raises_key_error": [
+   {
+    "music_string": "x"
+   }
+  ],
+  "test_gerado.py::test_r3_unknown_token_among_valid_raises_key_error": [
+   {
+    "music_string": "o x .|"
+   }
+  ],
+  "test_gerado.py::test_r3_token_without_space_separator_is_unknown": [
+   {
+    "music_string": "o|.|"
+   }
+  ],
+  "test_gerado.py::test_r3_token_o_pipe_without_space_is_not_split": [
+   {
+    "music_string": "o|o"
+   }
+  ],
+  "test_gerado.py::test_r3_lowercase_variants_are_case_sensitive_unknown": [
+   {
+    "music_string": "O"
+   }
+  ],
+  "test_gerado.py::test_r3_pipe_only_is_unknown": [
+   {
+    "music_string": "|"
+   }
+  ],
+  "test_gerado.py::test_r3_dot_only_is_unknown": [
+   {
+    "music_string": "."
+   }
+  ],
+  "test_gerado.py::test_r3_tab_is_not_a_separator_and_is_unknown": [
+   {
+    "music_string": "o\t.|"
+   }
+  ],
+  "test_gerado.py::test_r3_newline_is_not_a_separator_and_is_unknown": [
+   {
+    "music_string": "o\n.|"
+   }
+  ],
+  "test_gerado.py::test_r4_returns_list_type": [
+   {
+    "music_string": "o .|"
+   }
+  ],
+  "test_gerado.py::test_r4_elements_are_ints": [
+   {
+    "music_string": "o o| .|"
+   }
+  ],
+  "test_gerado.py::test_r4_preserves_input_order": [
+   {
+    "music_string": ".| o| o"
+   },
+   {
+    "music_string": "o .| o|"
+   }
+  ],
+  "test_gerado.py::test_r4_length_matches_number_of_tokens": [
+   {
+    "music_string": "o o| .| o| o| .| .| .| .| o o"
+   }
+  ],
+  "test_gerado.py::test_r4_each_call_returns_new_list": [
+   {
+    "music_string": "o"
+   },
+   {
+    "music_string": "o"
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": null,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 7,
+  "equivalentes": 0,
+  "mortos": 7,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

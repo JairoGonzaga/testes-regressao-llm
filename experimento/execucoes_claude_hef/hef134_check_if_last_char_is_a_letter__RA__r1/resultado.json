@@ -1,0 +1,224 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 32,
+ "n_validos": 32,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_apple_pie_retorna_false": "passed",
+  "test_gerado.py::test_r1_exemplo_apple_pi_e_retorna_true": "passed",
+  "test_gerado.py::test_r1_exemplo_apple_pi_e_com_espaco_final_retorna_false": "passed",
+  "test_gerado.py::test_r1_string_vazia_retorna_false": "passed",
+  "test_gerado.py::test_r1_unico_caractere_letra_minuscula_retorna_true": "passed",
+  "test_gerado.py::test_r1_unico_caractere_letra_maiuscula_retorna_true": "passed",
+  "test_gerado.py::test_r1_palavra_de_uma_letra_precedida_de_espaco_retorna_true": "passed",
+  "test_gerado.py::test_r1_ultima_palavra_com_dois_caracteres_retorna_false": "passed",
+  "test_gerado.py::test_r1_ultima_palavra_longa_terminando_em_letra_retorna_false": "passed",
+  "test_gerado.py::test_r1_palavra_longa_seguida_de_letra_isolada_retorna_true": "passed",
+  "test_gerado.py::test_r1_apenas_espaco_retorna_false": "passed",
+  "test_gerado.py::test_r1_multiplos_espacos_no_fim_retorna_false": "passed",
+  "test_gerado.py::test_r1_letra_isolada_seguida_de_espaco_retorna_false": "passed",
+  "test_gerado.py::test_r1_limite_inferior_a_minusculo_retorna_true": "passed",
+  "test_gerado.py::test_r1_limite_superior_z_minusculo_retorna_true": "passed",
+  "test_gerado.py::test_r1_limite_superior_z_maiusculo_retorna_true": "passed",
+  "test_gerado.py::test_r1_limite_inferior_A_maiusculo_retorna_true": "passed",
+  "test_gerado.py::test_r1_caractere_logo_abaixo_de_a_retorna_false": "passed",
+  "test_gerado.py::test_r1_caractere_logo_acima_de_z_retorna_false": "passed",
+  "test_gerado.py::test_r1_caractere_logo_abaixo_de_A_maiusculo_retorna_false": "passed",
+  "test_gerado.py::test_r1_caractere_logo_acima_de_Z_maiusculo_retorna_false": "passed",
+  "test_gerado.py::test_r1_digito_isolado_retorna_false": "passed",
+  "test_gerado.py::test_r1_digito_isolado_precedido_de_espaco_retorna_false": "passed",
+  "test_gerado.py::test_r1_pontuacao_isolada_retorna_false": "passed",
+  "test_gerado.py::test_r1_pontuacao_isolada_precedida_de_espaco_retorna_false": "passed",
+  "test_gerado.py::test_r1_letra_acentuada_isolada_retorna_false": "passed",
+  "test_gerado.py::test_r1_tab_nao_separa_palavras_retorna_false": "passed",
+  "test_gerado.py::test_r1_quebra_de_linha_nao_separa_palavras_retorna_false": "passed",
+  "test_gerado.py::test_r1_tab_antes_de_letra_isolada_com_espaco_retorna_true": "passed",
+  "test_gerado.py::test_r1_letra_grega_isolada_retorna_false": "passed",
+  "test_gerado.py::test_r1_kelvin_sign_maiusculo_isolado_retorna_true": "passed",
+  "test_gerado.py::test_r1_emoji_isolado_retorna_false": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_apple_pie_retorna_false": [
+   {
+    "txt": "apple pie"
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_apple_pi_e_retorna_true": [
+   {
+    "txt": "apple pi e"
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_apple_pi_e_com_espaco_final_retorna_false": [
+   {
+    "txt": "apple pi e "
+   }
+  ],
+  "test_gerado.py::test_r1_string_vazia_retorna_false": [
+   {
+    "txt": ""
+   }
+  ],
+  "test_gerado.py::test_r1_unico_caractere_letra_minuscula_retorna_true": [
+   {
+    "txt": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_unico_caractere_letra_maiuscula_retorna_true": [
+   {
+    "txt": "Z"
+   }
+  ],
+  "test_gerado.py::test_r1_palavra_de_uma_letra_precedida_de_espaco_retorna_true": [
+   {
+    "txt": "x y"
+   }
+  ],
+  "test_gerado.py::test_r1_ultima_palavra_com_dois_caracteres_retorna_false": [
+   {
+    "txt": "ab"
+   }
+  ],
+  "test_gerado.py::test_r1_ultima_palavra_longa_terminando_em_letra_retorna_false": [
+   {
+    "txt": "apple"
+   }
+  ],
+  "test_gerado.py::test_r1_palavra_longa_seguida_de_letra_isolada_retorna_true": [
+   {
+    "txt": "hello world a"
+   }
+  ],
+  "test_gerado.py::test_r1_apenas_espaco_retorna_false": [
+   {
+    "txt": " "
+   }
+  ],
+  "test_gerado.py::test_r1_multiplos_espacos_no_fim_retorna_false": [
+   {
+    "txt": "a  "
+   }
+  ],
+  "test_gerado.py::test_r1_letra_isolada_seguida_de_espaco_retorna_false": [
+   {
+    "txt": "a "
+   }
+  ],
+  "test_gerado.py::test_r1_limite_inferior_a_minusculo_retorna_true": [
+   {
+    "txt": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_limite_superior_z_minusculo_retorna_true": [
+   {
+    "txt": "z"
+   }
+  ],
+  "test_gerado.py::test_r1_limite_superior_z_maiusculo_retorna_true": [
+   {
+    "txt": "Z"
+   }
+  ],
+  "test_gerado.py::test_r1_limite_inferior_A_maiusculo_retorna_true": [
+   {
+    "txt": "A"
+   }
+  ],
+  "test_gerado.py::test_r1_caractere_logo_abaixo_de_a_retorna_false": [
+   {
+    "txt": "`"
+   }
+  ],
+  "test_gerado.py::test_r1_caractere_logo_acima_de_z_retorna_false": [
+   {
+    "txt": "{"
+   }
+  ],
+  "test_gerado.py::test_r1_caractere_logo_abaixo_de_A_maiusculo_retorna_false": [
+   {
+    "txt": "@"
+   }
+  ],
+  "test_gerado.py::test_r1_caractere_logo_acima_de_Z_maiusculo_retorna_false": [
+   {
+    "txt": "["
+   }
+  ],
+  "test_gerado.py::test_r1_digito_isolado_retorna_false": [
+   {
+    "txt": "1"
+   }
+  ],
+  "test_gerado.py::test_r1_digito_isolado_precedido_de_espaco_retorna_false": [
+   {
+    "txt": "abc 9"
+   }
+  ],
+  "test_gerado.py::test_r1_pontuacao_isolada_retorna_false": [
+   {
+    "txt": "!"
+   }
+  ],
+  "test_gerado.py::test_r1_pontuacao_isolada_precedida_de_espaco_retorna_false": [
+   {
+    "txt": "texto ?"
+   }
+  ],
+  "test_gerado.py::test_r1_letra_acentuada_isolada_retorna_false": [
+   {
+    "txt": "é"
+   }
+  ],
+  "test_gerado.py::test_r1_tab_nao_separa_palavras_retorna_false": [
+   {
+    "txt": "a\tb"
+   }
+  ],
+  "test_gerado.py::test_r1_quebra_de_linha_nao_separa_palavras_retorna_false": [
+   {
+    "txt": "a\nb"
+   }
+  ],
+  "test_gerado.py::test_r1_tab_antes_de_letra_isolada_com_espaco_retorna_true": [
+   {
+    "txt": "a\t b"
+   }
+  ],
+  "test_gerado.py::test_r1_letra_grega_isolada_retorna_false": [
+   {
+    "txt": "α"
+   }
+  ],
+  "test_gerado.py::test_r1_kelvin_sign_maiusculo_isolado_retorna_true": [
+   {
+    "txt": "K"
+   }
+  ],
+  "test_gerado.py::test_r1_emoji_isolado_retorna_false": [
+   {
+    "txt": "😀"
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": null,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 11,
+  "equivalentes": 2,
+  "mortos": 9,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

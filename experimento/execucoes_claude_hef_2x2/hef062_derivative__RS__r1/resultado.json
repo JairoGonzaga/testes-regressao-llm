@@ -1,0 +1,270 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 24,
+ "n_validos": 23,
+ "falsos_alarmes": 0.041666666666666664,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_docstring_polinomio_grau_4": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_polinomio_grau_2": "passed",
+  "test_gerado.py::test_r1_retorna_lista": "passed",
+  "test_gerado.py::test_r1_resultado_tem_um_elemento_a_menos_que_entrada": "passed",
+  "test_gerado.py::test_r1_termo_constante_e_descartado": "passed",
+  "test_gerado.py::test_r1_termo_constante_nao_afeta_resultado": "passed",
+  "test_gerado.py::test_r1_lista_vazia_retorna_lista_vazia": "passed",
+  "test_gerado.py::test_r1_lista_com_um_elemento_retorna_lista_vazia": "passed",
+  "test_gerado.py::test_r1_lista_com_um_elemento_zero_retorna_lista_vazia": "passed",
+  "test_gerado.py::test_r1_lista_com_dois_elementos_retorna_um_elemento": "passed",
+  "test_gerado.py::test_r1_lista_com_dois_elementos_zero_no_coeficiente_linear": "passed",
+  "test_gerado.py::test_r1_lista_com_tres_elementos": "passed",
+  "test_gerado.py::test_r1_todos_coeficientes_zero": "passed",
+  "test_gerado.py::test_r1_coeficientes_zero_intercalados": "passed",
+  "test_gerado.py::test_r1_coeficientes_negativos": "passed",
+  "test_gerado.py::test_r1_coeficientes_mistos_positivos_negativos": "passed",
+  "test_gerado.py::test_r1_coeficientes_grandes": "passed",
+  "test_gerado.py::test_r1_coeficientes_float": "passed",
+  "test_gerado.py::test_r1_coeficiente_float_com_expoente_zero_mantem_tipo_int_do_indice": "passed",
+  "test_gerado.py::test_r1_entrada_nao_lista_tupla_funciona_como_sequencia": "passed",
+  "test_gerado.py::test_r1_entrada_com_string_gera_erro_de_tipo": "failed",
+  "test_gerado.py::test_r1_entrada_com_none_gera_erro_de_tipo": "passed",
+  "test_gerado.py::test_r1_entrada_none_gera_erro_de_tipo": "passed",
+  "test_gerado.py::test_r1_entrada_inteiro_gera_erro_de_tipo": "passed"
+ },
+ "mensagens_referencia": {
+  "test_gerado.py::test_r1_entrada_com_string_gera_erro_de_tipo": "def test_r1_entrada_com_string_gera_erro_de_tipo():\n>       with pytest.raises(TypeError):\n             ^^^^^^^^^^^^^^^^^^^^^^^^\nE       Failed: DID NOT RAISE TypeError\n\ntest_gerado.py:102: Failed"
+ },
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_docstring_polinomio_grau_4": [
+   {
+    "xs": [
+     3,
+     1,
+     2,
+     4,
+     5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_polinomio_grau_2": [
+   {
+    "xs": [
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_retorna_lista": [
+   {
+    "xs": [
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_resultado_tem_um_elemento_a_menos_que_entrada": [
+   {
+    "xs": [
+     5,
+     4,
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_termo_constante_e_descartado": [
+   {
+    "xs": [
+     7,
+     3,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_termo_constante_nao_afeta_resultado": [
+   {
+    "xs": [
+     0,
+     3,
+     2
+    ]
+   },
+   {
+    "xs": [
+     9,
+     3,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lista_vazia_retorna_lista_vazia": [
+   {
+    "xs": []
+   }
+  ],
+  "test_gerado.py::test_r1_lista_com_um_elemento_retorna_lista_vazia": [
+   {
+    "xs": [
+     5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lista_com_um_elemento_zero_retorna_lista_vazia": [
+   {
+    "xs": [
+     0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lista_com_dois_elementos_retorna_um_elemento": [
+   {
+    "xs": [
+     4,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lista_com_dois_elementos_zero_no_coeficiente_linear": [
+   {
+    "xs": [
+     4,
+     0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lista_com_tres_elementos": [
+   {
+    "xs": [
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_todos_coeficientes_zero": [
+   {
+    "xs": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_coeficientes_zero_intercalados": [
+   {
+    "xs": [
+     1,
+     0,
+     2,
+     0,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_coeficientes_negativos": [
+   {
+    "xs": [
+     -1,
+     -2,
+     -3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_coeficientes_mistos_positivos_negativos": [
+   {
+    "xs": [
+     2,
+     -3,
+     4,
+     -5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_coeficientes_grandes": [
+   {
+    "xs": [
+     0,
+     1000000,
+     1000000
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_coeficientes_float": [
+   {
+    "xs": [
+     0.5,
+     1.5,
+     2.5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_coeficiente_float_com_expoente_zero_mantem_tipo_int_do_indice": [
+   {
+    "xs": [
+     1.0,
+     2.0,
+     3.0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_nao_lista_tupla_funciona_como_sequencia": [
+   {
+    "xs": [
+     3,
+     1,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_com_string_gera_erro_de_tipo": [
+   {
+    "xs": [
+     "a",
+     "b"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_com_none_gera_erro_de_tipo": [
+   {
+    "xs": [
+     1,
+     null,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_none_gera_erro_de_tipo": [
+   {
+    "xs": null
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_inteiro_gera_erro_de_tipo": [
+   {
+    "xs": 5
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": null,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 2,
+  "equivalentes": 0,
+  "mortos": 2,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

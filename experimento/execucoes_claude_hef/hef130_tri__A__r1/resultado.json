@@ -1,0 +1,147 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 18,
+ "n_validos": 17,
+ "falsos_alarmes": 0.05555555555555555,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_docstring_n3": "passed",
+  "test_gerado.py::test_r1_tri_de_2_e_2": "passed",
+  "test_gerado.py::test_r1_tri_de_4_e_3": "passed",
+  "test_gerado.py::test_r1_tri_de_3_e_8": "passed",
+  "test_gerado.py::test_r1_caso_base_tri_1": "passed",
+  "test_gerado.py::test_r1_retorna_lista_com_n_mais_1_elementos": "passed",
+  "test_gerado.py::test_r1_retorna_lista": "passed",
+  "test_gerado.py::test_r1_fronteira_n_zero_retorna_lista_de_um_elemento": "passed",
+  "test_gerado.py::test_r1_fronteira_n_um_retorna_dois_elementos": "passed",
+  "test_gerado.py::test_r1_valores_pares_seguem_formula[2]": "passed",
+  "test_gerado.py::test_r1_valores_pares_seguem_formula[4]": "passed",
+  "test_gerado.py::test_r1_valores_pares_seguem_formula[6]": "passed",
+  "test_gerado.py::test_r1_valores_pares_seguem_formula[8]": "passed",
+  "test_gerado.py::test_r1_valores_pares_seguem_formula[10]": "passed",
+  "test_gerado.py::test_r1_recorrencia_para_impares[3]": "passed",
+  "test_gerado.py::test_r1_recorrencia_para_impares[5]": "passed",
+  "test_gerado.py::test_r1_recorrencia_para_impares[7]": "passed",
+  "test_gerado.py::test_r1_entrada_negativa_nao_definida": "failed"
+ },
+ "mensagens_referencia": {
+  "test_gerado.py::test_r1_entrada_negativa_nao_definida": "def test_r1_entrada_negativa_nao_definida():\n>       with pytest.raises(Exception):\n             ^^^^^^^^^^^^^^^^^^^^^^^^\nE       Failed: DID NOT RAISE Exception\n\ntest_gerado.py:68: Failed"
+ },
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_docstring_n3": [
+   {
+    "n": 3
+   }
+  ],
+  "test_gerado.py::test_r1_tri_de_2_e_2": [
+   {
+    "n": 2
+   }
+  ],
+  "test_gerado.py::test_r1_tri_de_4_e_3": [
+   {
+    "n": 4
+   }
+  ],
+  "test_gerado.py::test_r1_tri_de_3_e_8": [
+   {
+    "n": 3
+   }
+  ],
+  "test_gerado.py::test_r1_caso_base_tri_1": [
+   {
+    "n": 1
+   }
+  ],
+  "test_gerado.py::test_r1_retorna_lista_com_n_mais_1_elementos": [
+   {
+    "n": 3
+   }
+  ],
+  "test_gerado.py::test_r1_retorna_lista": [
+   {
+    "n": 5
+   }
+  ],
+  "test_gerado.py::test_r1_fronteira_n_zero_retorna_lista_de_um_elemento": [
+   {
+    "n": 0
+   }
+  ],
+  "test_gerado.py::test_r1_fronteira_n_um_retorna_dois_elementos": [
+   {
+    "n": 1
+   },
+   {
+    "n": 1
+   }
+  ],
+  "test_gerado.py::test_r1_valores_pares_seguem_formula[2]": [
+   {
+    "n": 2
+   }
+  ],
+  "test_gerado.py::test_r1_valores_pares_seguem_formula[4]": [
+   {
+    "n": 4
+   }
+  ],
+  "test_gerado.py::test_r1_valores_pares_seguem_formula[6]": [
+   {
+    "n": 6
+   }
+  ],
+  "test_gerado.py::test_r1_valores_pares_seguem_formula[8]": [
+   {
+    "n": 8
+   }
+  ],
+  "test_gerado.py::test_r1_valores_pares_seguem_formula[10]": [
+   {
+    "n": 10
+   }
+  ],
+  "test_gerado.py::test_r1_recorrencia_para_impares[3]": [
+   {
+    "n": 4
+   }
+  ],
+  "test_gerado.py::test_r1_recorrencia_para_impares[5]": [
+   {
+    "n": 6
+   }
+  ],
+  "test_gerado.py::test_r1_recorrencia_para_impares[7]": [
+   {
+    "n": 8
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_negativa_nao_definida": [
+   {
+    "n": -1
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 26,
+  "equivalentes": 0,
+  "mortos": 25,
+  "sobreviventes": [
+   "m003"
+  ]
+ },
+ "mutation_score": 0.9615384615384616
+}

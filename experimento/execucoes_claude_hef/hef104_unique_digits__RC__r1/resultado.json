@@ -1,0 +1,442 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 47,
+ "n_validos": 47,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_docstring_1": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_2": "passed",
+  "test_gerado.py::test_r1_lista_vazia_retorna_lista_vazia": "passed",
+  "test_gerado.py::test_r1_um_elemento_todos_impares_retorna_elemento": "passed",
+  "test_gerado.py::test_r1_um_elemento_com_digito_par_retorna_vazio": "passed",
+  "test_gerado.py::test_r1_nenhum_elemento_valido_retorna_vazio": "passed",
+  "test_gerado.py::test_r1_todos_elementos_validos_sao_retornados": "passed",
+  "test_gerado.py::test_r1_resultado_e_ordenado_crescente_mesmo_com_entrada_desordenada": "passed",
+  "test_gerado.py::test_r1_ordenacao_e_numerica_nao_lexicografica": "passed",
+  "test_gerado.py::test_r1_elementos_duplicados_sao_mantidos": "passed",
+  "test_gerado.py::test_r1_elemento_que_e_par_nao_afeta_os_demais": "passed",
+  "test_gerado.py::test_r1_digito_impar_isolado_e_aceito[1]": "passed",
+  "test_gerado.py::test_r1_digito_impar_isolado_e_aceito[3]": "passed",
+  "test_gerado.py::test_r1_digito_impar_isolado_e_aceito[5]": "passed",
+  "test_gerado.py::test_r1_digito_impar_isolado_e_aceito[7]": "passed",
+  "test_gerado.py::test_r1_digito_impar_isolado_e_aceito[9]": "passed",
+  "test_gerado.py::test_r1_digito_par_isolado_e_rejeitado[0]": "passed",
+  "test_gerado.py::test_r1_digito_par_isolado_e_rejeitado[2]": "passed",
+  "test_gerado.py::test_r1_digito_par_isolado_e_rejeitado[4]": "passed",
+  "test_gerado.py::test_r1_digito_par_isolado_e_rejeitado[6]": "passed",
+  "test_gerado.py::test_r1_digito_par_isolado_e_rejeitado[8]": "passed",
+  "test_gerado.py::test_r1_zero_como_digito_par_rejeita_numero[10]": "passed",
+  "test_gerado.py::test_r1_zero_como_digito_par_rejeita_numero[20]": "passed",
+  "test_gerado.py::test_r1_zero_como_digito_par_rejeita_numero[100]": "passed",
+  "test_gerado.py::test_r1_zero_como_digito_par_rejeita_numero[1000]": "passed",
+  "test_gerado.py::test_r1_limite_todos_digitos_impares_aceita_numero[11]": "passed",
+  "test_gerado.py::test_r1_limite_todos_digitos_impares_aceita_numero[19]": "passed",
+  "test_gerado.py::test_r1_limite_todos_digitos_impares_aceita_numero[91]": "passed",
+  "test_gerado.py::test_r1_limite_todos_digitos_impares_aceita_numero[999]": "passed",
+  "test_gerado.py::test_r1_limite_superior_9_e_inferior_1_sao_aceitos[1]": "passed",
+  "test_gerado.py::test_r1_limite_superior_9_e_inferior_1_sao_aceitos[9]": "passed",
+  "test_gerado.py::test_r1_limite_superior_9_e_inferior_1_sao_aceitos[11]": "passed",
+  "test_gerado.py::test_r1_limite_superior_9_e_inferior_1_sao_aceitos[99]": "passed",
+  "test_gerado.py::test_r1_limite_superior_9_e_inferior_1_sao_aceitos[111]": "passed",
+  "test_gerado.py::test_r1_digito_par_em_qualquer_posicao_rejeita_numero[12]": "passed",
+  "test_gerado.py::test_r1_digito_par_em_qualquer_posicao_rejeita_numero[21]": "passed",
+  "test_gerado.py::test_r1_digito_par_em_qualquer_posicao_rejeita_numero[101]": "passed",
+  "test_gerado.py::test_r1_digito_par_em_qualquer_posicao_rejeita_numero[1421]": "passed",
+  "test_gerado.py::test_r1_digito_par_no_inicio_rejeita": "passed",
+  "test_gerado.py::test_r1_digito_par_no_meio_rejeita": "passed",
+  "test_gerado.py::test_r1_digito_par_no_fim_rejeita": "passed",
+  "test_gerado.py::test_r1_numero_grande_todos_impares_e_aceito": "passed",
+  "test_gerado.py::test_r1_numero_grande_com_um_par_e_rejeitado": "passed",
+  "test_gerado.py::test_r1_entrada_nao_lista_levanta_erro_de_iteracao": "passed",
+  "test_gerado.py::test_r1_zero_nao_e_positivo_mas_e_tratado_como_par": "passed",
+  "test_gerado.py::test_r1_negativo_tem_sinal_nao_numerico_e_levanta_erro": "passed",
+  "test_gerado.py::test_r1_elemento_nao_inteiro_levanta_erro": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_docstring_1": [
+   {
+    "x": [
+     15,
+     33,
+     1422,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_2": [
+   {
+    "x": [
+     152,
+     323,
+     1422,
+     10
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lista_vazia_retorna_lista_vazia": [
+   {
+    "x": []
+   }
+  ],
+  "test_gerado.py::test_r1_um_elemento_todos_impares_retorna_elemento": [
+   {
+    "x": [
+     7
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_um_elemento_com_digito_par_retorna_vazio": [
+   {
+    "x": [
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_nenhum_elemento_valido_retorna_vazio": [
+   {
+    "x": [
+     2,
+     4,
+     6,
+     8
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_todos_elementos_validos_sao_retornados": [
+   {
+    "x": [
+     1,
+     3,
+     5,
+     7,
+     9
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_resultado_e_ordenado_crescente_mesmo_com_entrada_desordenada": [
+   {
+    "x": [
+     33,
+     1,
+     15
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_ordenacao_e_numerica_nao_lexicografica": [
+   {
+    "x": [
+     111,
+     9,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_elementos_duplicados_sao_mantidos": [
+   {
+    "x": [
+     3,
+     3,
+     1,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_elemento_que_e_par_nao_afeta_os_demais": [
+   {
+    "x": [
+     13,
+     14,
+     15
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_digito_impar_isolado_e_aceito[1]": [
+   {
+    "x": [
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_digito_impar_isolado_e_aceito[3]": [
+   {
+    "x": [
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_digito_impar_isolado_e_aceito[5]": [
+   {
+    "x": [
+     5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_digito_impar_isolado_e_aceito[7]": [
+   {
+    "x": [
+     7
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_digito_impar_isolado_e_aceito[9]": [
+   {
+    "x": [
+     9
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_digito_par_isolado_e_rejeitado[0]": [
+   {
+    "x": [
+     0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_digito_par_isolado_e_rejeitado[2]": [
+   {
+    "x": [
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_digito_par_isolado_e_rejeitado[4]": [
+   {
+    "x": [
+     4
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_digito_par_isolado_e_rejeitado[6]": [
+   {
+    "x": [
+     6
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_digito_par_isolado_e_rejeitado[8]": [
+   {
+    "x": [
+     8
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_zero_como_digito_par_rejeita_numero[10]": [
+   {
+    "x": [
+     10
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_zero_como_digito_par_rejeita_numero[20]": [
+   {
+    "x": [
+     20
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_zero_como_digito_par_rejeita_numero[100]": [
+   {
+    "x": [
+     100
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_zero_como_digito_par_rejeita_numero[1000]": [
+   {
+    "x": [
+     1000
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_limite_todos_digitos_impares_aceita_numero[11]": [
+   {
+    "x": [
+     11
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_limite_todos_digitos_impares_aceita_numero[19]": [
+   {
+    "x": [
+     19
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_limite_todos_digitos_impares_aceita_numero[91]": [
+   {
+    "x": [
+     91
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_limite_todos_digitos_impares_aceita_numero[999]": [
+   {
+    "x": [
+     999
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_limite_superior_9_e_inferior_1_sao_aceitos[1]": [
+   {
+    "x": [
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_limite_superior_9_e_inferior_1_sao_aceitos[9]": [
+   {
+    "x": [
+     9
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_limite_superior_9_e_inferior_1_sao_aceitos[11]": [
+   {
+    "x": [
+     11
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_limite_superior_9_e_inferior_1_sao_aceitos[99]": [
+   {
+    "x": [
+     99
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_limite_superior_9_e_inferior_1_sao_aceitos[111]": [
+   {
+    "x": [
+     111
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_digito_par_em_qualquer_posicao_rejeita_numero[12]": [
+   {
+    "x": [
+     12
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_digito_par_em_qualquer_posicao_rejeita_numero[21]": [
+   {
+    "x": [
+     21
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_digito_par_em_qualquer_posicao_rejeita_numero[101]": [
+   {
+    "x": [
+     101
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_digito_par_em_qualquer_posicao_rejeita_numero[1421]": [
+   {
+    "x": [
+     1421
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_digito_par_no_inicio_rejeita": [
+   {
+    "x": [
+     211
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_digito_par_no_meio_rejeita": [
+   {
+    "x": [
+     131
+    ]
+   },
+   {
+    "x": [
+     141
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_digito_par_no_fim_rejeita": [
+   {
+    "x": [
+     113
+    ]
+   },
+   {
+    "x": [
+     112
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_numero_grande_todos_impares_e_aceito": [
+   {
+    "x": [
+     13579135791357913579
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_numero_grande_com_um_par_e_rejeitado": [
+   {
+    "x": [
+     13579135791357913570
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_nao_lista_levanta_erro_de_iteracao": [
+   {
+    "x": 15
+   }
+  ],
+  "test_gerado.py::test_r1_zero_nao_e_positivo_mas_e_tratado_como_par": [
+   {
+    "x": [
+     0
+    ]
+   },
+   {
+    "x": [
+     0,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_negativo_tem_sinal_nao_numerico_e_levanta_erro": [
+   {
+    "x": [
+     -3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_elemento_nao_inteiro_levanta_erro": [
+   {
+    "x": [
+     1.5
+    ]
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 4,
+  "equivalentes": 0,
+  "mortos": 4,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

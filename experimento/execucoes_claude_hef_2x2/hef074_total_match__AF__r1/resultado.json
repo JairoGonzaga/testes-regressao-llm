@@ -1,0 +1,197 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 14,
+ "n_validos": 14,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_listas_vazias_retorna_lista_vazia": "passed",
+  "test_gerado.py::test_r1_empate_retorna_primeira_lista": "passed",
+  "test_gerado.py::test_r1_lst2_com_menos_caracteres_retorna_lst2": "passed",
+  "test_gerado.py::test_r1_lst1_com_menos_caracteres_retorna_lst1": "passed",
+  "test_gerado.py::test_r1_lst2_com_menos_caracteres_mesmo_com_mais_strings": "passed",
+  "test_gerado.py::test_r1_listas_com_um_elemento_cada_retorna_lst2_quando_menor": "passed",
+  "test_gerado.py::test_r1_lst1_vazia_e_lst2_nao_vazia_retorna_lst1": "passed",
+  "test_gerado.py::test_r1_lst2_vazia_e_lst1_nao_vazia_retorna_lst2": "passed",
+  "test_gerado.py::test_r1_strings_vazias_contam_zero_caracteres": "passed",
+  "test_gerado.py::test_r1_empate_com_strings_vazias_retorna_primeira_lista": "passed",
+  "test_gerado.py::test_r1_diferenca_de_um_caractere_retorna_lista_menor": "passed",
+  "test_gerado.py::test_r1_diferenca_de_um_caractere_invertida_retorna_lista_menor": "passed",
+  "test_gerado.py::test_r1_soma_total_de_caracteres_nao_numero_de_strings": "passed",
+  "test_gerado.py::test_r1_caixa_nao_altera_contagem_de_caracteres": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_listas_vazias_retorna_lista_vazia": [
+   {
+    "lst1": [],
+    "lst2": []
+   }
+  ],
+  "test_gerado.py::test_r1_empate_retorna_primeira_lista": [
+   {
+    "lst1": [
+     "hI",
+     "Hi"
+    ],
+    "lst2": [
+     "hi",
+     "hi"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lst2_com_menos_caracteres_retorna_lst2": [
+   {
+    "lst1": [
+     "hi",
+     "admin"
+    ],
+    "lst2": [
+     "hI",
+     "Hi"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lst1_com_menos_caracteres_retorna_lst1": [
+   {
+    "lst1": [
+     "hi",
+     "admin"
+    ],
+    "lst2": [
+     "hi",
+     "hi",
+     "admin",
+     "project"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lst2_com_menos_caracteres_mesmo_com_mais_strings": [
+   {
+    "lst1": [
+     "hi",
+     "admin"
+    ],
+    "lst2": [
+     "hI",
+     "hi",
+     "hi"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_listas_com_um_elemento_cada_retorna_lst2_quando_menor": [
+   {
+    "lst1": [
+     "4"
+    ],
+    "lst2": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lst1_vazia_e_lst2_nao_vazia_retorna_lst1": [
+   {
+    "lst1": [],
+    "lst2": [
+     "a"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lst2_vazia_e_lst1_nao_vazia_retorna_lst2": [
+   {
+    "lst1": [
+     "a"
+    ],
+    "lst2": []
+   }
+  ],
+  "test_gerado.py::test_r1_strings_vazias_contam_zero_caracteres": [
+   {
+    "lst1": [
+     "",
+     ""
+    ],
+    "lst2": [
+     "abc"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_empate_com_strings_vazias_retorna_primeira_lista": [
+   {
+    "lst1": [
+     ""
+    ],
+    "lst2": [
+     "",
+     ""
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_diferenca_de_um_caractere_retorna_lista_menor": [
+   {
+    "lst1": [
+     "abc"
+    ],
+    "lst2": [
+     "abcd"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_diferenca_de_um_caractere_invertida_retorna_lista_menor": [
+   {
+    "lst1": [
+     "abcd"
+    ],
+    "lst2": [
+     "abc"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_soma_total_de_caracteres_nao_numero_de_strings": [
+   {
+    "lst1": [
+     "abcde"
+    ],
+    "lst2": [
+     "a",
+     "b",
+     "c"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_caixa_nao_altera_contagem_de_caracteres": [
+   {
+    "lst1": [
+     "HELLO"
+    ],
+    "lst2": [
+     "hello"
+    ]
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 5,
+  "equivalentes": 0,
+  "mortos": 5,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

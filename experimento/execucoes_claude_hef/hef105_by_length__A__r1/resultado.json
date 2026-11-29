@@ -1,0 +1,201 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 16,
+ "n_validos": 16,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_da_docstring": "passed",
+  "test_gerado.py::test_r1_array_vazio_retorna_lista_vazia": "passed",
+  "test_gerado.py::test_r1_numeros_estranhos_sao_ignorados": "passed",
+  "test_gerado.py::test_r1_todos_os_digitos_de_um_a_nove_mapeados": "passed",
+  "test_gerado.py::test_r1_ordenacao_antes_da_inversao": "passed",
+  "test_gerado.py::test_r1_repeticoes_sao_preservadas": "passed",
+  "test_gerado.py::test_r1_limite_inferior_um_e_mapeado": "passed",
+  "test_gerado.py::test_r1_limite_superior_nove_e_mapeado": "passed",
+  "test_gerado.py::test_r1_zero_e_ignorado": "passed",
+  "test_gerado.py::test_r1_dez_e_ignorado": "passed",
+  "test_gerado.py::test_r1_valores_logo_fora_da_faixa_sao_ignorados": "passed",
+  "test_gerado.py::test_r1_limites_misturados_com_valores_invalidos": "passed",
+  "test_gerado.py::test_r1_negativos_sao_ignorados": "passed",
+  "test_gerado.py::test_r1_valores_grandes_sao_ignorados": "passed",
+  "test_gerado.py::test_r1_mistura_validos_e_invalidos_mantem_apenas_validos": "passed",
+  "test_gerado.py::test_r1_apenas_invalidos_resulta_em_lista_vazia": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_da_docstring": [
+   {
+    "arr": [
+     2,
+     1,
+     1,
+     4,
+     5,
+     8,
+     2,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_array_vazio_retorna_lista_vazia": [
+   {
+    "arr": []
+   }
+  ],
+  "test_gerado.py::test_r1_numeros_estranhos_sao_ignorados": [
+   {
+    "arr": [
+     1,
+     -1,
+     55
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_todos_os_digitos_de_um_a_nove_mapeados": [
+   {
+    "arr": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_ordenacao_antes_da_inversao": [
+   {
+    "arr": [
+     3,
+     1,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_repeticoes_sao_preservadas": [
+   {
+    "arr": [
+     5,
+     5,
+     5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_limite_inferior_um_e_mapeado": [
+   {
+    "arr": [
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_limite_superior_nove_e_mapeado": [
+   {
+    "arr": [
+     9
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_zero_e_ignorado": [
+   {
+    "arr": [
+     0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_dez_e_ignorado": [
+   {
+    "arr": [
+     10
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_valores_logo_fora_da_faixa_sao_ignorados": [
+   {
+    "arr": [
+     0,
+     10,
+     -1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_limites_misturados_com_valores_invalidos": [
+   {
+    "arr": [
+     0,
+     1,
+     9,
+     10
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_negativos_sao_ignorados": [
+   {
+    "arr": [
+     -1,
+     -5,
+     -9
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_valores_grandes_sao_ignorados": [
+   {
+    "arr": [
+     55,
+     100,
+     1000
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_mistura_validos_e_invalidos_mantem_apenas_validos": [
+   {
+    "arr": [
+     2,
+     1,
+     1,
+     4,
+     5,
+     8,
+     2,
+     3,
+     0,
+     11,
+     -3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_apenas_invalidos_resulta_em_lista_vazia": [
+   {
+    "arr": [
+     0,
+     -2,
+     10,
+     42
+    ]
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 19,
+  "equivalentes": 4,
+  "mortos": 15,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

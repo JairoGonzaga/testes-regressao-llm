@@ -1,0 +1,98 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 11,
+ "n_validos": 11,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_ultimo_caractere_letra_isolada_retorna_true": "passed",
+  "test_gerado.py::test_r1_ultimo_caractere_faz_parte_de_palavra_retorna_false": "passed",
+  "test_gerado.py::test_r1_espaco_apos_letra_isolada_retorna_false": "passed",
+  "test_gerado.py::test_r1_string_vazia_retorna_false": "passed",
+  "test_gerado.py::test_r1_unico_caractere_letra_retorna_true": "passed",
+  "test_gerado.py::test_r1_unico_caractere_nao_letra_retorna_false": "passed",
+  "test_gerado.py::test_r1_ultimo_caractere_nao_alfabetico_retorna_false": "passed",
+  "test_gerado.py::test_r1_somente_espacos_retorna_false": "passed",
+  "test_gerado.py::test_r1_letra_isolada_precedida_de_espaco_retorna_true": "passed",
+  "test_gerado.py::test_r1_letra_colada_a_outra_palavra_com_espaco_antes_retorna_false": "passed",
+  "test_gerado.py::test_r1_letra_isolada_com_pontuacao_antes_retorna_false": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_ultimo_caractere_letra_isolada_retorna_true": [
+   {
+    "txt": "apple pi e"
+   }
+  ],
+  "test_gerado.py::test_r1_ultimo_caractere_faz_parte_de_palavra_retorna_false": [
+   {
+    "txt": "apple pie"
+   }
+  ],
+  "test_gerado.py::test_r1_espaco_apos_letra_isolada_retorna_false": [
+   {
+    "txt": "apple pi e "
+   }
+  ],
+  "test_gerado.py::test_r1_string_vazia_retorna_false": [
+   {
+    "txt": ""
+   }
+  ],
+  "test_gerado.py::test_r1_unico_caractere_letra_retorna_true": [
+   {
+    "txt": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_unico_caractere_nao_letra_retorna_false": [
+   {
+    "txt": "1"
+   }
+  ],
+  "test_gerado.py::test_r1_ultimo_caractere_nao_alfabetico_retorna_false": [
+   {
+    "txt": "apple pi 3"
+   }
+  ],
+  "test_gerado.py::test_r1_somente_espacos_retorna_false": [
+   {
+    "txt": "   "
+   }
+  ],
+  "test_gerado.py::test_r1_letra_isolada_precedida_de_espaco_retorna_true": [
+   {
+    "txt": "x y"
+   }
+  ],
+  "test_gerado.py::test_r1_letra_colada_a_outra_palavra_com_espaco_antes_retorna_false": [
+   {
+    "txt": "abc"
+   }
+  ],
+  "test_gerado.py::test_r1_letra_isolada_com_pontuacao_antes_retorna_false": [
+   {
+    "txt": "pi e."
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": null,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 11,
+  "equivalentes": 2,
+  "mortos": 9,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

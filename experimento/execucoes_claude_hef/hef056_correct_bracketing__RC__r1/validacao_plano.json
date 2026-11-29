@@ -1,0 +1,11 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_r1_depth_um_ao_final_retorna_false[<>< ]"
+  ],
+  "erro": null,
+  "mutantes_retorno": 6,
+  "sobreviventes_retorno": []
+ }
+]

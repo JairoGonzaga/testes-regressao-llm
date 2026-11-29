@@ -1,0 +1,11 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_r1_docstring_exemplo_lista_par"
+  ],
+  "erro": null,
+  "mutantes_retorno": 7,
+  "sobreviventes_retorno": []
+ }
+]

@@ -1,0 +1,128 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 16,
+ "n_validos": 16,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_entrada_vazia_retorna_zero": "passed",
+  "test_gerado.py::test_r1_exemplo_abAB_retorna_131": "passed",
+  "test_gerado.py::test_r1_exemplo_abcCd_retorna_67": "passed",
+  "test_gerado.py::test_r1_exemplo_helloE_retorna_69": "passed",
+  "test_gerado.py::test_r1_exemplo_woArBld_retorna_131": "passed",
+  "test_gerado.py::test_r1_exemplo_aAaaaXa_retorna_153": "passed",
+  "test_gerado.py::test_r1_somente_minusculas_retorna_zero": "passed",
+  "test_gerado.py::test_r1_somente_maiusculas_soma_todos_os_codigos": "passed",
+  "test_gerado.py::test_r1_limite_inferior_maiusculo_A_retorna_65": "passed",
+  "test_gerado.py::test_r1_limite_superior_maiusculo_Z_retorna_90": "passed",
+  "test_gerado.py::test_r1_caracteres_adjacentes_fora_do_intervalo_nao_contam": "passed",
+  "test_gerado.py::test_r1_minuscula_a_e_z_nao_contam": "passed",
+  "test_gerado.py::test_r1_mistura_maiusculas_nas_fronteiras_e_minusculas": "passed",
+  "test_gerado.py::test_r1_digitos_e_simbolos_nao_contam": "passed",
+  "test_gerado.py::test_r1_espacos_nao_contam": "passed",
+  "test_gerado.py::test_r1_resultado_e_inteiro": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_entrada_vazia_retorna_zero": [
+   {
+    "s": ""
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_abAB_retorna_131": [
+   {
+    "s": "abAB"
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_abcCd_retorna_67": [
+   {
+    "s": "abcCd"
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_helloE_retorna_69": [
+   {
+    "s": "helloE"
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_woArBld_retorna_131": [
+   {
+    "s": "woArBld"
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_aAaaaXa_retorna_153": [
+   {
+    "s": "aAaaaXa"
+   }
+  ],
+  "test_gerado.py::test_r1_somente_minusculas_retorna_zero": [
+   {
+    "s": "abcdefghijklmnopqrstuvwxyz"
+   }
+  ],
+  "test_gerado.py::test_r1_somente_maiusculas_soma_todos_os_codigos": [
+   {
+    "s": "ABC"
+   }
+  ],
+  "test_gerado.py::test_r1_limite_inferior_maiusculo_A_retorna_65": [
+   {
+    "s": "A"
+   }
+  ],
+  "test_gerado.py::test_r1_limite_superior_maiusculo_Z_retorna_90": [
+   {
+    "s": "Z"
+   }
+  ],
+  "test_gerado.py::test_r1_caracteres_adjacentes_fora_do_intervalo_nao_contam": [
+   {
+    "s": "@["
+   }
+  ],
+  "test_gerado.py::test_r1_minuscula_a_e_z_nao_contam": [
+   {
+    "s": "az"
+   }
+  ],
+  "test_gerado.py::test_r1_mistura_maiusculas_nas_fronteiras_e_minusculas": [
+   {
+    "s": "aAzZ"
+   }
+  ],
+  "test_gerado.py::test_r1_digitos_e_simbolos_nao_contam": [
+   {
+    "s": "0123456789!@#$%^&*()"
+   }
+  ],
+  "test_gerado.py::test_r1_espacos_nao_contam": [
+   {
+    "s": "A B C"
+   }
+  ],
+  "test_gerado.py::test_r1_resultado_e_inteiro": [
+   {
+    "s": "AbC"
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 4,
+  "equivalentes": 1,
+  "mortos": 3,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

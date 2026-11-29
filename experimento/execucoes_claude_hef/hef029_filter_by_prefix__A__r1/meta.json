@@ -1,0 +1,20 @@
+{
+ "run_id": "hef029_filter_by_prefix__A__r1",
+ "funcao": "hef029_filter_by_prefix",
+ "condicao": "A",
+ "repeticao": 1,
+ "piloto": false,
+ "provedor": "anthropic",
+ "modelo": "claude-haiku-5-5",
+ "temperatura": null,
+ "max_chamadas": 3,
+ "versao_prompts": "63328cdf9f",
+ "versao_regressao": null,
+ "data": "2026-11-28T23:04:32",
+ "status": "ok",
+ "chamadas": 1,
+ "tokens_entrada": 778,
+ "tokens_saida": 874,
+ "tempo_modelo_s": 3.45,
+ "tempo_total_s": 3.45
+}

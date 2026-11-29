@@ -1,0 +1,12 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_r1_remove_todas_as_ocorrencias_do_caractere",
+   "test_r1_resultado_palindromo_de_comprimento_impar"
+  ],
+  "erro": null,
+  "mutantes_retorno": 2,
+  "sobreviventes_retorno": []
+ }
+]

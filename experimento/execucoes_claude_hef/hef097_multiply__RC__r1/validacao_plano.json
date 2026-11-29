@@ -1,0 +1,14 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_r1_a_negativo_usa_valor_absoluto_da_unidade",
+   "test_r1_b_negativo_usa_valor_absoluto_da_unidade",
+   "test_r1_negativo_com_unidade_nove_e_um",
+   "test_r1_float_usa_operador_modulo_do_python"
+  ],
+  "erro": null,
+  "mutantes_retorno": 2,
+  "sobreviventes_retorno": []
+ }
+]

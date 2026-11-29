@@ -1,0 +1,214 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 26,
+ "n_validos": 26,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_string_vazia_retorna_zero": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_aaa_a_retorna_3": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_aaaa_aa_retorna_3": "passed",
+  "test_gerado.py::test_r1_substring_igual_a_string_retorna_1": "passed",
+  "test_gerado.py::test_r1_substring_maior_que_string_retorna_0": "passed",
+  "test_gerado.py::test_r1_substring_um_caractere_maior_que_string_retorna_0": "passed",
+  "test_gerado.py::test_r1_substring_com_tamanho_igual_ao_da_string_sem_match_retorna_0": "passed",
+  "test_gerado.py::test_r1_substring_com_tamanho_igual_ao_da_string_com_match_retorna_1": "passed",
+  "test_gerado.py::test_r1_substring_com_um_caractere_a_mais_que_string_com_mesmos_caracteres_retorna_0": "passed",
+  "test_gerado.py::test_r1_nenhuma_ocorrencia_retorna_0": "passed",
+  "test_gerado.py::test_r1_uma_ocorrencia_no_inicio_retorna_1": "passed",
+  "test_gerado.py::test_r1_uma_ocorrencia_no_final_retorna_1": "passed",
+  "test_gerado.py::test_r1_uma_ocorrencia_no_meio_retorna_1": "passed",
+  "test_gerado.py::test_r1_ocorrencias_nao_sobrepostas_retornam_contagem_correta": "passed",
+  "test_gerado.py::test_r1_ocorrencias_sobrepostas_de_padrao_repetitivo": "passed",
+  "test_gerado.py::test_r1_ocorrencias_intercaladas_com_outros_caracteres": "passed",
+  "test_gerado.py::test_r1_comparacao_e_sensivel_a_caixa": "passed",
+  "test_gerado.py::test_r1_comparacao_exata_com_caixa_mista": "passed",
+  "test_gerado.py::test_r1_substring_vazia_em_string_nao_vazia_retorna_len_mais_um": "passed",
+  "test_gerado.py::test_r1_substring_vazia_em_string_vazia_retorna_1": "passed",
+  "test_gerado.py::test_r1_string_none_levanta_type_error": "passed",
+  "test_gerado.py::test_r1_substring_none_levanta_type_error": "passed",
+  "test_gerado.py::test_r1_string_inteira_levanta_type_error": "passed",
+  "test_gerado.py::test_r1_substring_inteira_levanta_type_error": "passed",
+  "test_gerado.py::test_r1_caracteres_unicode_sao_contados": "passed",
+  "test_gerado.py::test_r1_emoji_contado_por_codepoint": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_string_vazia_retorna_zero": [
+   {
+    "string": "",
+    "substring": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_aaa_a_retorna_3": [
+   {
+    "string": "aaa",
+    "substring": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_aaaa_aa_retorna_3": [
+   {
+    "string": "aaaa",
+    "substring": "aa"
+   }
+  ],
+  "test_gerado.py::test_r1_substring_igual_a_string_retorna_1": [
+   {
+    "string": "abc",
+    "substring": "abc"
+   }
+  ],
+  "test_gerado.py::test_r1_substring_maior_que_string_retorna_0": [
+   {
+    "string": "ab",
+    "substring": "abc"
+   }
+  ],
+  "test_gerado.py::test_r1_substring_um_caractere_maior_que_string_retorna_0": [
+   {
+    "string": "a",
+    "substring": "aa"
+   }
+  ],
+  "test_gerado.py::test_r1_substring_com_tamanho_igual_ao_da_string_sem_match_retorna_0": [
+   {
+    "string": "abc",
+    "substring": "xyz"
+   }
+  ],
+  "test_gerado.py::test_r1_substring_com_tamanho_igual_ao_da_string_com_match_retorna_1": [
+   {
+    "string": "aaa",
+    "substring": "aaa"
+   }
+  ],
+  "test_gerado.py::test_r1_substring_com_um_caractere_a_mais_que_string_com_mesmos_caracteres_retorna_0": [
+   {
+    "string": "aa",
+    "substring": "aaa"
+   }
+  ],
+  "test_gerado.py::test_r1_nenhuma_ocorrencia_retorna_0": [
+   {
+    "string": "abcdef",
+    "substring": "xyz"
+   }
+  ],
+  "test_gerado.py::test_r1_uma_ocorrencia_no_inicio_retorna_1": [
+   {
+    "string": "abcdef",
+    "substring": "abc"
+   }
+  ],
+  "test_gerado.py::test_r1_uma_ocorrencia_no_final_retorna_1": [
+   {
+    "string": "abcdef",
+    "substring": "def"
+   }
+  ],
+  "test_gerado.py::test_r1_uma_ocorrencia_no_meio_retorna_1": [
+   {
+    "string": "xxabcxx",
+    "substring": "abc"
+   }
+  ],
+  "test_gerado.py::test_r1_ocorrencias_nao_sobrepostas_retornam_contagem_correta": [
+   {
+    "string": "abcabcabc",
+    "substring": "abc"
+   }
+  ],
+  "test_gerado.py::test_r1_ocorrencias_sobrepostas_de_padrao_repetitivo": [
+   {
+    "string": "abababa",
+    "substring": "aba"
+   }
+  ],
+  "test_gerado.py::test_r1_ocorrencias_intercaladas_com_outros_caracteres": [
+   {
+    "string": "abXabYab",
+    "substring": "ab"
+   }
+  ],
+  "test_gerado.py::test_r1_comparacao_e_sensivel_a_caixa": [
+   {
+    "string": "AaAa",
+    "substring": "aa"
+   }
+  ],
+  "test_gerado.py::test_r1_comparacao_exata_com_caixa_mista": [
+   {
+    "string": "aAaA",
+    "substring": "aA"
+   }
+  ],
+  "test_gerado.py::test_r1_substring_vazia_em_string_nao_vazia_retorna_len_mais_um": [
+   {
+    "string": "abc",
+    "substring": ""
+   }
+  ],
+  "test_gerado.py::test_r1_substring_vazia_em_string_vazia_retorna_1": [
+   {
+    "string": "",
+    "substring": ""
+   }
+  ],
+  "test_gerado.py::test_r1_string_none_levanta_type_error": [
+   {
+    "string": null,
+    "substring": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_substring_none_levanta_type_error": [
+   {
+    "string": "abc",
+    "substring": null
+   }
+  ],
+  "test_gerado.py::test_r1_string_inteira_levanta_type_error": [
+   {
+    "string": 123,
+    "substring": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_substring_inteira_levanta_type_error": [
+   {
+    "string": "abc",
+    "substring": 1
+   }
+  ],
+  "test_gerado.py::test_r1_caracteres_unicode_sao_contados": [
+   {
+    "string": "ááá",
+    "substring": "á"
+   }
+  ],
+  "test_gerado.py::test_r1_emoji_contado_por_codepoint": [
+   {
+    "string": "😀😀😀",
+    "substring": "😀"
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 8,
+  "equivalentes": 2,
+  "mortos": 6,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

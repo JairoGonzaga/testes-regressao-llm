@@ -1,0 +1,22 @@
+{
+ "run_id": "hef072_will_it_fly__RC__r1",
+ "funcao": "hef072_will_it_fly",
+ "condicao": "RC",
+ "repeticao": 1,
+ "piloto": false,
+ "provedor": "anthropic",
+ "modelo": "claude-haiku-5-5",
+ "temperatura": null,
+ "max_chamadas": 3,
+ "versao_prompts": "63328cdf9f",
+ "versao_regressao": "96ca3dde2e",
+ "data": "2026-11-28T23:19:10",
+ "status": "ok",
+ "rodadas": 2,
+ "removidos_total": 1,
+ "chamadas": 3,
+ "tokens_entrada": 12429,
+ "tokens_saida": 4637,
+ "tempo_modelo_s": 19.74,
+ "tempo_total_s": 74.77
+}

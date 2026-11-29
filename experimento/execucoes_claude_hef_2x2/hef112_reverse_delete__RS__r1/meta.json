@@ -1,0 +1,21 @@
+{
+ "run_id": "hef112_reverse_delete__RS__r1",
+ "funcao": "hef112_reverse_delete",
+ "condicao": "RS",
+ "repeticao": 1,
+ "piloto": false,
+ "provedor": "anthropic",
+ "modelo": "claude-haiku-5-5",
+ "temperatura": null,
+ "max_chamadas": 3,
+ "versao_prompts": "63328cdf9f",
+ "versao_regressao": "96ca3dde2e",
+ "data": "2026-11-28T23:26:43",
+ "status": "ok",
+ "chamadas": 1,
+ "tokens_entrada": 1228,
+ "tokens_saida": 1630,
+ "tempo_modelo_s": 6.16,
+ "tempo_total_s": 21.44,
+ "origem": "hef112_reverse_delete__RA__r1"
+}

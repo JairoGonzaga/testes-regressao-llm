@@ -1,0 +1,184 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 12,
+ "n_validos": 12,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_docstring_pares_distintos": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_valores_repetidos": "passed",
+  "test_gerado.py::test_r1_retorna_ordenado_menor_primeiro_quando_entrada_desordenada": "passed",
+  "test_gerado.py::test_r1_retorna_menor_primeiro_com_maior_no_inicio_da_lista": "passed",
+  "test_gerado.py::test_r1_par_mais_proximo_nao_e_o_par_vizinho_na_lista": "passed",
+  "test_gerado.py::test_r1_lista_com_exatamente_dois_elementos": "passed",
+  "test_gerado.py::test_r1_lista_com_dois_elementos_iguais": "passed",
+  "test_gerado.py::test_r1_numeros_negativos_e_positivos": "passed",
+  "test_gerado.py::test_r1_numeros_negativos_mais_proximos_entre_si": "passed",
+  "test_gerado.py::test_r1_resultado_e_tupla_de_dois_elementos": "passed",
+  "test_gerado.py::test_r1_resultado_satisfaz_ordem_menor_maior_em_varios_casos": "passed",
+  "test_gerado.py::test_r1_valores_de_retorno_pertencem_a_lista_de_entrada": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_docstring_pares_distintos": [
+   {
+    "numbers": [
+     1.0,
+     2.0,
+     3.0,
+     4.0,
+     5.0,
+     2.2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_valores_repetidos": [
+   {
+    "numbers": [
+     1.0,
+     2.0,
+     3.0,
+     4.0,
+     5.0,
+     2.0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_retorna_ordenado_menor_primeiro_quando_entrada_desordenada": [
+   {
+    "numbers": [
+     2.2,
+     5.0,
+     4.0,
+     2.0,
+     3.0,
+     1.0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_retorna_menor_primeiro_com_maior_no_inicio_da_lista": [
+   {
+    "numbers": [
+     2.2,
+     2.0,
+     10.0,
+     20.0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_par_mais_proximo_nao_e_o_par_vizinho_na_lista": [
+   {
+    "numbers": [
+     1.0,
+     10.0,
+     3.0,
+     20.0,
+     3.5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lista_com_exatamente_dois_elementos": [
+   {
+    "numbers": [
+     7.5,
+     1.25
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lista_com_dois_elementos_iguais": [
+   {
+    "numbers": [
+     3.0,
+     3.0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_numeros_negativos_e_positivos": [
+   {
+    "numbers": [
+     -5.0,
+     -0.5,
+     4.0,
+     0.25
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_numeros_negativos_mais_proximos_entre_si": [
+   {
+    "numbers": [
+     -10.0,
+     -3.0,
+     -2.9,
+     8.0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_resultado_e_tupla_de_dois_elementos": [
+   {
+    "numbers": [
+     1.0,
+     2.0,
+     3.0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_resultado_satisfaz_ordem_menor_maior_em_varios_casos": [
+   {
+    "numbers": [
+     1.0,
+     2.0,
+     3.0,
+     4.0,
+     5.0,
+     2.2
+    ]
+   },
+   {
+    "numbers": [
+     9.0,
+     0.1,
+     0.15,
+     5.0
+    ]
+   },
+   {
+    "numbers": [
+     -1.0,
+     -1.01,
+     100.0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_valores_de_retorno_pertencem_a_lista_de_entrada": [
+   {
+    "numbers": [
+     1.5,
+     8.2,
+     3.3,
+     3.31,
+     9.9
+    ]
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 5,
+  "equivalentes": 2,
+  "mortos": 3,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

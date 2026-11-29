@@ -1,0 +1,12 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_r1_caractere_fora_do_alfabeto_conta_como_fechamento",
+   "test_r1_espacos_sao_tratados_como_fechamento"
+  ],
+  "erro": null,
+  "mutantes_retorno": 6,
+  "sobreviventes_retorno": []
+ }
+]

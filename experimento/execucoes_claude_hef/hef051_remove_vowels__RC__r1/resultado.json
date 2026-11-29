@@ -1,0 +1,5 @@
+{
+ "utilizavel": false,
+ "motivo": "erro de coleta (sintaxe/importação)",
+ "erro_coleta": "test_gerado.py:63: in <module>\n    @pytest.mark.parametrize(\"vizinho\", ['`', 'b', 'f', 'v', 'A' - 'A' + '@', '[', '{', '/', ':'])\n                                                             ^^^^^^^^^\nE   TypeError: unsupported operand type(s) for -: 'str' and 'str'"
+}

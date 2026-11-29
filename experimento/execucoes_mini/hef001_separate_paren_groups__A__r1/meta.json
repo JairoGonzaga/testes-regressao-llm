@@ -1,0 +1,20 @@
+{
+ "run_id": "hef001_separate_paren_groups__A__r1",
+ "funcao": "hef001_separate_paren_groups",
+ "condicao": "A",
+ "repeticao": 1,
+ "piloto": false,
+ "provedor": "anthropic",
+ "modelo": "claude-haiku-5-5",
+ "temperatura": null,
+ "max_chamadas": 3,
+ "versao_prompts": "63328cdf9f",
+ "versao_regressao": null,
+ "data": "2026-11-28T22:37:13",
+ "status": "ok",
+ "chamadas": 1,
+ "tokens_entrada": 848,
+ "tokens_saida": 1125,
+ "tempo_modelo_s": 4.65,
+ "tempo_total_s": 4.65
+}

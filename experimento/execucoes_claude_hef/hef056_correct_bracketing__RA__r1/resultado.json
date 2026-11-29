@@ -1,0 +1,229 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 32,
+ "n_validos": 32,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_docstring_exemplo_um_abre_sem_fecha_retorna_false": "passed",
+  "test_gerado.py::test_r1_docstring_exemplo_par_simples_retorna_true": "passed",
+  "test_gerado.py::test_r1_docstring_exemplo_aninhado_e_sequencial_retorna_true": "passed",
+  "test_gerado.py::test_r1_docstring_exemplo_fecha_antes_de_abrir_retorna_false": "passed",
+  "test_gerado.py::test_r1_fechamento_sem_abertura_unico_retorna_false": "passed",
+  "test_gerado.py::test_r1_fechamento_extra_apos_par_retorna_false": "passed",
+  "test_gerado.py::test_r1_fechamento_no_meio_depois_de_abrir_mais_retorna_false": "passed",
+  "test_gerado.py::test_r1_fechamento_negativo_seguido_de_abertura_retorna_false": "passed",
+  "test_gerado.py::test_r1_profundidade_negativa_nao_se_recupera_retorna_false": "passed",
+  "test_gerado.py::test_r1_somente_aberturas_retorna_false": "passed",
+  "test_gerado.py::test_r1_aberturas_excedentes_no_final_retorna_false": "passed",
+  "test_gerado.py::test_r1_aberturas_excedentes_com_aninhamento_retorna_false": "passed",
+  "test_gerado.py::test_r1_par_isolado_retorna_true": "passed",
+  "test_gerado.py::test_r1_dois_pares_sequenciais_retorna_true": "passed",
+  "test_gerado.py::test_r1_dois_pares_aninhados_retorna_true": "passed",
+  "test_gerado.py::test_r1_aninhamento_profundo_retorna_true": "passed",
+  "test_gerado.py::test_r1_mistura_aninhado_e_sequencial_retorna_true": "passed",
+  "test_gerado.py::test_r1_limite_depth_zero_no_meio_permite_continuar": "passed",
+  "test_gerado.py::test_r1_limite_depth_um_antes_de_fechar_retorna_false": "passed",
+  "test_gerado.py::test_r1_limite_depth_menos_um_exato_retorna_false": "passed",
+  "test_gerado.py::test_r1_string_vazia_retorna_true": "passed",
+  "test_gerado.py::test_r1_caracteres_que_nao_sao_abertura_sao_tratados_como_fechamento": "passed",
+  "test_gerado.py::test_r1_caractere_nao_bracket_fecha_par_aberto": "passed",
+  "test_gerado.py::test_r1_espacos_sao_tratados_como_fechamento": "passed",
+  "test_gerado.py::test_r1_caractere_fechamento_maiusculo_nao_bracket_fecha": "passed",
+  "test_gerado.py::test_r1_aceita_string_ja_com_caracteres_mistos_nao_canonicos": "passed",
+  "test_gerado.py::test_r1_parenteses_nao_sao_abertura_sao_fechamento": "passed",
+  "test_gerado.py::test_r1_par_de_parenteses_puro_retorna_false": "passed",
+  "test_gerado.py::test_r1_none_levanta_type_error": "passed",
+  "test_gerado.py::test_r1_inteiro_levanta_type_error": "passed",
+  "test_gerado.py::test_r1_lista_de_strings_iteravel_retorna_resultado_por_elemento": "passed",
+  "test_gerado.py::test_r1_lista_com_elemento_nao_string_comparado_por_igualdade": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_docstring_exemplo_um_abre_sem_fecha_retorna_false": [
+   {
+    "brackets": "<"
+   }
+  ],
+  "test_gerado.py::test_r1_docstring_exemplo_par_simples_retorna_true": [
+   {
+    "brackets": "<>"
+   }
+  ],
+  "test_gerado.py::test_r1_docstring_exemplo_aninhado_e_sequencial_retorna_true": [
+   {
+    "brackets": "<<><>>"
+   }
+  ],
+  "test_gerado.py::test_r1_docstring_exemplo_fecha_antes_de_abrir_retorna_false": [
+   {
+    "brackets": "><<>"
+   }
+  ],
+  "test_gerado.py::test_r1_fechamento_sem_abertura_unico_retorna_false": [
+   {
+    "brackets": ">"
+   }
+  ],
+  "test_gerado.py::test_r1_fechamento_extra_apos_par_retorna_false": [
+   {
+    "brackets": "<>>"
+   }
+  ],
+  "test_gerado.py::test_r1_fechamento_no_meio_depois_de_abrir_mais_retorna_false": [
+   {
+    "brackets": "><"
+   }
+  ],
+  "test_gerado.py::test_r1_fechamento_negativo_seguido_de_abertura_retorna_false": [
+   {
+    "brackets": ">><<"
+   }
+  ],
+  "test_gerado.py::test_r1_profundidade_negativa_nao_se_recupera_retorna_false": [
+   {
+    "brackets": "><><"
+   }
+  ],
+  "test_gerado.py::test_r1_somente_aberturas_retorna_false": [
+   {
+    "brackets": "<<<"
+   }
+  ],
+  "test_gerado.py::test_r1_aberturas_excedentes_no_final_retorna_false": [
+   {
+    "brackets": "<><"
+   }
+  ],
+  "test_gerado.py::test_r1_aberturas_excedentes_com_aninhamento_retorna_false": [
+   {
+    "brackets": "<<><"
+   }
+  ],
+  "test_gerado.py::test_r1_par_isolado_retorna_true": [
+   {
+    "brackets": "<>"
+   }
+  ],
+  "test_gerado.py::test_r1_dois_pares_sequenciais_retorna_true": [
+   {
+    "brackets": "<><>"
+   }
+  ],
+  "test_gerado.py::test_r1_dois_pares_aninhados_retorna_true": [
+   {
+    "brackets": "<<>>"
+   }
+  ],
+  "test_gerado.py::test_r1_aninhamento_profundo_retorna_true": [
+   {
+    "brackets": "<<<>>>"
+   }
+  ],
+  "test_gerado.py::test_r1_mistura_aninhado_e_sequencial_retorna_true": [
+   {
+    "brackets": "<<><>>"
+   }
+  ],
+  "test_gerado.py::test_r1_limite_depth_zero_no_meio_permite_continuar": [
+   {
+    "brackets": "<><><>"
+   }
+  ],
+  "test_gerado.py::test_r1_limite_depth_um_antes_de_fechar_retorna_false": [
+   {
+    "brackets": "<"
+   }
+  ],
+  "test_gerado.py::test_r1_limite_depth_menos_um_exato_retorna_false": [
+   {
+    "brackets": ">"
+   }
+  ],
+  "test_gerado.py::test_r1_string_vazia_retorna_true": [
+   {
+    "brackets": ""
+   }
+  ],
+  "test_gerado.py::test_r1_caracteres_que_nao_sao_abertura_sao_tratados_como_fechamento": [
+   {
+    "brackets": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_caractere_nao_bracket_fecha_par_aberto": [
+   {
+    "brackets": "<x"
+   }
+  ],
+  "test_gerado.py::test_r1_espacos_sao_tratados_como_fechamento": [
+   {
+    "brackets": " "
+   }
+  ],
+  "test_gerado.py::test_r1_caractere_fechamento_maiusculo_nao_bracket_fecha": [
+   {
+    "brackets": "<Z"
+   }
+  ],
+  "test_gerado.py::test_r1_aceita_string_ja_com_caracteres_mistos_nao_canonicos": [
+   {
+    "brackets": "<<x>y>"
+   }
+  ],
+  "test_gerado.py::test_r1_parenteses_nao_sao_abertura_sao_fechamento": [
+   {
+    "brackets": "("
+   }
+  ],
+  "test_gerado.py::test_r1_par_de_parenteses_puro_retorna_false": [
+   {
+    "brackets": "()"
+   }
+  ],
+  "test_gerado.py::test_r1_none_levanta_type_error": [
+   {
+    "brackets": null
+   }
+  ],
+  "test_gerado.py::test_r1_inteiro_levanta_type_error": [
+   {
+    "brackets": 123
+   }
+  ],
+  "test_gerado.py::test_r1_lista_de_strings_iteravel_retorna_resultado_por_elemento": [
+   {
+    "brackets": [
+     "<",
+     ">"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lista_com_elemento_nao_string_comparado_por_igualdade": [
+   {
+    "brackets": [
+     1
+    ]
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 12,
+  "equivalentes": 0,
+  "mortos": 12,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

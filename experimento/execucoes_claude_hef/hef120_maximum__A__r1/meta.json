@@ -1,0 +1,20 @@
+{
+ "run_id": "hef120_maximum__A__r1",
+ "funcao": "hef120_maximum",
+ "condicao": "A",
+ "repeticao": 1,
+ "piloto": false,
+ "provedor": "anthropic",
+ "modelo": "claude-haiku-5-5",
+ "temperatura": null,
+ "max_chamadas": 3,
+ "versao_prompts": "63328cdf9f",
+ "versao_regressao": null,
+ "data": "2026-11-28T23:27:59",
+ "status": "ok",
+ "chamadas": 1,
+ "tokens_entrada": 1023,
+ "tokens_saida": 1434,
+ "tempo_modelo_s": 5.26,
+ "tempo_total_s": 5.26
+}

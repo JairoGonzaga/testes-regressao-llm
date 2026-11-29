@@ -1,0 +1,284 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 36,
+ "n_validos": 36,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_docstring_retorna_14": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_x_maior_que_y_retorna_menos_1": "passed",
+  "test_gerado.py::test_r1_x_maior_que_y_retorna_menos_1": "passed",
+  "test_gerado.py::test_r1_x_maior_que_y_por_um_retorna_menos_1": "passed",
+  "test_gerado.py::test_r1_x_maior_que_y_com_y_par_retorna_menos_1": "passed",
+  "test_gerado.py::test_r1_x_maior_que_y_ambos_pares_retorna_menos_1": "passed",
+  "test_gerado.py::test_r1_y_par_igual_a_x_retorna_y": "passed",
+  "test_gerado.py::test_r1_y_par_maior_que_x_retorna_y": "passed",
+  "test_gerado.py::test_r1_y_par_intervalo_amplo_retorna_y": "passed",
+  "test_gerado.py::test_r1_y_zero_par_retorna_zero": "passed",
+  "test_gerado.py::test_r1_y_zero_com_x_negativo_retorna_zero": "passed",
+  "test_gerado.py::test_r1_y_par_negativo_retorna_y": "passed",
+  "test_gerado.py::test_r1_y_par_grande_retorna_y": "passed",
+  "test_gerado.py::test_r1_y_par_com_x_igual_a_y_menos_dois_retorna_y": "passed",
+  "test_gerado.py::test_r1_y_impar_igual_a_x_retorna_menos_1": "passed",
+  "test_gerado.py::test_r1_um_igual_a_um_retorna_menos_1": "passed",
+  "test_gerado.py::test_r1_negativo_impar_igual_a_x_retorna_menos_1": "passed",
+  "test_gerado.py::test_r1_y_impar_maior_que_x_retorna_y_menos_1": "passed",
+  "test_gerado.py::test_r1_y_impar_com_x_um_abaixo_retorna_y_menos_1": "passed",
+  "test_gerado.py::test_r1_y_impar_com_x_igual_a_y_menos_dois_retorna_y_menos_1": "passed",
+  "test_gerado.py::test_r1_y_impar_com_intervalo_amplo_retorna_y_menos_1": "passed",
+  "test_gerado.py::test_r1_y_um_com_x_zero_retorna_zero": "passed",
+  "test_gerado.py::test_r1_y_impar_negativo_com_x_menor_retorna_y_menos_1": "passed",
+  "test_gerado.py::test_r1_y_impar_negativo_com_x_igual_a_y_menos_1_retorna_y_menos_1": "passed",
+  "test_gerado.py::test_r1_y_impar_grande_retorna_y_menos_1": "passed",
+  "test_gerado.py::test_r1_limite_x_igual_y_par_retorna_y": "passed",
+  "test_gerado.py::test_r1_limite_x_igual_y_impar_retorna_menos_1": "passed",
+  "test_gerado.py::test_r1_limite_x_um_abaixo_de_y_par_retorna_y": "passed",
+  "test_gerado.py::test_r1_limite_x_um_abaixo_de_y_impar_retorna_y_menos_1": "passed",
+  "test_gerado.py::test_r1_limite_x_um_acima_de_y_retorna_menos_1": "passed",
+  "test_gerado.py::test_r1_ambos_zero_retorna_zero": "passed",
+  "test_gerado.py::test_r1_x_negativo_y_zero_retorna_zero": "passed",
+  "test_gerado.py::test_r1_x_zero_y_negativo_retorna_menos_1": "passed",
+  "test_gerado.py::test_r1_ambos_negativos_com_x_maior_retorna_menos_1": "passed",
+  "test_gerado.py::test_r1_intervalo_negativo_que_cruza_zero_retorna_y_menos_1_quando_impar": "passed",
+  "test_gerado.py::test_r1_y_impar_negativo_sem_par_no_intervalo_retorna_y_menos_1": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_docstring_retorna_14": [
+   {
+    "x": 12,
+    "y": 15
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_x_maior_que_y_retorna_menos_1": [
+   {
+    "x": 13,
+    "y": 12
+   }
+  ],
+  "test_gerado.py::test_r1_x_maior_que_y_retorna_menos_1": [
+   {
+    "x": 5,
+    "y": 3
+   }
+  ],
+  "test_gerado.py::test_r1_x_maior_que_y_por_um_retorna_menos_1": [
+   {
+    "x": 4,
+    "y": 3
+   }
+  ],
+  "test_gerado.py::test_r1_x_maior_que_y_com_y_par_retorna_menos_1": [
+   {
+    "x": 10,
+    "y": 8
+   }
+  ],
+  "test_gerado.py::test_r1_x_maior_que_y_ambos_pares_retorna_menos_1": [
+   {
+    "x": 14,
+    "y": 12
+   }
+  ],
+  "test_gerado.py::test_r1_y_par_igual_a_x_retorna_y": [
+   {
+    "x": 4,
+    "y": 4
+   }
+  ],
+  "test_gerado.py::test_r1_y_par_maior_que_x_retorna_y": [
+   {
+    "x": 3,
+    "y": 6
+   }
+  ],
+  "test_gerado.py::test_r1_y_par_intervalo_amplo_retorna_y": [
+   {
+    "x": 1,
+    "y": 10
+   }
+  ],
+  "test_gerado.py::test_r1_y_zero_par_retorna_zero": [
+   {
+    "x": 0,
+    "y": 0
+   }
+  ],
+  "test_gerado.py::test_r1_y_zero_com_x_negativo_retorna_zero": [
+   {
+    "x": -4,
+    "y": 0
+   }
+  ],
+  "test_gerado.py::test_r1_y_par_negativo_retorna_y": [
+   {
+    "x": -6,
+    "y": -4
+   }
+  ],
+  "test_gerado.py::test_r1_y_par_grande_retorna_y": [
+   {
+    "x": 1,
+    "y": 1000000
+   }
+  ],
+  "test_gerado.py::test_r1_y_par_com_x_igual_a_y_menos_dois_retorna_y": [
+   {
+    "x": 6,
+    "y": 8
+   }
+  ],
+  "test_gerado.py::test_r1_y_impar_igual_a_x_retorna_menos_1": [
+   {
+    "x": 3,
+    "y": 3
+   }
+  ],
+  "test_gerado.py::test_r1_um_igual_a_um_retorna_menos_1": [
+   {
+    "x": 1,
+    "y": 1
+   }
+  ],
+  "test_gerado.py::test_r1_negativo_impar_igual_a_x_retorna_menos_1": [
+   {
+    "x": -3,
+    "y": -3
+   }
+  ],
+  "test_gerado.py::test_r1_y_impar_maior_que_x_retorna_y_menos_1": [
+   {
+    "x": 12,
+    "y": 15
+   }
+  ],
+  "test_gerado.py::test_r1_y_impar_com_x_um_abaixo_retorna_y_menos_1": [
+   {
+    "x": 4,
+    "y": 5
+   }
+  ],
+  "test_gerado.py::test_r1_y_impar_com_x_igual_a_y_menos_dois_retorna_y_menos_1": [
+   {
+    "x": 3,
+    "y": 5
+   }
+  ],
+  "test_gerado.py::test_r1_y_impar_com_intervalo_amplo_retorna_y_menos_1": [
+   {
+    "x": 1,
+    "y": 9
+   }
+  ],
+  "test_gerado.py::test_r1_y_um_com_x_zero_retorna_zero": [
+   {
+    "x": 0,
+    "y": 1
+   }
+  ],
+  "test_gerado.py::test_r1_y_impar_negativo_com_x_menor_retorna_y_menos_1": [
+   {
+    "x": -5,
+    "y": -3
+   }
+  ],
+  "test_gerado.py::test_r1_y_impar_negativo_com_x_igual_a_y_menos_1_retorna_y_menos_1": [
+   {
+    "x": -4,
+    "y": -3
+   }
+  ],
+  "test_gerado.py::test_r1_y_impar_grande_retorna_y_menos_1": [
+   {
+    "x": 2,
+    "y": 999999
+   }
+  ],
+  "test_gerado.py::test_r1_limite_x_igual_y_par_retorna_y": [
+   {
+    "x": 8,
+    "y": 8
+   }
+  ],
+  "test_gerado.py::test_r1_limite_x_igual_y_impar_retorna_menos_1": [
+   {
+    "x": 7,
+    "y": 7
+   }
+  ],
+  "test_gerado.py::test_r1_limite_x_um_abaixo_de_y_par_retorna_y": [
+   {
+    "x": 7,
+    "y": 8
+   }
+  ],
+  "test_gerado.py::test_r1_limite_x_um_abaixo_de_y_impar_retorna_y_menos_1": [
+   {
+    "x": 6,
+    "y": 7
+   }
+  ],
+  "test_gerado.py::test_r1_limite_x_um_acima_de_y_retorna_menos_1": [
+   {
+    "x": 9,
+    "y": 8
+   }
+  ],
+  "test_gerado.py::test_r1_ambos_zero_retorna_zero": [
+   {
+    "x": 0,
+    "y": 0
+   }
+  ],
+  "test_gerado.py::test_r1_x_negativo_y_zero_retorna_zero": [
+   {
+    "x": -1,
+    "y": 0
+   }
+  ],
+  "test_gerado.py::test_r1_x_zero_y_negativo_retorna_menos_1": [
+   {
+    "x": 0,
+    "y": -1
+   }
+  ],
+  "test_gerado.py::test_r1_ambos_negativos_com_x_maior_retorna_menos_1": [
+   {
+    "x": -2,
+    "y": -4
+   }
+  ],
+  "test_gerado.py::test_r1_intervalo_negativo_que_cruza_zero_retorna_y_menos_1_quando_impar": [
+   {
+    "x": -3,
+    "y": -1
+   }
+  ],
+  "test_gerado.py::test_r1_y_impar_negativo_sem_par_no_intervalo_retorna_y_menos_1": [
+   {
+    "x": -3,
+    "y": -1
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 10,
+  "equivalentes": 0,
+  "mortos": 10,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

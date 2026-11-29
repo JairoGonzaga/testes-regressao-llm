@@ -1,0 +1,768 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 20,
+ "n_validos": 20,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_1": "passed",
+  "test_gerado.py::test_r1_exemplo_2": "passed",
+  "test_gerado.py::test_r1_exemplo_3_sem_agua": "passed",
+  "test_gerado.py::test_r1_poco_com_uma_unidade_capacidade_maxima": "passed",
+  "test_gerado.py::test_r1_poco_com_exatamente_capacidade_uma_descida": "passed",
+  "test_gerado.py::test_r1_poco_um_acima_da_capacidade_duas_descidas": "passed",
+  "test_gerado.py::test_r1_capacidade_um_conta_cada_unidade": "passed",
+  "test_gerado.py::test_r1_multiplos_pocos_somam_descidas": "passed",
+  "test_gerado.py::test_r1_poco_vazio_nao_gera_descida": "passed",
+  "test_gerado.py::test_r1_grade_minima_uma_celula_com_agua": "passed",
+  "test_gerado.py::test_r1_grade_minima_uma_celula_sem_agua": "passed",
+  "test_gerado.py::test_r1_grade_maxima_100_pocos": "passed",
+  "test_gerado.py::test_r1_grade_maxima_100_colunas_capacidade_maxima": "passed",
+  "test_gerado.py::test_r1_capacidade_nos_limites_com_grade_vazia[1]": "passed",
+  "test_gerado.py::test_r1_capacidade_nos_limites_com_grade_vazia[10]": "passed",
+  "test_gerado.py::test_r1_capacidade_varia_descidas_de_um_poco_de_sete_unidades[1-7]": "passed",
+  "test_gerado.py::test_r1_capacidade_varia_descidas_de_um_poco_de_sete_unidades[2-4]": "passed",
+  "test_gerado.py::test_r1_capacidade_varia_descidas_de_um_poco_de_sete_unidades[3-3]": "passed",
+  "test_gerado.py::test_r1_capacidade_varia_descidas_de_um_poco_de_sete_unidades[7-1]": "passed",
+  "test_gerado.py::test_r1_capacidade_varia_descidas_de_um_poco_de_sete_unidades[10-1]": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_1": [
+   {
+    "grid": [
+     [
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      1,
+      1
+     ]
+    ],
+    "capacity": 1
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_2": [
+   {
+    "grid": [
+     [
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      1
+     ]
+    ],
+    "capacity": 2
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_3_sem_agua": [
+   {
+    "grid": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "capacity": 5
+   }
+  ],
+  "test_gerado.py::test_r1_poco_com_uma_unidade_capacidade_maxima": [
+   {
+    "grid": [
+     [
+      1
+     ]
+    ],
+    "capacity": 10
+   }
+  ],
+  "test_gerado.py::test_r1_poco_com_exatamente_capacidade_uma_descida": [
+   {
+    "grid": [
+     [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    ],
+    "capacity": 10
+   }
+  ],
+  "test_gerado.py::test_r1_poco_um_acima_da_capacidade_duas_descidas": [
+   {
+    "grid": [
+     [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    ],
+    "capacity": 10
+   }
+  ],
+  "test_gerado.py::test_r1_capacidade_um_conta_cada_unidade": [
+   {
+    "grid": [
+     [
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    ],
+    "capacity": 1
+   }
+  ],
+  "test_gerado.py::test_r1_multiplos_pocos_somam_descidas": [
+   {
+    "grid": [
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1
+     ]
+    ],
+    "capacity": 2
+   }
+  ],
+  "test_gerado.py::test_r1_poco_vazio_nao_gera_descida": [
+   {
+    "grid": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      0
+     ]
+    ],
+    "capacity": 1
+   }
+  ],
+  "test_gerado.py::test_r1_grade_minima_uma_celula_com_agua": [
+   {
+    "grid": [
+     [
+      1
+     ]
+    ],
+    "capacity": 1
+   }
+  ],
+  "test_gerado.py::test_r1_grade_minima_uma_celula_sem_agua": [
+   {
+    "grid": [
+     [
+      0
+     ]
+    ],
+    "capacity": 1
+   }
+  ],
+  "test_gerado.py::test_r1_grade_maxima_100_pocos": [
+   {
+    "grid": [
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ],
+     [
+      1
+     ]
+    ],
+    "capacity": 1
+   }
+  ],
+  "test_gerado.py::test_r1_grade_maxima_100_colunas_capacidade_maxima": [
+   {
+    "grid": [
+     [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    ],
+    "capacity": 10
+   }
+  ],
+  "test_gerado.py::test_r1_capacidade_nos_limites_com_grade_vazia[1]": [
+   {
+    "grid": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "capacity": 1
+   }
+  ],
+  "test_gerado.py::test_r1_capacidade_nos_limites_com_grade_vazia[10]": [
+   {
+    "grid": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "capacity": 10
+   }
+  ],
+  "test_gerado.py::test_r1_capacidade_varia_descidas_de_um_poco_de_sete_unidades[1-7]": [
+   {
+    "grid": [
+     [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    ],
+    "capacity": 1
+   }
+  ],
+  "test_gerado.py::test_r1_capacidade_varia_descidas_de_um_poco_de_sete_unidades[2-4]": [
+   {
+    "grid": [
+     [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    ],
+    "capacity": 2
+   }
+  ],
+  "test_gerado.py::test_r1_capacidade_varia_descidas_de_um_poco_de_sete_unidades[3-3]": [
+   {
+    "grid": [
+     [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    ],
+    "capacity": 3
+   }
+  ],
+  "test_gerado.py::test_r1_capacidade_varia_descidas_de_um_poco_de_sete_unidades[7-1]": [
+   {
+    "grid": [
+     [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    ],
+    "capacity": 7
+   }
+  ],
+  "test_gerado.py::test_r1_capacidade_varia_descidas_de_um_poco_de_sete_unidades[10-1]": [
+   {
+    "grid": [
+     [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    ],
+    "capacity": 10
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": null,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 2,
+  "equivalentes": 1,
+  "mortos": 1,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

@@ -1,0 +1,21 @@
+{
+ "run_id": "hef045_triangle_area__RS__r1",
+ "funcao": "hef045_triangle_area",
+ "condicao": "RS",
+ "repeticao": 1,
+ "piloto": false,
+ "provedor": "anthropic",
+ "modelo": "claude-haiku-5-5",
+ "temperatura": null,
+ "max_chamadas": 3,
+ "versao_prompts": "63328cdf9f",
+ "versao_regressao": "96ca3dde2e",
+ "data": "2026-11-28T23:07:22",
+ "status": "ok",
+ "chamadas": 1,
+ "tokens_entrada": 752,
+ "tokens_saida": 998,
+ "tempo_modelo_s": 3.54,
+ "tempo_total_s": 10.95,
+ "origem": "hef045_triangle_area__RA__r1"
+}

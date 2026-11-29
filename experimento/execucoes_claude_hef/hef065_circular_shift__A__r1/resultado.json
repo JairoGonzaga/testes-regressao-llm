@@ -1,0 +1,116 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 12,
+ "n_validos": 12,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_shift_1_two_digits": "passed",
+  "test_gerado.py::test_r1_shift_2_two_digits_equals_number_of_digits": "passed",
+  "test_gerado.py::test_r1_shift_greater_than_digits_returns_reversed": "passed",
+  "test_gerado.py::test_r1_shift_much_greater_than_digits_returns_reversed": "passed",
+  "test_gerado.py::test_r1_shift_zero_keeps_digits": "passed",
+  "test_gerado.py::test_r1_result_is_string": "passed",
+  "test_gerado.py::test_r1_three_digits_shift_1": "passed",
+  "test_gerado.py::test_r1_three_digits_shift_2": "passed",
+  "test_gerado.py::test_r1_three_digits_shift_equals_digits": "passed",
+  "test_gerado.py::test_r1_three_digits_shift_greater_than_digits_returns_reversed": "passed",
+  "test_gerado.py::test_r1_single_digit_shift_1_returns_reversed": "passed",
+  "test_gerado.py::test_r1_single_digit_shift_greater_than_digits_returns_reversed": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_shift_1_two_digits": [
+   {
+    "x": 12,
+    "shift": 1
+   }
+  ],
+  "test_gerado.py::test_r1_shift_2_two_digits_equals_number_of_digits": [
+   {
+    "x": 12,
+    "shift": 2
+   }
+  ],
+  "test_gerado.py::test_r1_shift_greater_than_digits_returns_reversed": [
+   {
+    "x": 12,
+    "shift": 3
+   }
+  ],
+  "test_gerado.py::test_r1_shift_much_greater_than_digits_returns_reversed": [
+   {
+    "x": 12,
+    "shift": 100
+   }
+  ],
+  "test_gerado.py::test_r1_shift_zero_keeps_digits": [
+   {
+    "x": 12,
+    "shift": 0
+   }
+  ],
+  "test_gerado.py::test_r1_result_is_string": [
+   {
+    "x": 12,
+    "shift": 1
+   }
+  ],
+  "test_gerado.py::test_r1_three_digits_shift_1": [
+   {
+    "x": 123,
+    "shift": 1
+   }
+  ],
+  "test_gerado.py::test_r1_three_digits_shift_2": [
+   {
+    "x": 123,
+    "shift": 2
+   }
+  ],
+  "test_gerado.py::test_r1_three_digits_shift_equals_digits": [
+   {
+    "x": 123,
+    "shift": 3
+   }
+  ],
+  "test_gerado.py::test_r1_three_digits_shift_greater_than_digits_returns_reversed": [
+   {
+    "x": 123,
+    "shift": 4
+   }
+  ],
+  "test_gerado.py::test_r1_single_digit_shift_1_returns_reversed": [
+   {
+    "x": 7,
+    "shift": 1
+   }
+  ],
+  "test_gerado.py::test_r1_single_digit_shift_greater_than_digits_returns_reversed": [
+   {
+    "x": 7,
+    "shift": 2
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 5,
+  "equivalentes": 0,
+  "mortos": 5,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

@@ -1,0 +1,11 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_r1_inteiros_aceitos_como_entrada_true"
+  ],
+  "erro": null,
+  "mutantes_retorno": 2,
+  "sobreviventes_retorno": []
+ }
+]

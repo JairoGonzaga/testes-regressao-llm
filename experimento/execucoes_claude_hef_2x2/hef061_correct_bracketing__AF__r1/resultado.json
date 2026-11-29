@@ -1,0 +1,152 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 20,
+ "n_validos": 20,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_single_open_bracket_is_false": "passed",
+  "test_gerado.py::test_r1_simple_pair_is_true": "passed",
+  "test_gerado.py::test_r1_nested_pairs_is_true": "passed",
+  "test_gerado.py::test_r1_closing_before_opening_is_false": "passed",
+  "test_gerado.py::test_r1_single_closing_bracket_is_false": "passed",
+  "test_gerado.py::test_r1_multiple_open_brackets_without_closing_is_false": "passed",
+  "test_gerado.py::test_r1_more_closing_than_opening_is_false": "passed",
+  "test_gerado.py::test_r1_extra_opening_at_end_is_false": "passed",
+  "test_gerado.py::test_r1_sequential_pairs_is_true": "passed",
+  "test_gerado.py::test_r1_deeply_nested_is_true": "passed",
+  "test_gerado.py::test_r1_deeply_nested_missing_one_closing_is_false": "passed",
+  "test_gerado.py::test_r1_closing_first_with_balanced_count_is_false": "passed",
+  "test_gerado.py::test_r1_parametrized_docstring_and_boundary_cases[(-False]": "passed",
+  "test_gerado.py::test_r1_parametrized_docstring_and_boundary_cases[()-True]": "passed",
+  "test_gerado.py::test_r1_parametrized_docstring_and_boundary_cases[(()())-True]": "passed",
+  "test_gerado.py::test_r1_parametrized_docstring_and_boundary_cases[)(()-False]": "passed",
+  "test_gerado.py::test_r1_parametrized_docstring_and_boundary_cases[)-False]": "passed",
+  "test_gerado.py::test_r1_parametrized_docstring_and_boundary_cases[(((-False]": "passed",
+  "test_gerado.py::test_r1_parametrized_docstring_and_boundary_cases[())-False]": "passed",
+  "test_gerado.py::test_r1_parametrized_docstring_and_boundary_cases[()(-False]": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_single_open_bracket_is_false": [
+   {
+    "brackets": "("
+   }
+  ],
+  "test_gerado.py::test_r1_simple_pair_is_true": [
+   {
+    "brackets": "()"
+   }
+  ],
+  "test_gerado.py::test_r1_nested_pairs_is_true": [
+   {
+    "brackets": "(()())"
+   }
+  ],
+  "test_gerado.py::test_r1_closing_before_opening_is_false": [
+   {
+    "brackets": ")(()"
+   }
+  ],
+  "test_gerado.py::test_r1_single_closing_bracket_is_false": [
+   {
+    "brackets": ")"
+   }
+  ],
+  "test_gerado.py::test_r1_multiple_open_brackets_without_closing_is_false": [
+   {
+    "brackets": "((("
+   }
+  ],
+  "test_gerado.py::test_r1_more_closing_than_opening_is_false": [
+   {
+    "brackets": "())"
+   }
+  ],
+  "test_gerado.py::test_r1_extra_opening_at_end_is_false": [
+   {
+    "brackets": "()("
+   }
+  ],
+  "test_gerado.py::test_r1_sequential_pairs_is_true": [
+   {
+    "brackets": "()()()"
+   }
+  ],
+  "test_gerado.py::test_r1_deeply_nested_is_true": [
+   {
+    "brackets": "((((()))))"
+   }
+  ],
+  "test_gerado.py::test_r1_deeply_nested_missing_one_closing_is_false": [
+   {
+    "brackets": "((((())))"
+   }
+  ],
+  "test_gerado.py::test_r1_closing_first_with_balanced_count_is_false": [
+   {
+    "brackets": ")()("
+   }
+  ],
+  "test_gerado.py::test_r1_parametrized_docstring_and_boundary_cases[(-False]": [
+   {
+    "brackets": "("
+   }
+  ],
+  "test_gerado.py::test_r1_parametrized_docstring_and_boundary_cases[()-True]": [
+   {
+    "brackets": "()"
+   }
+  ],
+  "test_gerado.py::test_r1_parametrized_docstring_and_boundary_cases[(()())-True]": [
+   {
+    "brackets": "(()())"
+   }
+  ],
+  "test_gerado.py::test_r1_parametrized_docstring_and_boundary_cases[)(()-False]": [
+   {
+    "brackets": ")(()"
+   }
+  ],
+  "test_gerado.py::test_r1_parametrized_docstring_and_boundary_cases[)-False]": [
+   {
+    "brackets": ")"
+   }
+  ],
+  "test_gerado.py::test_r1_parametrized_docstring_and_boundary_cases[(((-False]": [
+   {
+    "brackets": "((("
+   }
+  ],
+  "test_gerado.py::test_r1_parametrized_docstring_and_boundary_cases[())-False]": [
+   {
+    "brackets": "())"
+   }
+  ],
+  "test_gerado.py::test_r1_parametrized_docstring_and_boundary_cases[()(-False]": [
+   {
+    "brackets": "()("
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 12,
+  "equivalentes": 0,
+  "mortos": 12,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

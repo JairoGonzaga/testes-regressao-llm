@@ -1,0 +1,116 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 14,
+ "n_validos": 14,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplos_da_docstring[5-esperado0]": "passed",
+  "test_gerado.py::test_r1_exemplos_da_docstring[11-esperado1]": "passed",
+  "test_gerado.py::test_r1_exemplos_da_docstring[20-esperado2]": "passed",
+  "test_gerado.py::test_r1_exemplos_da_docstring[18-esperado3]": "passed",
+  "test_gerado.py::test_r1_zero_retorna_lista_vazia": "passed",
+  "test_gerado.py::test_r1_um_retorna_lista_vazia": "passed",
+  "test_gerado.py::test_r1_dois_retorna_lista_vazia_pois_primo_deve_ser_menor_que_n": "passed",
+  "test_gerado.py::test_r1_tres_retorna_apenas_dois": "passed",
+  "test_gerado.py::test_r1_quatro_inclui_primo_imediatamente_abaixo_do_limite": "passed",
+  "test_gerado.py::test_r1_limite_em_primo_exclui_o_proprio_primo": "passed",
+  "test_gerado.py::test_r1_limite_logo_apos_primo_inclui_o_primo": "passed",
+  "test_gerado.py::test_r1_resultado_contem_apenas_primos_e_todos_menores_que_n": "passed",
+  "test_gerado.py::test_r1_resultado_e_lista_ordenada_crescente": "passed",
+  "test_gerado.py::test_r1_retorna_lista": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplos_da_docstring[5-esperado0]": [
+   {
+    "n": 5
+   }
+  ],
+  "test_gerado.py::test_r1_exemplos_da_docstring[11-esperado1]": [
+   {
+    "n": 11
+   }
+  ],
+  "test_gerado.py::test_r1_exemplos_da_docstring[20-esperado2]": [
+   {
+    "n": 20
+   }
+  ],
+  "test_gerado.py::test_r1_exemplos_da_docstring[18-esperado3]": [
+   {
+    "n": 18
+   }
+  ],
+  "test_gerado.py::test_r1_zero_retorna_lista_vazia": [
+   {
+    "n": 0
+   }
+  ],
+  "test_gerado.py::test_r1_um_retorna_lista_vazia": [
+   {
+    "n": 1
+   }
+  ],
+  "test_gerado.py::test_r1_dois_retorna_lista_vazia_pois_primo_deve_ser_menor_que_n": [
+   {
+    "n": 2
+   }
+  ],
+  "test_gerado.py::test_r1_tres_retorna_apenas_dois": [
+   {
+    "n": 3
+   }
+  ],
+  "test_gerado.py::test_r1_quatro_inclui_primo_imediatamente_abaixo_do_limite": [
+   {
+    "n": 4
+   }
+  ],
+  "test_gerado.py::test_r1_limite_em_primo_exclui_o_proprio_primo": [
+   {
+    "n": 7
+   }
+  ],
+  "test_gerado.py::test_r1_limite_logo_apos_primo_inclui_o_primo": [
+   {
+    "n": 8
+   }
+  ],
+  "test_gerado.py::test_r1_resultado_contem_apenas_primos_e_todos_menores_que_n": [
+   {
+    "n": 50
+   }
+  ],
+  "test_gerado.py::test_r1_resultado_e_lista_ordenada_crescente": [
+   {
+    "n": 30
+   }
+  ],
+  "test_gerado.py::test_r1_retorna_lista": [
+   {
+    "n": 10
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 7,
+  "equivalentes": 0,
+  "mortos": 7,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

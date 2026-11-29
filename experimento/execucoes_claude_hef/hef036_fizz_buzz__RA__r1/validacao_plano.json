@@ -1,0 +1,15 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_r1_n_77_exclui_77_mas_inclui_66_e_outros_retorna_1",
+   "test_r1_n_117_inclui_multiplo_13_com_7_retorna_4",
+   "test_r1_n_118_inclui_117_retorna_3",
+   "test_r1_n_200_valor_fixado_do_codigo_atual",
+   "test_r1_n_1000_valor_fixado_do_codigo_atual"
+  ],
+  "erro": null,
+  "mutantes_retorno": 7,
+  "sobreviventes_retorno": []
+ }
+]

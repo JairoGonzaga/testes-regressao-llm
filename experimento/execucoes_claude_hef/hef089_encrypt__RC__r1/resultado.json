@@ -1,0 +1,194 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 26,
+ "n_validos": 26,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_hi": "passed",
+  "test_gerado.py::test_r1_exemplo_asdfghjkl": "passed",
+  "test_gerado.py::test_r1_exemplo_gf": "passed",
+  "test_gerado.py::test_r1_exemplo_et": "passed",
+  "test_gerado.py::test_r1_letra_a_desloca_para_e": "passed",
+  "test_gerado.py::test_r1_letra_z_faz_wraparound_para_d": "passed",
+  "test_gerado.py::test_r1_letra_w_limite_inferior_do_wraparound": "passed",
+  "test_gerado.py::test_r1_letra_v_logo_antes_do_wraparound": "passed",
+  "test_gerado.py::test_r1_letra_x_primeira_com_wraparound_para_b": "passed",
+  "test_gerado.py::test_r1_todas_as_letras_minusculas": "passed",
+  "test_gerado.py::test_r1_alfabeto_rotacionado_por_quatro_e_sem_perda": "passed",
+  "test_gerado.py::test_r1_string_vazia_retorna_vazia": "passed",
+  "test_gerado.py::test_r1_espaco_e_preservado": "passed",
+  "test_gerado.py::test_r1_letra_maiuscula_nao_e_cifrada": "passed",
+  "test_gerado.py::test_r1_maiusculas_misturadas_com_minusculas": "passed",
+  "test_gerado.py::test_r1_digitos_sao_preservados": "passed",
+  "test_gerado.py::test_r1_pontuacao_e_preservada": "passed",
+  "test_gerado.py::test_r1_caracteres_nao_ascii_sao_preservados": "passed",
+  "test_gerado.py::test_r1_mistura_letras_e_simbolos": "passed",
+  "test_gerado.py::test_r1_um_unico_caractere_nao_letra": "passed",
+  "test_gerado.py::test_r1_cadeia_longa_repetida": "passed",
+  "test_gerado.py::test_r1_cadeia_com_quebra_de_linha": "passed",
+  "test_gerado.py::test_r1_cadeia_com_tabulacao": "passed",
+  "test_gerado.py::test_r1_entrada_none_levanta_type_error": "passed",
+  "test_gerado.py::test_r1_entrada_inteiro_levanta_type_error": "passed",
+  "test_gerado.py::test_r1_entrada_bytes_levanta_type_error": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_hi": [
+   {
+    "s": "hi"
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_asdfghjkl": [
+   {
+    "s": "asdfghjkl"
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_gf": [
+   {
+    "s": "gf"
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_et": [
+   {
+    "s": "et"
+   }
+  ],
+  "test_gerado.py::test_r1_letra_a_desloca_para_e": [
+   {
+    "s": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_letra_z_faz_wraparound_para_d": [
+   {
+    "s": "z"
+   }
+  ],
+  "test_gerado.py::test_r1_letra_w_limite_inferior_do_wraparound": [
+   {
+    "s": "w"
+   }
+  ],
+  "test_gerado.py::test_r1_letra_v_logo_antes_do_wraparound": [
+   {
+    "s": "v"
+   }
+  ],
+  "test_gerado.py::test_r1_letra_x_primeira_com_wraparound_para_b": [
+   {
+    "s": "x"
+   }
+  ],
+  "test_gerado.py::test_r1_todas_as_letras_minusculas": [
+   {
+    "s": "abcdefghijklmnopqrstuvwxyz"
+   }
+  ],
+  "test_gerado.py::test_r1_alfabeto_rotacionado_por_quatro_e_sem_perda": [
+   {
+    "s": "abcdefghijklmnopqrstuvwxyz"
+   }
+  ],
+  "test_gerado.py::test_r1_string_vazia_retorna_vazia": [
+   {
+    "s": ""
+   }
+  ],
+  "test_gerado.py::test_r1_espaco_e_preservado": [
+   {
+    "s": " "
+   }
+  ],
+  "test_gerado.py::test_r1_letra_maiuscula_nao_e_cifrada": [
+   {
+    "s": "A"
+   }
+  ],
+  "test_gerado.py::test_r1_maiusculas_misturadas_com_minusculas": [
+   {
+    "s": "Hi"
+   }
+  ],
+  "test_gerado.py::test_r1_digitos_sao_preservados": [
+   {
+    "s": "123"
+   }
+  ],
+  "test_gerado.py::test_r1_pontuacao_e_preservada": [
+   {
+    "s": "!?.,;:"
+   }
+  ],
+  "test_gerado.py::test_r1_caracteres_nao_ascii_sao_preservados": [
+   {
+    "s": "ação"
+   },
+   {
+    "s": "ç"
+   },
+   {
+    "s": "ã"
+   }
+  ],
+  "test_gerado.py::test_r1_mistura_letras_e_simbolos": [
+   {
+    "s": "a-z!"
+   }
+  ],
+  "test_gerado.py::test_r1_um_unico_caractere_nao_letra": [
+   {
+    "s": "@"
+   }
+  ],
+  "test_gerado.py::test_r1_cadeia_longa_repetida": [
+   {
+    "s": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+   }
+  ],
+  "test_gerado.py::test_r1_cadeia_com_quebra_de_linha": [
+   {
+    "s": "hi\nhi"
+   }
+  ],
+  "test_gerado.py::test_r1_cadeia_com_tabulacao": [
+   {
+    "s": "hi\tgf"
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_none_levanta_type_error": [
+   {
+    "s": null
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_inteiro_levanta_type_error": [
+   {
+    "s": 123
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_bytes_levanta_type_error": [
+   {
+    "s": "b'abc'"
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 11,
+  "equivalentes": 1,
+  "mortos": 10,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

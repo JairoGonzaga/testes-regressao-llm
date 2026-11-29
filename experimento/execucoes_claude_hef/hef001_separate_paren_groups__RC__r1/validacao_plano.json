@@ -1,0 +1,12 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_limite_profundidade_menos_um_nao_fecha",
+   "test_entrada_invalida_lista_levanta_erro"
+  ],
+  "erro": null,
+  "mutantes_retorno": 6,
+  "sobreviventes_retorno": []
+ }
+]

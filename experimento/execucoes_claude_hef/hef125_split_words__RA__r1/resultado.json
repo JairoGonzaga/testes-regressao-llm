@@ -1,0 +1,239 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 32,
+ "n_validos": 32,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_espaco_com_exclamacao": "passed",
+  "test_gerado.py::test_r1_espaco_simples_duas_palavras": "passed",
+  "test_gerado.py::test_r1_multiplos_espacos_consecutivos_sao_colapsados": "passed",
+  "test_gerado.py::test_r1_espaco_no_inicio_e_fim_removido": "passed",
+  "test_gerado.py::test_r1_espaco_com_virgula_prioriza_espaco": "passed",
+  "test_gerado.py::test_r1_palavra_unica_com_espaco_final": "passed",
+  "test_gerado.py::test_r1_apenas_espacos_retorna_lista_vazia": "passed",
+  "test_gerado.py::test_r1_exemplo_virgula_sem_espaco": "passed",
+  "test_gerado.py::test_r1_virgulas_multiplas": "passed",
+  "test_gerado.py::test_r1_virgulas_consecutivas_colapsam": "passed",
+  "test_gerado.py::test_r1_virgula_no_inicio_e_fim_ignorada": "passed",
+  "test_gerado.py::test_r1_apenas_virgulas_retorna_lista_vazia": "passed",
+  "test_gerado.py::test_r1_virgula_unica": "passed",
+  "test_gerado.py::test_r1_exemplo_abcdef_retorna_3": "passed",
+  "test_gerado.py::test_r1_string_vazia_retorna_zero": "passed",
+  "test_gerado.py::test_r1_somente_letra_a_retorna_zero": "passed",
+  "test_gerado.py::test_r1_somente_letra_b_retorna_um": "passed",
+  "test_gerado.py::test_r1_alfabeto_minusculo_completo": "passed",
+  "test_gerado.py::test_r1_maiusculas_nao_contam": "passed",
+  "test_gerado.py::test_r1_digitos_nao_contam": "passed",
+  "test_gerado.py::test_r1_caracteres_especiais_nao_contam": "passed",
+  "test_gerado.py::test_r1_mistura_minusculas_maiusculas_e_digitos": "passed",
+  "test_gerado.py::test_r1_tab_e_newline_sem_espaco_usam_contagem": "passed",
+  "test_gerado.py::test_r1_unicode_minuscula_acentuada_e_checada_por_ord": "passed",
+  "test_gerado.py::test_r1_unicode_minuscula_par_conta": "passed",
+  "test_gerado.py::test_limite_ord_par_vs_impar_fronteira_a_b": "passed",
+  "test_gerado.py::test_limite_ord_fronteira_y_z": "passed",
+  "test_gerado.py::test_limite_islower_fronteira_z_maiuscula_e_minuscula": "passed",
+  "test_gerado.py::test_limite_espaco_vs_sem_espaco_muda_caminho": "passed",
+  "test_gerado.py::test_limite_virgula_vs_sem_virgula_muda_caminho": "passed",
+  "test_gerado.py::test_invalido_none_levanta_type_error": "passed",
+  "test_gerado.py::test_invalido_int_levanta_type_error": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_espaco_com_exclamacao": [
+   {
+    "txt": "Hello world!"
+   }
+  ],
+  "test_gerado.py::test_r1_espaco_simples_duas_palavras": [
+   {
+    "txt": "abc def"
+   }
+  ],
+  "test_gerado.py::test_r1_multiplos_espacos_consecutivos_sao_colapsados": [
+   {
+    "txt": "a   b"
+   }
+  ],
+  "test_gerado.py::test_r1_espaco_no_inicio_e_fim_removido": [
+   {
+    "txt": "  abc def  "
+   }
+  ],
+  "test_gerado.py::test_r1_espaco_com_virgula_prioriza_espaco": [
+   {
+    "txt": "a,b c"
+   }
+  ],
+  "test_gerado.py::test_r1_palavra_unica_com_espaco_final": [
+   {
+    "txt": "abc "
+   }
+  ],
+  "test_gerado.py::test_r1_apenas_espacos_retorna_lista_vazia": [
+   {
+    "txt": "   "
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_virgula_sem_espaco": [
+   {
+    "txt": "Hello,world!"
+   }
+  ],
+  "test_gerado.py::test_r1_virgulas_multiplas": [
+   {
+    "txt": "a,b,c"
+   }
+  ],
+  "test_gerado.py::test_r1_virgulas_consecutivas_colapsam": [
+   {
+    "txt": "a,,b"
+   }
+  ],
+  "test_gerado.py::test_r1_virgula_no_inicio_e_fim_ignorada": [
+   {
+    "txt": ",a,b,"
+   }
+  ],
+  "test_gerado.py::test_r1_apenas_virgulas_retorna_lista_vazia": [
+   {
+    "txt": ",,,"
+   }
+  ],
+  "test_gerado.py::test_r1_virgula_unica": [
+   {
+    "txt": ","
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_abcdef_retorna_3": [
+   {
+    "txt": "abcdef"
+   }
+  ],
+  "test_gerado.py::test_r1_string_vazia_retorna_zero": [
+   {
+    "txt": ""
+   }
+  ],
+  "test_gerado.py::test_r1_somente_letra_a_retorna_zero": [
+   {
+    "txt": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_somente_letra_b_retorna_um": [
+   {
+    "txt": "b"
+   }
+  ],
+  "test_gerado.py::test_r1_alfabeto_minusculo_completo": [
+   {
+    "txt": "abcdefghijklmnopqrstuvwxyz"
+   }
+  ],
+  "test_gerado.py::test_r1_maiusculas_nao_contam": [
+   {
+    "txt": "ABCDEF"
+   }
+  ],
+  "test_gerado.py::test_r1_digitos_nao_contam": [
+   {
+    "txt": "2468"
+   }
+  ],
+  "test_gerado.py::test_r1_caracteres_especiais_nao_contam": [
+   {
+    "txt": "!@#$%"
+   }
+  ],
+  "test_gerado.py::test_r1_mistura_minusculas_maiusculas_e_digitos": [
+   {
+    "txt": "B2b"
+   }
+  ],
+  "test_gerado.py::test_r1_tab_e_newline_sem_espaco_usam_contagem": [
+   {
+    "txt": "b\nd"
+   }
+  ],
+  "test_gerado.py::test_r1_unicode_minuscula_acentuada_e_checada_por_ord": [
+   {
+    "txt": "é"
+   }
+  ],
+  "test_gerado.py::test_r1_unicode_minuscula_par_conta": [
+   {
+    "txt": "ö"
+   }
+  ],
+  "test_gerado.py::test_limite_ord_par_vs_impar_fronteira_a_b": [
+   {
+    "txt": "a"
+   },
+   {
+    "txt": "b"
+   }
+  ],
+  "test_gerado.py::test_limite_ord_fronteira_y_z": [
+   {
+    "txt": "y"
+   },
+   {
+    "txt": "z"
+   }
+  ],
+  "test_gerado.py::test_limite_islower_fronteira_z_maiuscula_e_minuscula": [
+   {
+    "txt": "Z"
+   },
+   {
+    "txt": "z"
+   }
+  ],
+  "test_gerado.py::test_limite_espaco_vs_sem_espaco_muda_caminho": [
+   {
+    "txt": "a b"
+   },
+   {
+    "txt": "ab"
+   }
+  ],
+  "test_gerado.py::test_limite_virgula_vs_sem_virgula_muda_caminho": [
+   {
+    "txt": "a,b"
+   },
+   {
+    "txt": "ab"
+   }
+  ],
+  "test_gerado.py::test_invalido_none_levanta_type_error": [
+   {
+    "txt": null
+   }
+  ],
+  "test_gerado.py::test_invalido_int_levanta_type_error": [
+   {
+    "txt": 123
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 11,
+  "equivalentes": 0,
+  "mortos": 11,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

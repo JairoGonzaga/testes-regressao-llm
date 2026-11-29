@@ -1,0 +1,128 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 12,
+ "n_validos": 12,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_148_412_retorna_16": "passed",
+  "test_gerado.py::test_r1_exemplo_19_28_retorna_72": "passed",
+  "test_gerado.py::test_r1_exemplo_2020_1851_retorna_0": "passed",
+  "test_gerado.py::test_r1_exemplo_14_negativo_15_retorna_20": "passed",
+  "test_gerado.py::test_r1_ambos_operandos_de_um_digito": "passed",
+  "test_gerado.py::test_r1_zero_como_unidade_resulta_em_zero": "passed",
+  "test_gerado.py::test_r1_zero_em_ambos_operandos": "passed",
+  "test_gerado.py::test_r1_unidade_zero_no_segundo_operando": "passed",
+  "test_gerado.py::test_r1_unidade_zero_no_primeiro_operando": "passed",
+  "test_gerado.py::test_r1_ambos_negativos_com_unidades_diferentes": "passed",
+  "test_gerado.py::test_r1_resultado_considera_apenas_unidades_nao_o_produto_completo": "passed",
+  "test_gerado.py::test_r1_numeros_grandes_usam_somente_unidade": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_148_412_retorna_16": [
+   {
+    "a": 148,
+    "b": 412
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_19_28_retorna_72": [
+   {
+    "a": 19,
+    "b": 28
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_2020_1851_retorna_0": [
+   {
+    "a": 2020,
+    "b": 1851
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_14_negativo_15_retorna_20": [
+   {
+    "a": 14,
+    "b": -15
+   }
+  ],
+  "test_gerado.py::test_r1_ambos_operandos_de_um_digito": [
+   {
+    "a": 3,
+    "b": 7
+   },
+   {
+    "a": 9,
+    "b": 9
+   }
+  ],
+  "test_gerado.py::test_r1_zero_como_unidade_resulta_em_zero": [
+   {
+    "a": 10,
+    "b": 25
+   },
+   {
+    "a": 7,
+    "b": 30
+   }
+  ],
+  "test_gerado.py::test_r1_zero_em_ambos_operandos": [
+   {
+    "a": 0,
+    "b": 0
+   }
+  ],
+  "test_gerado.py::test_r1_unidade_zero_no_segundo_operando": [
+   {
+    "a": 45,
+    "b": 100
+   }
+  ],
+  "test_gerado.py::test_r1_unidade_zero_no_primeiro_operando": [
+   {
+    "a": 100,
+    "b": 45
+   }
+  ],
+  "test_gerado.py::test_r1_ambos_negativos_com_unidades_diferentes": [
+   {
+    "a": -148,
+    "b": -412
+   }
+  ],
+  "test_gerado.py::test_r1_resultado_considera_apenas_unidades_nao_o_produto_completo": [
+   {
+    "a": 148,
+    "b": 412
+   },
+   {
+    "a": 148,
+    "b": 412
+   }
+  ],
+  "test_gerado.py::test_r1_numeros_grandes_usam_somente_unidade": [
+   {
+    "a": 123456783,
+    "b": 987654329
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": null,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 5,
+  "equivalentes": 0,
+  "mortos": 5,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

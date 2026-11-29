@@ -1,0 +1,12 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_r1_par_diferente_nao_eh_contado_duas_vezes",
+   "test_r1_elementos_zero_iguais_e_diferentes"
+  ],
+  "erro": null,
+  "mutantes_retorno": 4,
+  "sobreviventes_retorno": []
+ }
+]

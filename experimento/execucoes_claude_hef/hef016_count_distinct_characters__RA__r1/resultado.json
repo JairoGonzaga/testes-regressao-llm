@@ -1,0 +1,158 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 20,
+ "n_validos": 20,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_docstring_exemplo_xyzXYZ": "passed",
+  "test_gerado.py::test_r1_docstring_exemplo_jerry": "passed",
+  "test_gerado.py::test_r1_ignora_caixa_mesma_letra_maiuscula_e_minuscula": "passed",
+  "test_gerado.py::test_r1_ignora_caixa_palavra_toda_maiuscula_igual_minuscula": "passed",
+  "test_gerado.py::test_r1_ignora_caixa_mistura_de_caixas": "passed",
+  "test_gerado.py::test_r1_string_vazia_retorna_zero": "passed",
+  "test_gerado.py::test_r1_um_caractere_retorna_um": "passed",
+  "test_gerado.py::test_r1_um_caractere_maiusculo_retorna_um": "passed",
+  "test_gerado.py::test_r1_todos_caracteres_repetidos_retorna_um": "passed",
+  "test_gerado.py::test_r1_todos_caracteres_distintos_retorna_comprimento": "passed",
+  "test_gerado.py::test_r1_repeticao_parcial": "passed",
+  "test_gerado.py::test_r1_digitos_contam_como_caracteres": "passed",
+  "test_gerado.py::test_r1_espaco_conta_como_caractere_distinto": "passed",
+  "test_gerado.py::test_r1_pontuacao_conta_como_caractere_distinto": "passed",
+  "test_gerado.py::test_r1_caracteres_unicode_nao_ascii": "passed",
+  "test_gerado.py::test_r1_caracteres_especiais_repetidos": "passed",
+  "test_gerado.py::test_r1_retorna_inteiro": "passed",
+  "test_gerado.py::test_r1_entrada_none_levanta_attribute_error": "passed",
+  "test_gerado.py::test_r1_entrada_inteiro_levanta_attribute_error": "passed",
+  "test_gerado.py::test_r1_entrada_lista_levanta_attribute_error": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_docstring_exemplo_xyzXYZ": [
+   {
+    "string": "xyzXYZ"
+   }
+  ],
+  "test_gerado.py::test_r1_docstring_exemplo_jerry": [
+   {
+    "string": "Jerry"
+   }
+  ],
+  "test_gerado.py::test_r1_ignora_caixa_mesma_letra_maiuscula_e_minuscula": [
+   {
+    "string": "aA"
+   }
+  ],
+  "test_gerado.py::test_r1_ignora_caixa_palavra_toda_maiuscula_igual_minuscula": [
+   {
+    "string": "ABC"
+   },
+   {
+    "string": "abc"
+   }
+  ],
+  "test_gerado.py::test_r1_ignora_caixa_mistura_de_caixas": [
+   {
+    "string": "AbCaBc"
+   }
+  ],
+  "test_gerado.py::test_r1_string_vazia_retorna_zero": [
+   {
+    "string": ""
+   }
+  ],
+  "test_gerado.py::test_r1_um_caractere_retorna_um": [
+   {
+    "string": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_um_caractere_maiusculo_retorna_um": [
+   {
+    "string": "Z"
+   }
+  ],
+  "test_gerado.py::test_r1_todos_caracteres_repetidos_retorna_um": [
+   {
+    "string": "aaaaaa"
+   }
+  ],
+  "test_gerado.py::test_r1_todos_caracteres_distintos_retorna_comprimento": [
+   {
+    "string": "abcdef"
+   }
+  ],
+  "test_gerado.py::test_r1_repeticao_parcial": [
+   {
+    "string": "aabbcc"
+   }
+  ],
+  "test_gerado.py::test_r1_digitos_contam_como_caracteres": [
+   {
+    "string": "123123"
+   }
+  ],
+  "test_gerado.py::test_r1_espaco_conta_como_caractere_distinto": [
+   {
+    "string": "a a"
+   }
+  ],
+  "test_gerado.py::test_r1_pontuacao_conta_como_caractere_distinto": [
+   {
+    "string": "a,a."
+   }
+  ],
+  "test_gerado.py::test_r1_caracteres_unicode_nao_ascii": [
+   {
+    "string": "ÁáÉé"
+   }
+  ],
+  "test_gerado.py::test_r1_caracteres_especiais_repetidos": [
+   {
+    "string": "!!??"
+   }
+  ],
+  "test_gerado.py::test_r1_retorna_inteiro": [
+   {
+    "string": "Jerry"
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_none_levanta_attribute_error": [
+   {
+    "string": null
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_inteiro_levanta_attribute_error": [
+   {
+    "string": 123
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_lista_levanta_attribute_error": [
+   {
+    "string": [
+     "a",
+     "b"
+    ]
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": null,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 0,
+  "equivalentes": 0,
+  "mortos": 0,
+  "sobreviventes": []
+ },
+ "mutation_score": null
+}

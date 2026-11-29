@@ -1,0 +1,23 @@
+{
+ "run_id": "hef032_find_zero__RC__r1",
+ "funcao": "hef032_find_zero",
+ "condicao": "RC",
+ "repeticao": 1,
+ "piloto": false,
+ "provedor": "anthropic",
+ "modelo": "claude-haiku-5-5",
+ "temperatura": null,
+ "max_chamadas": 3,
+ "versao_prompts": "63328cdf9f",
+ "versao_regressao": "96ca3dde2e",
+ "data": "2026-11-28T23:10:03",
+ "status": "ok",
+ "rodadas": 2,
+ "removidos_total": 2,
+ "aviso": "coleta: strap._gcd_import(name[level:], package, level)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\ntest_gerado.py:5: in <module>\n    from alvo import find_zero, poly\nE   ImportError: cannot import name 'poly' from 'alvo' (C:\\Users\\isaac\\AppData\\Local\\Temp\\agente_testes_ng6d20um\\alvo.py)",
+ "chamadas": 3,
+ "tokens_entrada": 14152,
+ "tokens_saida": 5706,
+ "tempo_modelo_s": 24.1,
+ "tempo_total_s": 611.27
+}

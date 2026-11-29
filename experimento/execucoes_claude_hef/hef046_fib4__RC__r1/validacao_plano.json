@@ -1,0 +1,11 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_r1_fib4_n_negativo_levanta_indexerror"
+  ],
+  "erro": null,
+  "mutantes_retorno": 9,
+  "sobreviventes_retorno": []
+ }
+]

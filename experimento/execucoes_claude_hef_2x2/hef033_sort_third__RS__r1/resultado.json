@@ -1,0 +1,354 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 26,
+ "n_validos": 26,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_docstring_sem_reordenacao": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_com_reordenacao": "passed",
+  "test_gerado.py::test_r1_posicoes_nao_divisiveis_por_3_permanecem_iguais": "passed",
+  "test_gerado.py::test_r1_posicoes_divisiveis_por_3_ficam_ordenadas_entre_si": "passed",
+  "test_gerado.py::test_r1_valores_nas_posicoes_multiplas_de_3_sao_permutacao_dos_originais": "passed",
+  "test_gerado.py::test_r1_lista_vazia_retorna_lista_vazia": "passed",
+  "test_gerado.py::test_r1_um_elemento_permanece_igual": "passed",
+  "test_gerado.py::test_r1_dois_elementos_nao_sao_reordenados": "passed",
+  "test_gerado.py::test_r1_tres_elementos_com_primeiro_maior_que_ultimo_sao_reordenados": "passed",
+  "test_gerado.py::test_r1_quatro_elementos_ordena_indices_0_e_3": "passed",
+  "test_gerado.py::test_r1_posicoes_multiplas_de_3_ja_ordenadas_nao_mudam": "passed",
+  "test_gerado.py::test_r1_posicoes_multiplas_de_3_em_ordem_decrescente_sao_invertidas": "passed",
+  "test_gerado.py::test_r1_valores_duplicados_nas_posicoes_multiplas_de_3": "passed",
+  "test_gerado.py::test_r1_valores_duplicados_com_reordenacao": "passed",
+  "test_gerado.py::test_r1_inteiros_negativos_e_zero_nas_posicoes_multiplas_de_3": "passed",
+  "test_gerado.py::test_r1_floats_nas_posicoes_multiplas_de_3": "passed",
+  "test_gerado.py::test_r1_strings_nas_posicoes_multiplas_de_3": "passed",
+  "test_gerado.py::test_r1_mistura_de_tipos_numericos_em_posicoes_multiplas_de_3": "passed",
+  "test_gerado.py::test_r1_nao_altera_lista_de_entrada": "passed",
+  "test_gerado.py::test_r1_retorna_nova_instancia_de_lista": "passed",
+  "test_gerado.py::test_r1_aceita_tupla_e_retorna_lista": "passed",
+  "test_gerado.py::test_r1_aceita_range_e_retorna_lista": "passed",
+  "test_gerado.py::test_entrada_invalida_none_levanta_type_error": "passed",
+  "test_gerado.py::test_entrada_invalida_inteiro_levanta_type_error": "passed",
+  "test_gerado.py::test_entrada_invalida_lista_com_tipos_incomparaveis_levanta_type_error": "passed",
+  "test_gerado.py::test_entrada_invalida_string_nao_e_lista_mas_retorna_lista_de_caracteres": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_docstring_sem_reordenacao": [
+   {
+    "l": [
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_com_reordenacao": [
+   {
+    "l": [
+     5,
+     6,
+     3,
+     4,
+     8,
+     9,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_posicoes_nao_divisiveis_por_3_permanecem_iguais": [
+   {
+    "l": [
+     9,
+     1,
+     8,
+     7,
+     2,
+     6,
+     5,
+     4,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_posicoes_divisiveis_por_3_ficam_ordenadas_entre_si": [
+   {
+    "l": [
+     9,
+     1,
+     8,
+     7,
+     2,
+     6,
+     5,
+     4,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_valores_nas_posicoes_multiplas_de_3_sao_permutacao_dos_originais": [
+   {
+    "l": [
+     10,
+     3,
+     7,
+     1,
+     8,
+     2,
+     4,
+     9,
+     6
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lista_vazia_retorna_lista_vazia": [
+   {
+    "l": []
+   }
+  ],
+  "test_gerado.py::test_r1_um_elemento_permanece_igual": [
+   {
+    "l": [
+     42
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_dois_elementos_nao_sao_reordenados": [
+   {
+    "l": [
+     2,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_tres_elementos_com_primeiro_maior_que_ultimo_sao_reordenados": [
+   {
+    "l": [
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_quatro_elementos_ordena_indices_0_e_3": [
+   {
+    "l": [
+     4,
+     2,
+     3,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_posicoes_multiplas_de_3_ja_ordenadas_nao_mudam": [
+   {
+    "l": [
+     1,
+     9,
+     9,
+     2,
+     9,
+     9,
+     3,
+     9,
+     9
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_posicoes_multiplas_de_3_em_ordem_decrescente_sao_invertidas": [
+   {
+    "l": [
+     3,
+     0,
+     0,
+     2,
+     0,
+     0,
+     1,
+     0,
+     0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_valores_duplicados_nas_posicoes_multiplas_de_3": [
+   {
+    "l": [
+     5,
+     1,
+     1,
+     5,
+     1,
+     1,
+     5,
+     1,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_valores_duplicados_com_reordenacao": [
+   {
+    "l": [
+     2,
+     0,
+     0,
+     1,
+     0,
+     0,
+     2,
+     0,
+     0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_inteiros_negativos_e_zero_nas_posicoes_multiplas_de_3": [
+   {
+    "l": [
+     0,
+     1,
+     1,
+     -5,
+     1,
+     1,
+     3,
+     1,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_floats_nas_posicoes_multiplas_de_3": [
+   {
+    "l": [
+     3.5,
+     0.0,
+     0.0,
+     1.25,
+     0.0,
+     0.0,
+     2.0,
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_strings_nas_posicoes_multiplas_de_3": [
+   {
+    "l": [
+     "c",
+     "x",
+     "x",
+     "a",
+     "x",
+     "x",
+     "b",
+     "x",
+     "x"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_mistura_de_tipos_numericos_em_posicoes_multiplas_de_3": [
+   {
+    "l": [
+     2.5,
+     0,
+     0,
+     1,
+     0,
+     0,
+     3,
+     0,
+     0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_nao_altera_lista_de_entrada": [
+   {
+    "l": [
+     5,
+     6,
+     3,
+     4,
+     8,
+     9,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_retorna_nova_instancia_de_lista": [
+   {
+    "l": [
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_aceita_tupla_e_retorna_lista": [
+   {
+    "l": [
+     5,
+     6,
+     3,
+     4,
+     8,
+     9,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_aceita_range_e_retorna_lista": [
+   {
+    "l": "range(0, 5)"
+   }
+  ],
+  "test_gerado.py::test_entrada_invalida_none_levanta_type_error": [
+   {
+    "l": null
+   }
+  ],
+  "test_gerado.py::test_entrada_invalida_inteiro_levanta_type_error": [
+   {
+    "l": 5
+   }
+  ],
+  "test_gerado.py::test_entrada_invalida_lista_com_tipos_incomparaveis_levanta_type_error": [
+   {
+    "l": [
+     1,
+     0,
+     0,
+     "a",
+     0,
+     0,
+     2,
+     0,
+     0
+    ]
+   }
+  ],
+  "test_gerado.py::test_entrada_invalida_string_nao_e_lista_mas_retorna_lista_de_caracteres": [
+   {
+    "l": "abc"
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": null,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 2,
+  "equivalentes": 0,
+  "mortos": 2,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

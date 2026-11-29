@@ -1,0 +1,222 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 12,
+ "n_validos": 12,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_da_docstring_1": "passed",
+  "test_gerado.py::test_r1_exemplo_da_docstring_2": "passed",
+  "test_gerado.py::test_r1_resultado_sem_duplicatas_mesmo_com_repeticao_na_entrada": "passed",
+  "test_gerado.py::test_r1_resultado_ordenado_crescente": "passed",
+  "test_gerado.py::test_r1_sem_elementos_comuns_retorna_lista_vazia": "passed",
+  "test_gerado.py::test_r1_listas_identicas_retornam_elementos_unicos_ordenados": "passed",
+  "test_gerado.py::test_r1_uma_lista_vazia_retorna_lista_vazia": "passed",
+  "test_gerado.py::test_r1_ambas_listas_vazias_retornam_lista_vazia": "passed",
+  "test_gerado.py::test_r1_um_unico_elemento_comum": "passed",
+  "test_gerado.py::test_r1_listas_com_um_elemento_diferente": "passed",
+  "test_gerado.py::test_r1_resultado_e_do_tipo_list": "passed",
+  "test_gerado.py::test_r1_numeros_negativos_e_zero": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_da_docstring_1": [
+   {
+    "l1": [
+     1,
+     4,
+     3,
+     34,
+     653,
+     2,
+     5
+    ],
+    "l2": [
+     5,
+     7,
+     1,
+     5,
+     9,
+     653,
+     121
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_da_docstring_2": [
+   {
+    "l1": [
+     5,
+     3,
+     2,
+     8
+    ],
+    "l2": [
+     3,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_resultado_sem_duplicatas_mesmo_com_repeticao_na_entrada": [
+   {
+    "l1": [
+     2,
+     2,
+     2,
+     3,
+     3
+    ],
+    "l2": [
+     3,
+     3,
+     2,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_resultado_ordenado_crescente": [
+   {
+    "l1": [
+     9,
+     1,
+     5
+    ],
+    "l2": [
+     5,
+     9,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_sem_elementos_comuns_retorna_lista_vazia": [
+   {
+    "l1": [
+     1,
+     2,
+     3
+    ],
+    "l2": [
+     4,
+     5,
+     6
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_listas_identicas_retornam_elementos_unicos_ordenados": [
+   {
+    "l1": [
+     3,
+     1,
+     2,
+     1
+    ],
+    "l2": [
+     1,
+     2,
+     3,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_uma_lista_vazia_retorna_lista_vazia": [
+   {
+    "l1": [],
+    "l2": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "l1": [
+     1,
+     2,
+     3
+    ],
+    "l2": []
+   }
+  ],
+  "test_gerado.py::test_r1_ambas_listas_vazias_retornam_lista_vazia": [
+   {
+    "l1": [],
+    "l2": []
+   }
+  ],
+  "test_gerado.py::test_r1_um_unico_elemento_comum": [
+   {
+    "l1": [
+     7
+    ],
+    "l2": [
+     7
+    ]
+   },
+   {
+    "l1": [
+     1,
+     7,
+     9
+    ],
+    "l2": [
+     7
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_listas_com_um_elemento_diferente": [
+   {
+    "l1": [
+     1
+    ],
+    "l2": [
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_resultado_e_do_tipo_list": [
+   {
+    "l1": [
+     1,
+     2
+    ],
+    "l2": [
+     2,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_numeros_negativos_e_zero": [
+   {
+    "l1": [
+     -3,
+     0,
+     2,
+     -1
+    ],
+    "l2": [
+     0,
+     -3,
+     5
+    ]
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 1,
+  "equivalentes": 0,
+  "mortos": 1,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

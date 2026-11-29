@@ -1,0 +1,11 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_r1_dois_elementos_distintos_ordem_invertida"
+  ],
+  "erro": null,
+  "mutantes_retorno": 1,
+  "sobreviventes_retorno": []
+ }
+]

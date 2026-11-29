@@ -1,0 +1,23 @@
+{
+ "run_id": "hef069_search__RC0__r1",
+ "funcao": "hef069_search",
+ "condicao": "RC0",
+ "repeticao": 1,
+ "piloto": false,
+ "provedor": "anthropic",
+ "modelo": "claude-haiku-5-5",
+ "temperatura": null,
+ "max_chamadas": 3,
+ "versao_prompts": "63328cdf9f",
+ "versao_regressao": "96ca3dde2e",
+ "data": "2026-11-28T23:20:48",
+ "status": "ok",
+ "removidos_total": 1,
+ "chamadas": 1,
+ "tokens_entrada": 1238,
+ "tokens_saida": 1929,
+ "tempo_modelo_s": 17.79,
+ "tempo_total_s": 61.36,
+ "origem": "hef069_search__RC__r1",
+ "rodadas_rc": 2
+}

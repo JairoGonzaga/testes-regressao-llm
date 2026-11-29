@@ -1,0 +1,252 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 21,
+ "n_validos": 21,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_docstring_exemplo_1_lista_impar": "passed",
+  "test_gerado.py::test_r1_docstring_exemplo_2_lista_par": "passed",
+  "test_gerado.py::test_r1_lista_vazia_retorna_lista_vazia": "passed",
+  "test_gerado.py::test_r1_um_elemento_retorna_o_mesmo_elemento": "passed",
+  "test_gerado.py::test_r1_um_elemento_negativo": "passed",
+  "test_gerado.py::test_r1_dois_elementos_em_ordem": "passed",
+  "test_gerado.py::test_r1_dois_elementos_fora_de_ordem_nao_sao_reordenados_se_forem_pares_unicos": "passed",
+  "test_gerado.py::test_r1_tres_elementos_sobra_par_final_ordenado": "passed",
+  "test_gerado.py::test_r1_cinco_elementos_sobra_par_final": "passed",
+  "test_gerado.py::test_r1_quatro_elementos_pares_ordenados_e_impares_preservados": "passed",
+  "test_gerado.py::test_r1_seis_elementos_mantem_impares_nas_posicoes": "passed",
+  "test_gerado.py::test_r1_pares_com_valores_repetidos": "passed",
+  "test_gerado.py::test_r1_todos_iguais": "passed",
+  "test_gerado.py::test_r1_valores_negativos_e_zero_nos_pares": "passed",
+  "test_gerado.py::test_r1_pares_ja_ordenados_permanecem": "passed",
+  "test_gerado.py::test_r1_pares_em_ordem_decrescente_sao_crescentes": "passed",
+  "test_gerado.py::test_r1_entrada_nao_e_modificada": "passed",
+  "test_gerado.py::test_r1_strings_nos_indices_pares_sao_ordenadas": "passed",
+  "test_gerado.py::test_r1_entrada_none_levanta_type_error": "passed",
+  "test_gerado.py::test_r1_elementos_de_tipos_mistos_levantam_type_error_ao_ordenar": "passed",
+  "test_gerado.py::test_r1_entrada_tupla_levanta_erro_no_sort": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_docstring_exemplo_1_lista_impar": [
+   {
+    "l": [
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_docstring_exemplo_2_lista_par": [
+   {
+    "l": [
+     5,
+     6,
+     3,
+     4
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lista_vazia_retorna_lista_vazia": [
+   {
+    "l": []
+   }
+  ],
+  "test_gerado.py::test_r1_um_elemento_retorna_o_mesmo_elemento": [
+   {
+    "l": [
+     7
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_um_elemento_negativo": [
+   {
+    "l": [
+     -3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_dois_elementos_em_ordem": [
+   {
+    "l": [
+     1,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_dois_elementos_fora_de_ordem_nao_sao_reordenados_se_forem_pares_unicos": [
+   {
+    "l": [
+     9,
+     4
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_tres_elementos_sobra_par_final_ordenado": [
+   {
+    "l": [
+     3,
+     1,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_cinco_elementos_sobra_par_final": [
+   {
+    "l": [
+     5,
+     6,
+     3,
+     4,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_quatro_elementos_pares_ordenados_e_impares_preservados": [
+   {
+    "l": [
+     8,
+     7,
+     6,
+     5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_seis_elementos_mantem_impares_nas_posicoes": [
+   {
+    "l": [
+     10,
+     1,
+     4,
+     2,
+     0,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_pares_com_valores_repetidos": [
+   {
+    "l": [
+     2,
+     9,
+     2,
+     8,
+     1,
+     7
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_todos_iguais": [
+   {
+    "l": [
+     4,
+     4,
+     4,
+     4,
+     4
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_valores_negativos_e_zero_nos_pares": [
+   {
+    "l": [
+     0,
+     -1,
+     -5,
+     -2,
+     -3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_pares_ja_ordenados_permanecem": [
+   {
+    "l": [
+     1,
+     5,
+     2,
+     6,
+     3,
+     7
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_pares_em_ordem_decrescente_sao_crescentes": [
+   {
+    "l": [
+     9,
+     0,
+     7,
+     0,
+     5,
+     0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_nao_e_modificada": [
+   {
+    "l": [
+     5,
+     6,
+     3,
+     4
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_strings_nos_indices_pares_sao_ordenadas": [
+   {
+    "l": [
+     "c",
+     "x",
+     "a",
+     "y",
+     "b"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_none_levanta_type_error": [
+   {
+    "l": null
+   }
+  ],
+  "test_gerado.py::test_r1_elementos_de_tipos_mistos_levantam_type_error_ao_ordenar": [
+   {
+    "l": [
+     1,
+     0,
+     "a",
+     0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_tupla_levanta_erro_no_sort": [
+   {
+    "l": [
+     3,
+     1,
+     2
+    ]
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 5,
+  "equivalentes": 0,
+  "mortos": 5,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

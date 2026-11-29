@@ -1,0 +1,140 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 10,
+ "n_validos": 10,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_da_docstring_n3": "passed",
+  "test_gerado.py::test_r1_n_impar_sequencia_de_impares": "passed",
+  "test_gerado.py::test_r1_n_par_sequencia_de_pares": "passed",
+  "test_gerado.py::test_r1_tamanho_da_lista_igual_a_n": "passed",
+  "test_gerado.py::test_r1_primeiro_nivel_tem_n_pedras": "passed",
+  "test_gerado.py::test_r1_valor_limite_n1": "passed",
+  "test_gerado.py::test_r1_valor_limite_n2": "passed",
+  "test_gerado.py::test_r1_cada_nivel_e_o_proximo_de_mesma_paridade": "passed",
+  "test_gerado.py::test_r1_todos_niveis_mesma_paridade_de_n": "passed",
+  "test_gerado.py::test_r1_retorna_lista": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_da_docstring_n3": [
+   {
+    "n": 3
+   }
+  ],
+  "test_gerado.py::test_r1_n_impar_sequencia_de_impares": [
+   {
+    "n": 5
+   }
+  ],
+  "test_gerado.py::test_r1_n_par_sequencia_de_pares": [
+   {
+    "n": 4
+   }
+  ],
+  "test_gerado.py::test_r1_tamanho_da_lista_igual_a_n": [
+   {
+    "n": 1
+   },
+   {
+    "n": 2
+   },
+   {
+    "n": 3
+   },
+   {
+    "n": 4
+   },
+   {
+    "n": 5
+   }
+  ],
+  "test_gerado.py::test_r1_primeiro_nivel_tem_n_pedras": [
+   {
+    "n": 1
+   },
+   {
+    "n": 2
+   },
+   {
+    "n": 3
+   },
+   {
+    "n": 4
+   },
+   {
+    "n": 7
+   }
+  ],
+  "test_gerado.py::test_r1_valor_limite_n1": [
+   {
+    "n": 1
+   }
+  ],
+  "test_gerado.py::test_r1_valor_limite_n2": [
+   {
+    "n": 2
+   }
+  ],
+  "test_gerado.py::test_r1_cada_nivel_e_o_proximo_de_mesma_paridade": [
+   {
+    "n": 1
+   },
+   {
+    "n": 2
+   },
+   {
+    "n": 3
+   },
+   {
+    "n": 4
+   },
+   {
+    "n": 5
+   }
+  ],
+  "test_gerado.py::test_r1_todos_niveis_mesma_paridade_de_n": [
+   {
+    "n": 1
+   },
+   {
+    "n": 2
+   },
+   {
+    "n": 3
+   },
+   {
+    "n": 4
+   },
+   {
+    "n": 5
+   }
+  ],
+  "test_gerado.py::test_r1_retorna_lista": [
+   {
+    "n": 6
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": null,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 3,
+  "equivalentes": 0,
+  "mortos": 3,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

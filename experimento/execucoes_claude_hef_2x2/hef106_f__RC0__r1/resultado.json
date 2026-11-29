@@ -1,0 +1,146 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 18,
+ "n_validos": 18,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_da_docstring_f5": "passed",
+  "test_gerado.py::test_r1_tamanho_da_lista_igual_a_n": "passed",
+  "test_gerado.py::test_r1_if_i_par_fatorial_i2": "passed",
+  "test_gerado.py::test_r1_else_i_impar_soma_i1": "passed",
+  "test_gerado.py::test_r1_else_i_impar_soma_i3": "passed",
+  "test_gerado.py::test_r1_if_i_par_fatorial_i4": "passed",
+  "test_gerado.py::test_r1_fronteira_par_impar_alterna_corretamente": "passed",
+  "test_gerado.py::test_r1_laco_externo_n0_retorna_lista_vazia": "passed",
+  "test_gerado.py::test_r1_laco_externo_n1_um_elemento": "passed",
+  "test_gerado.py::test_r1_laco_externo_n2_dois_elementos": "passed",
+  "test_gerado.py::test_r1_laco_externo_n_negativo_retorna_lista_vazia": "passed",
+  "test_gerado.py::test_r1_fatorial_interno_i4_produto_completo": "passed",
+  "test_gerado.py::test_r1_fatorial_interno_i6": "passed",
+  "test_gerado.py::test_r1_soma_interna_i5_soma_completa": "passed",
+  "test_gerado.py::test_r1_soma_interna_i7": "passed",
+  "test_gerado.py::test_r1_retorno_e_lista": "passed",
+  "test_gerado.py::test_r1_elementos_sao_inteiros": "passed",
+  "test_gerado.py::test_r1_n_grande_valores_fixados": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_da_docstring_f5": [
+   {
+    "n": 5
+   }
+  ],
+  "test_gerado.py::test_r1_tamanho_da_lista_igual_a_n": [
+   {
+    "n": 5
+   },
+   {
+    "n": 10
+   }
+  ],
+  "test_gerado.py::test_r1_if_i_par_fatorial_i2": [
+   {
+    "n": 2
+   }
+  ],
+  "test_gerado.py::test_r1_else_i_impar_soma_i1": [
+   {
+    "n": 1
+   }
+  ],
+  "test_gerado.py::test_r1_else_i_impar_soma_i3": [
+   {
+    "n": 3
+   }
+  ],
+  "test_gerado.py::test_r1_if_i_par_fatorial_i4": [
+   {
+    "n": 4
+   }
+  ],
+  "test_gerado.py::test_r1_fronteira_par_impar_alterna_corretamente": [
+   {
+    "n": 6
+   }
+  ],
+  "test_gerado.py::test_r1_laco_externo_n0_retorna_lista_vazia": [
+   {
+    "n": 0
+   }
+  ],
+  "test_gerado.py::test_r1_laco_externo_n1_um_elemento": [
+   {
+    "n": 1
+   }
+  ],
+  "test_gerado.py::test_r1_laco_externo_n2_dois_elementos": [
+   {
+    "n": 2
+   }
+  ],
+  "test_gerado.py::test_r1_laco_externo_n_negativo_retorna_lista_vazia": [
+   {
+    "n": -1
+   },
+   {
+    "n": -5
+   }
+  ],
+  "test_gerado.py::test_r1_fatorial_interno_i4_produto_completo": [
+   {
+    "n": 4
+   }
+  ],
+  "test_gerado.py::test_r1_fatorial_interno_i6": [
+   {
+    "n": 6
+   }
+  ],
+  "test_gerado.py::test_r1_soma_interna_i5_soma_completa": [
+   {
+    "n": 5
+   }
+  ],
+  "test_gerado.py::test_r1_soma_interna_i7": [
+   {
+    "n": 7
+   }
+  ],
+  "test_gerado.py::test_r1_retorno_e_lista": [
+   {
+    "n": 5
+   }
+  ],
+  "test_gerado.py::test_r1_elementos_sao_inteiros": [
+   {
+    "n": 8
+   }
+  ],
+  "test_gerado.py::test_r1_n_grande_valores_fixados": [
+   {
+    "n": 10
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 19,
+  "equivalentes": 1,
+  "mortos": 18,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

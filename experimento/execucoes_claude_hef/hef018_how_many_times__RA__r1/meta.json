@@ -1,0 +1,22 @@
+{
+ "run_id": "hef018_how_many_times__RA__r1",
+ "funcao": "hef018_how_many_times",
+ "condicao": "RA",
+ "repeticao": 1,
+ "piloto": false,
+ "provedor": "anthropic",
+ "modelo": "claude-haiku-5-5",
+ "temperatura": null,
+ "max_chamadas": 3,
+ "versao_prompts": "63328cdf9f",
+ "versao_regressao": "96ca3dde2e",
+ "data": "2026-11-28T22:57:30",
+ "status": "ok",
+ "rodadas": 0,
+ "removidos_total": 0,
+ "chamadas": 1,
+ "tokens_entrada": 987,
+ "tokens_saida": 1775,
+ "tempo_modelo_s": 6.86,
+ "tempo_total_s": 27.1
+}

@@ -1,0 +1,14 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_r1_fechamento_antes_de_abertura_nao_reduz_maximo",
+   "test_r1_caractere_invalido_trata_como_fechamento",
+   "test_r1_caracteres_nao_parentese_em_grupo",
+   "test_r1_grupos_nao_compartilham_estado"
+  ],
+  "erro": null,
+  "mutantes_retorno": 4,
+  "sobreviventes_retorno": []
+ }
+]

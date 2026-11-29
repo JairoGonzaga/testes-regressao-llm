@@ -1,0 +1,21 @@
+{
+ "run_id": "hef127_intersection__RS__r1",
+ "funcao": "hef127_intersection",
+ "condicao": "RS",
+ "repeticao": 1,
+ "piloto": false,
+ "provedor": "anthropic",
+ "modelo": "claude-haiku-5-5",
+ "temperatura": null,
+ "max_chamadas": 3,
+ "versao_prompts": "63328cdf9f",
+ "versao_regressao": "96ca3dde2e",
+ "data": "2026-11-28T23:29:24",
+ "status": "ok",
+ "chamadas": 1,
+ "tokens_entrada": 1718,
+ "tokens_saida": 2567,
+ "tempo_modelo_s": 9.25,
+ "tempo_total_s": 40.13,
+ "origem": "hef127_intersection__RA__r1"
+}

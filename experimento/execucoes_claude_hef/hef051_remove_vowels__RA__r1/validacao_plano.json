@@ -1,0 +1,11 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_r1_letra_y_nao_e_vogal_para_o_codigo"
+  ],
+  "erro": null,
+  "mutantes_retorno": 3,
+  "sobreviventes_retorno": []
+ }
+]

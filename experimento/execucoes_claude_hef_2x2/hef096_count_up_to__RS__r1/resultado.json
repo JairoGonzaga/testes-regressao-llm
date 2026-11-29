@@ -1,0 +1,209 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 29,
+ "n_validos": 29,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_n_5_retorna_2_3": "passed",
+  "test_gerado.py::test_r1_exemplo_n_11_retorna_primos_ate_7": "passed",
+  "test_gerado.py::test_r1_exemplo_n_0_retorna_lista_vazia": "passed",
+  "test_gerado.py::test_r1_exemplo_n_20_retorna_primos_ate_19": "passed",
+  "test_gerado.py::test_r1_exemplo_n_1_retorna_lista_vazia": "passed",
+  "test_gerado.py::test_r1_exemplo_n_18_retorna_primos_ate_17": "passed",
+  "test_gerado.py::test_r1_limite_n_negativo_retorna_lista_vazia": "passed",
+  "test_gerado.py::test_r1_limite_n_2_retorna_lista_vazia": "passed",
+  "test_gerado.py::test_r1_limite_n_3_retorna_apenas_2": "passed",
+  "test_gerado.py::test_r1_limite_n_4_inclui_3_mas_nao_4": "passed",
+  "test_gerado.py::test_r1_limite_n_primo_exclui_proprio_n": "passed",
+  "test_gerado.py::test_r1_limite_n_composto_logo_apos_primo": "passed",
+  "test_gerado.py::test_r1_caminho_i_2_sem_divisores_no_laco_interno_eh_primo": "passed",
+  "test_gerado.py::test_r1_caminho_i_3_sem_divisor_eh_primo": "passed",
+  "test_gerado.py::test_r1_caminho_composto_par_eh_rejeitado_no_primeiro_j": "passed",
+  "test_gerado.py::test_r1_caminho_composto_quadrado_primo_eh_rejeitado": "passed",
+  "test_gerado.py::test_r1_caminho_composto_multiplo_de_primo_grande_rejeitado": "passed",
+  "test_gerado.py::test_r1_caminho_primo_sem_break_em_nenhum_j": "passed",
+  "test_gerado.py::test_r1_caminho_composto_com_divisor_no_final_do_laco": "passed",
+  "test_gerado.py::test_r1_retorno_eh_lista": "passed",
+  "test_gerado.py::test_r1_retorno_e_lista_vazia_quando_nao_ha_primos": "passed",
+  "test_gerado.py::test_r1_retorno_ordem_crescente_sem_duplicatas": "passed",
+  "test_gerado.py::test_r1_retorno_numeros_de_100_completo": "passed",
+  "test_gerado.py::test_r1_retorno_e_nova_lista_a_cada_chamada": "passed",
+  "test_gerado.py::test_r1_entrada_float_levanta_type_error": "passed",
+  "test_gerado.py::test_r1_entrada_string_levanta_type_error": "passed",
+  "test_gerado.py::test_r1_entrada_none_levanta_type_error": "passed",
+  "test_gerado.py::test_r1_entrada_bool_true_trata_como_1": "passed",
+  "test_gerado.py::test_r1_entrada_bool_false_trata_como_0": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_n_5_retorna_2_3": [
+   {
+    "n": 5
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_n_11_retorna_primos_ate_7": [
+   {
+    "n": 11
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_n_0_retorna_lista_vazia": [
+   {
+    "n": 0
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_n_20_retorna_primos_ate_19": [
+   {
+    "n": 20
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_n_1_retorna_lista_vazia": [
+   {
+    "n": 1
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_n_18_retorna_primos_ate_17": [
+   {
+    "n": 18
+   }
+  ],
+  "test_gerado.py::test_r1_limite_n_negativo_retorna_lista_vazia": [
+   {
+    "n": -3
+   }
+  ],
+  "test_gerado.py::test_r1_limite_n_2_retorna_lista_vazia": [
+   {
+    "n": 2
+   }
+  ],
+  "test_gerado.py::test_r1_limite_n_3_retorna_apenas_2": [
+   {
+    "n": 3
+   }
+  ],
+  "test_gerado.py::test_r1_limite_n_4_inclui_3_mas_nao_4": [
+   {
+    "n": 4
+   }
+  ],
+  "test_gerado.py::test_r1_limite_n_primo_exclui_proprio_n": [
+   {
+    "n": 7
+   }
+  ],
+  "test_gerado.py::test_r1_limite_n_composto_logo_apos_primo": [
+   {
+    "n": 8
+   }
+  ],
+  "test_gerado.py::test_r1_caminho_i_2_sem_divisores_no_laco_interno_eh_primo": [
+   {
+    "n": 3
+   }
+  ],
+  "test_gerado.py::test_r1_caminho_i_3_sem_divisor_eh_primo": [
+   {
+    "n": 4
+   }
+  ],
+  "test_gerado.py::test_r1_caminho_composto_par_eh_rejeitado_no_primeiro_j": [
+   {
+    "n": 5
+   }
+  ],
+  "test_gerado.py::test_r1_caminho_composto_quadrado_primo_eh_rejeitado": [
+   {
+    "n": 10
+   }
+  ],
+  "test_gerado.py::test_r1_caminho_composto_multiplo_de_primo_grande_rejeitado": [
+   {
+    "n": 26
+   }
+  ],
+  "test_gerado.py::test_r1_caminho_primo_sem_break_em_nenhum_j": [
+   {
+    "n": 98
+   }
+  ],
+  "test_gerado.py::test_r1_caminho_composto_com_divisor_no_final_do_laco": [
+   {
+    "n": 50
+   }
+  ],
+  "test_gerado.py::test_r1_retorno_eh_lista": [
+   {
+    "n": 10
+   }
+  ],
+  "test_gerado.py::test_r1_retorno_e_lista_vazia_quando_nao_ha_primos": [
+   {
+    "n": 2
+   }
+  ],
+  "test_gerado.py::test_r1_retorno_ordem_crescente_sem_duplicatas": [
+   {
+    "n": 100
+   }
+  ],
+  "test_gerado.py::test_r1_retorno_numeros_de_100_completo": [
+   {
+    "n": 100
+   }
+  ],
+  "test_gerado.py::test_r1_retorno_e_nova_lista_a_cada_chamada": [
+   {
+    "n": 10
+   },
+   {
+    "n": 10
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_float_levanta_type_error": [
+   {
+    "n": 5.0
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_string_levanta_type_error": [
+   {
+    "n": "10"
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_none_levanta_type_error": [
+   {
+    "n": null
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_bool_true_trata_como_1": [
+   {
+    "n": true
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_bool_false_trata_como_0": [
+   {
+    "n": false
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 7,
+  "equivalentes": 0,
+  "mortos": 7,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

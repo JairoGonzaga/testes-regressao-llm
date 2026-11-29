@@ -1,0 +1,11 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_r1_odd_length_non_palindrome_with_matching_ends"
+  ],
+  "erro": null,
+  "mutantes_retorno": 3,
+  "sobreviventes_retorno": []
+ }
+]

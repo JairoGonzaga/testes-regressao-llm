@@ -1,0 +1,248 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 36,
+ "n_validos": 36,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_da_docstring_30_retorna_true": "passed",
+  "test_gerado.py::test_r1_produto_de_tres_primos_iguais_retorna_true": "passed",
+  "test_gerado.py::test_r1_produto_de_tres_primos_com_repeticao_retorna_true": "passed",
+  "test_gerado.py::test_r1_produto_de_tres_primos_distintos_retorna_true": "passed",
+  "test_gerado.py::test_r1_produto_de_tres_primos_maior_retorna_true": "passed",
+  "test_gerado.py::test_r1_produto_de_dois_primos_retorna_false": "passed",
+  "test_gerado.py::test_r1_primo_isolado_retorna_false": "passed",
+  "test_gerado.py::test_r1_quatro_fatores_primos_retorna_false": "passed",
+  "test_gerado.py::test_r1_quatro_fatores_primos_distintos_retorna_false": "passed",
+  "test_gerado.py::test_r1_menor_entrada_possivel_produto_minimo_retorna_true": "passed",
+  "test_gerado.py::test_r1_um_abaixo_do_menor_produto_retorna_false": "passed",
+  "test_gerado.py::test_r1_um_acima_do_menor_produto_retorna_false": "passed",
+  "test_gerado.py::test_r1_zero_retorna_false": "passed",
+  "test_gerado.py::test_r1_um_retorna_false": "passed",
+  "test_gerado.py::test_r1_negativo_retorna_false": "passed",
+  "test_gerado.py::test_r1_limite_superior_99_retorna_true": "passed",
+  "test_gerado.py::test_r1_limite_superior_98_retorna_false": "passed",
+  "test_gerado.py::test_r1_limite_100_fora_do_dominio_retorna_false": "passed",
+  "test_gerado.py::test_r1_valor_acima_do_dominio_com_produto_valido_retorna_true": "passed",
+  "test_gerado.py::test_r1_valor_nao_produto_de_primos_retorna_false": "passed",
+  "test_gerado.py::test_r1_potencia_de_primo_retorna_true_quando_tres_fatores": "passed",
+  "test_gerado.py::test_r1_potencia_de_primo_com_menos_fatores_retorna_false": "passed",
+  "test_gerado.py::test_r1_produto_com_fator_composto_retorna_false": "passed",
+  "test_gerado.py::test_r1_produto_de_primo_grande_retorna_true": "passed",
+  "test_gerado.py::test_r1_primo_grande_isolado_retorna_false": "passed",
+  "test_gerado.py::test_r1_entrada_composta_sem_tres_fatores_retorna_false": "passed",
+  "test_gerado.py::test_r1_entrada_par_nao_produto_de_tres_primos_retorna_false": "passed",
+  "test_gerado.py::test_r1_entrada_com_quatro_fatores_mesmo_primo_retorna_false": "passed",
+  "test_gerado.py::test_r1_produto_com_fator_primo_101_e_dois_fatores_retorna_false": "passed",
+  "test_gerado.py::test_r1_fator_101_com_produto_de_quatro_fatores_retorna_false": "passed",
+  "test_gerado.py::test_r1_primo_101_isolado_retorna_false": "passed",
+  "test_gerado.py::test_r1_produto_com_fator_101_2_2_101_retorna_false": "passed",
+  "test_gerado.py::test_r1_produto_com_fator_101_2_3_101_retorna_false": "passed",
+  "test_gerado.py::test_r1_produto_com_fator_101_triplo_retorna_false": "passed",
+  "test_gerado.py::test_r1_produto_com_fator_101_e_dois_fatores_retorna_false": "passed",
+  "test_gerado.py::test_r1_primo_101_isolado_retorna_false_r2": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_da_docstring_30_retorna_true": [
+   {
+    "a": 30
+   }
+  ],
+  "test_gerado.py::test_r1_produto_de_tres_primos_iguais_retorna_true": [
+   {
+    "a": 8
+   }
+  ],
+  "test_gerado.py::test_r1_produto_de_tres_primos_com_repeticao_retorna_true": [
+   {
+    "a": 12
+   }
+  ],
+  "test_gerado.py::test_r1_produto_de_tres_primos_distintos_retorna_true": [
+   {
+    "a": 42
+   }
+  ],
+  "test_gerado.py::test_r1_produto_de_tres_primos_maior_retorna_true": [
+   {
+    "a": 99
+   }
+  ],
+  "test_gerado.py::test_r1_produto_de_dois_primos_retorna_false": [
+   {
+    "a": 6
+   }
+  ],
+  "test_gerado.py::test_r1_primo_isolado_retorna_false": [
+   {
+    "a": 7
+   }
+  ],
+  "test_gerado.py::test_r1_quatro_fatores_primos_retorna_false": [
+   {
+    "a": 16
+   }
+  ],
+  "test_gerado.py::test_r1_quatro_fatores_primos_distintos_retorna_false": [
+   {
+    "a": 36
+   }
+  ],
+  "test_gerado.py::test_r1_menor_entrada_possivel_produto_minimo_retorna_true": [
+   {
+    "a": 8
+   }
+  ],
+  "test_gerado.py::test_r1_um_abaixo_do_menor_produto_retorna_false": [
+   {
+    "a": 7
+   }
+  ],
+  "test_gerado.py::test_r1_um_acima_do_menor_produto_retorna_false": [
+   {
+    "a": 9
+   }
+  ],
+  "test_gerado.py::test_r1_zero_retorna_false": [
+   {
+    "a": 0
+   }
+  ],
+  "test_gerado.py::test_r1_um_retorna_false": [
+   {
+    "a": 1
+   }
+  ],
+  "test_gerado.py::test_r1_negativo_retorna_false": [
+   {
+    "a": -30
+   }
+  ],
+  "test_gerado.py::test_r1_limite_superior_99_retorna_true": [
+   {
+    "a": 99
+   }
+  ],
+  "test_gerado.py::test_r1_limite_superior_98_retorna_false": [
+   {
+    "a": 98
+   }
+  ],
+  "test_gerado.py::test_r1_limite_100_fora_do_dominio_retorna_false": [
+   {
+    "a": 100
+   }
+  ],
+  "test_gerado.py::test_r1_valor_acima_do_dominio_com_produto_valido_retorna_true": [
+   {
+    "a": 125
+   }
+  ],
+  "test_gerado.py::test_r1_valor_nao_produto_de_primos_retorna_false": [
+   {
+    "a": 10
+   }
+  ],
+  "test_gerado.py::test_r1_potencia_de_primo_retorna_true_quando_tres_fatores": [
+   {
+    "a": 27
+   }
+  ],
+  "test_gerado.py::test_r1_potencia_de_primo_com_menos_fatores_retorna_false": [
+   {
+    "a": 4
+   }
+  ],
+  "test_gerado.py::test_r1_produto_com_fator_composto_retorna_false": [
+   {
+    "a": 24
+   }
+  ],
+  "test_gerado.py::test_r1_produto_de_primo_grande_retorna_true": [
+   {
+    "a": 92
+   }
+  ],
+  "test_gerado.py::test_r1_primo_grande_isolado_retorna_false": [
+   {
+    "a": 97
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_composta_sem_tres_fatores_retorna_false": [
+   {
+    "a": 15
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_par_nao_produto_de_tres_primos_retorna_false": [
+   {
+    "a": 50
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_com_quatro_fatores_mesmo_primo_retorna_false": [
+   {
+    "a": 81
+   }
+  ],
+  "test_gerado.py::test_r1_produto_com_fator_primo_101_e_dois_fatores_retorna_false": [
+   {
+    "a": 202
+   }
+  ],
+  "test_gerado.py::test_r1_fator_101_com_produto_de_quatro_fatores_retorna_false": [
+   {
+    "a": 808
+   }
+  ],
+  "test_gerado.py::test_r1_primo_101_isolado_retorna_false": [
+   {
+    "a": 101
+   }
+  ],
+  "test_gerado.py::test_r1_produto_com_fator_101_2_2_101_retorna_false": [
+   {
+    "a": 404
+   }
+  ],
+  "test_gerado.py::test_r1_produto_com_fator_101_2_3_101_retorna_false": [
+   {
+    "a": 606
+   }
+  ],
+  "test_gerado.py::test_r1_produto_com_fator_101_triplo_retorna_false": [
+   {
+    "a": 1030301
+   }
+  ],
+  "test_gerado.py::test_r1_produto_com_fator_101_e_dois_fatores_retorna_false": [
+   {
+    "a": 202
+   }
+  ],
+  "test_gerado.py::test_r1_primo_101_isolado_retorna_false_r2": [
+   {
+    "a": 101
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 20,
+  "equivalentes": 4,
+  "mortos": 16,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

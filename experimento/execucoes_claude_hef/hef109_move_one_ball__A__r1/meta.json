@@ -1,0 +1,20 @@
+{
+ "run_id": "hef109_move_one_ball__A__r1",
+ "funcao": "hef109_move_one_ball",
+ "condicao": "A",
+ "repeticao": 1,
+ "piloto": false,
+ "provedor": "anthropic",
+ "modelo": "claude-haiku-5-5",
+ "temperatura": null,
+ "max_chamadas": 3,
+ "versao_prompts": "63328cdf9f",
+ "versao_regressao": null,
+ "data": "2026-11-28T23:24:35",
+ "status": "ok",
+ "chamadas": 1,
+ "tokens_entrada": 1295,
+ "tokens_saida": 1553,
+ "tempo_modelo_s": 6.17,
+ "tempo_total_s": 6.17
+}

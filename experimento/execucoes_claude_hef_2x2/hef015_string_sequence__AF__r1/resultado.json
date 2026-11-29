@@ -1,0 +1,128 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 16,
+ "n_validos": 16,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_docstring_zero": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_cinco": "passed",
+  "test_gerado.py::test_r1_limite_inferior_zero_sem_espacos": "passed",
+  "test_gerado.py::test_r1_limite_um_inclui_extremos": "passed",
+  "test_gerado.py::test_r1_inclui_n_inclusive": "passed",
+  "test_gerado.py::test_r1_sequencia_completa_e_ordenada": "passed",
+  "test_gerado.py::test_r1_quantidade_de_elementos_igual_n_mais_um": "passed",
+  "test_gerado.py::test_r1_separador_e_espaco_simples": "passed",
+  "test_gerado.py::test_r1_retorna_string": "passed",
+  "test_gerado.py::test_r1_parametrizado_sequencia_crescente_de_zero_a_n[0]": "passed",
+  "test_gerado.py::test_r1_parametrizado_sequencia_crescente_de_zero_a_n[1]": "passed",
+  "test_gerado.py::test_r1_parametrizado_sequencia_crescente_de_zero_a_n[2]": "passed",
+  "test_gerado.py::test_r1_parametrizado_sequencia_crescente_de_zero_a_n[3]": "passed",
+  "test_gerado.py::test_r1_parametrizado_sequencia_crescente_de_zero_a_n[5]": "passed",
+  "test_gerado.py::test_r1_parametrizado_sequencia_crescente_de_zero_a_n[9]": "passed",
+  "test_gerado.py::test_r1_parametrizado_sequencia_crescente_de_zero_a_n[20]": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_docstring_zero": [
+   {
+    "n": 0
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_cinco": [
+   {
+    "n": 5
+   }
+  ],
+  "test_gerado.py::test_r1_limite_inferior_zero_sem_espacos": [
+   {
+    "n": 0
+   }
+  ],
+  "test_gerado.py::test_r1_limite_um_inclui_extremos": [
+   {
+    "n": 1
+   }
+  ],
+  "test_gerado.py::test_r1_inclui_n_inclusive": [
+   {
+    "n": 7
+   }
+  ],
+  "test_gerado.py::test_r1_sequencia_completa_e_ordenada": [
+   {
+    "n": 10
+   }
+  ],
+  "test_gerado.py::test_r1_quantidade_de_elementos_igual_n_mais_um": [
+   {
+    "n": 12
+   }
+  ],
+  "test_gerado.py::test_r1_separador_e_espaco_simples": [
+   {
+    "n": 4
+   }
+  ],
+  "test_gerado.py::test_r1_retorna_string": [
+   {
+    "n": 3
+   }
+  ],
+  "test_gerado.py::test_r1_parametrizado_sequencia_crescente_de_zero_a_n[0]": [
+   {
+    "n": 0
+   }
+  ],
+  "test_gerado.py::test_r1_parametrizado_sequencia_crescente_de_zero_a_n[1]": [
+   {
+    "n": 1
+   }
+  ],
+  "test_gerado.py::test_r1_parametrizado_sequencia_crescente_de_zero_a_n[2]": [
+   {
+    "n": 2
+   }
+  ],
+  "test_gerado.py::test_r1_parametrizado_sequencia_crescente_de_zero_a_n[3]": [
+   {
+    "n": 3
+   }
+  ],
+  "test_gerado.py::test_r1_parametrizado_sequencia_crescente_de_zero_a_n[5]": [
+   {
+    "n": 5
+   }
+  ],
+  "test_gerado.py::test_r1_parametrizado_sequencia_crescente_de_zero_a_n[9]": [
+   {
+    "n": 9
+   }
+  ],
+  "test_gerado.py::test_r1_parametrizado_sequencia_crescente_de_zero_a_n[20]": [
+   {
+    "n": 20
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": null,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 3,
+  "equivalentes": 0,
+  "mortos": 3,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

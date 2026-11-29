@@ -1,0 +1,170 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 19,
+ "n_validos": 19,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_docstring_30": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_100": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_5": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_10": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_1": "passed",
+  "test_gerado.py::test_r1_limite_n_zero_retorna_zero": "passed",
+  "test_gerado.py::test_r1_limite_n_dois": "passed",
+  "test_gerado.py::test_r1_limite_n_tres": "passed",
+  "test_gerado.py::test_r1_valor_grande_1000": "passed",
+  "test_gerado.py::test_r1_valor_grande_10000": "passed",
+  "test_gerado.py::test_r1_resultado_e_inteiro": "passed",
+  "test_gerado.py::test_r1_crescimento_monotono": "passed",
+  "test_gerado.py::test_r1_identidade_gauss": "passed",
+  "test_gerado.py::test_r1_negativo_retorna_zero": "passed",
+  "test_gerado.py::test_r1_negativo_grande_retorna_zero": "passed",
+  "test_gerado.py::test_r1_limite_menos_dois_retorna_zero": "passed",
+  "test_gerado.py::test_r1_entrada_float_levanta_typeerror": "passed",
+  "test_gerado.py::test_r1_entrada_none_levanta_typeerror": "passed",
+  "test_gerado.py::test_r1_entrada_string_levanta_typeerror": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_docstring_30": [
+   {
+    "n": 30
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_100": [
+   {
+    "n": 100
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_5": [
+   {
+    "n": 5
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_10": [
+   {
+    "n": 10
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_1": [
+   {
+    "n": 1
+   }
+  ],
+  "test_gerado.py::test_r1_limite_n_zero_retorna_zero": [
+   {
+    "n": 0
+   }
+  ],
+  "test_gerado.py::test_r1_limite_n_dois": [
+   {
+    "n": 2
+   }
+  ],
+  "test_gerado.py::test_r1_limite_n_tres": [
+   {
+    "n": 3
+   }
+  ],
+  "test_gerado.py::test_r1_valor_grande_1000": [
+   {
+    "n": 1000
+   }
+  ],
+  "test_gerado.py::test_r1_valor_grande_10000": [
+   {
+    "n": 10000
+   }
+  ],
+  "test_gerado.py::test_r1_resultado_e_inteiro": [
+   {
+    "n": 10
+   }
+  ],
+  "test_gerado.py::test_r1_crescimento_monotono": [
+   {
+    "n": 0
+   },
+   {
+    "n": 1
+   },
+   {
+    "n": 2
+   },
+   {
+    "n": 3
+   },
+   {
+    "n": 4
+   }
+  ],
+  "test_gerado.py::test_r1_identidade_gauss": [
+   {
+    "n": 0
+   },
+   {
+    "n": 1
+   },
+   {
+    "n": 2
+   },
+   {
+    "n": 3
+   },
+   {
+    "n": 4
+   }
+  ],
+  "test_gerado.py::test_r1_negativo_retorna_zero": [
+   {
+    "n": -1
+   }
+  ],
+  "test_gerado.py::test_r1_negativo_grande_retorna_zero": [
+   {
+    "n": -100
+   }
+  ],
+  "test_gerado.py::test_r1_limite_menos_dois_retorna_zero": [
+   {
+    "n": -2
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_float_levanta_typeerror": [
+   {
+    "n": 3.0
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_none_levanta_typeerror": [
+   {
+    "n": null
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_string_levanta_typeerror": [
+   {
+    "n": "10"
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": null,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 2,
+  "equivalentes": 0,
+  "mortos": 2,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

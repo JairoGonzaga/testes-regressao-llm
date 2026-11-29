@@ -1,0 +1,209 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 29,
+ "n_validos": 29,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_docstring_unico_parentese_aberto_retorna_false": "passed",
+  "test_gerado.py::test_r1_docstring_par_simples_retorna_true": "passed",
+  "test_gerado.py::test_r1_docstring_par_aninhado_retorna_true": "passed",
+  "test_gerado.py::test_r1_docstring_fechamento_antes_de_abertura_retorna_false": "passed",
+  "test_gerado.py::test_r1_string_vazia_retorna_true": "passed",
+  "test_gerado.py::test_r1_somente_abertura_unica_incrementa_depth_retorna_false": "passed",
+  "test_gerado.py::test_r1_multiplas_aberturas_sem_fechamento_retorna_false": "passed",
+  "test_gerado.py::test_r1_somente_fechamento_retorna_false_por_depth_negativo": "passed",
+  "test_gerado.py::test_r1_fechamento_isolado_apos_par_retorna_false": "passed",
+  "test_gerado.py::test_r1_depth_negativo_no_meio_retorna_false_antecipadamente": "passed",
+  "test_gerado.py::test_r1_depth_negativo_com_saldo_final_zero_ainda_retorna_false": "passed",
+  "test_gerado.py::test_r1_depth_nunca_negativo_com_saldo_zero_retorna_true": "passed",
+  "test_gerado.py::test_r1_depth_nunca_negativo_mas_saldo_positivo_retorna_false": "passed",
+  "test_gerado.py::test_r1_saldo_final_zero_retorna_true": "passed",
+  "test_gerado.py::test_r1_saldo_final_positivo_retorna_false": "passed",
+  "test_gerado.py::test_r1_saldo_final_positivo_pequeno_retorna_false": "passed",
+  "test_gerado.py::test_r1_profundidade_um_par_retorna_true": "passed",
+  "test_gerado.py::test_r1_profundidade_zero_no_limite_retorna_true": "passed",
+  "test_gerado.py::test_r1_profundidade_menos_um_no_limite_retorna_false": "passed",
+  "test_gerado.py::test_r1_profundidade_grande_balanceada_retorna_true": "passed",
+  "test_gerado.py::test_r1_profundidade_grande_desbalanceada_retorna_false": "passed",
+  "test_gerado.py::test_r1_caractere_invalido_e_tratado_como_fechamento_retorna_false": "passed",
+  "test_gerado.py::test_r1_espaco_tratado_como_fechamento": "passed",
+  "test_gerado.py::test_r1_caractere_invalido_apos_par_completo_retorna_false": "passed",
+  "test_gerado.py::test_r1_caracteres_invalidos_compensados_por_abertura_retornam_true": "passed",
+  "test_gerado.py::test_r1_colchete_tratado_como_fechamento": "passed",
+  "test_gerado.py::test_r1_none_levanta_type_error": "passed",
+  "test_gerado.py::test_r1_inteiro_levanta_type_error": "passed",
+  "test_gerado.py::test_r1_lista_de_caracteres_funciona_como_iteravel": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_docstring_unico_parentese_aberto_retorna_false": [
+   {
+    "brackets": "("
+   }
+  ],
+  "test_gerado.py::test_r1_docstring_par_simples_retorna_true": [
+   {
+    "brackets": "()"
+   }
+  ],
+  "test_gerado.py::test_r1_docstring_par_aninhado_retorna_true": [
+   {
+    "brackets": "(()())"
+   }
+  ],
+  "test_gerado.py::test_r1_docstring_fechamento_antes_de_abertura_retorna_false": [
+   {
+    "brackets": ")(()"
+   }
+  ],
+  "test_gerado.py::test_r1_string_vazia_retorna_true": [
+   {
+    "brackets": ""
+   }
+  ],
+  "test_gerado.py::test_r1_somente_abertura_unica_incrementa_depth_retorna_false": [
+   {
+    "brackets": "("
+   }
+  ],
+  "test_gerado.py::test_r1_multiplas_aberturas_sem_fechamento_retorna_false": [
+   {
+    "brackets": "(((("
+   }
+  ],
+  "test_gerado.py::test_r1_somente_fechamento_retorna_false_por_depth_negativo": [
+   {
+    "brackets": ")"
+   }
+  ],
+  "test_gerado.py::test_r1_fechamento_isolado_apos_par_retorna_false": [
+   {
+    "brackets": "())"
+   }
+  ],
+  "test_gerado.py::test_r1_depth_negativo_no_meio_retorna_false_antecipadamente": [
+   {
+    "brackets": ")()()"
+   }
+  ],
+  "test_gerado.py::test_r1_depth_negativo_com_saldo_final_zero_ainda_retorna_false": [
+   {
+    "brackets": "())("
+   }
+  ],
+  "test_gerado.py::test_r1_depth_nunca_negativo_com_saldo_zero_retorna_true": [
+   {
+    "brackets": "(())"
+   }
+  ],
+  "test_gerado.py::test_r1_depth_nunca_negativo_mas_saldo_positivo_retorna_false": [
+   {
+    "brackets": "(()"
+   }
+  ],
+  "test_gerado.py::test_r1_saldo_final_zero_retorna_true": [
+   {
+    "brackets": "()()"
+   }
+  ],
+  "test_gerado.py::test_r1_saldo_final_positivo_retorna_false": [
+   {
+    "brackets": "(()))("
+   }
+  ],
+  "test_gerado.py::test_r1_saldo_final_positivo_pequeno_retorna_false": [
+   {
+    "brackets": "(()("
+   }
+  ],
+  "test_gerado.py::test_r1_profundidade_um_par_retorna_true": [
+   {
+    "brackets": "()"
+   }
+  ],
+  "test_gerado.py::test_r1_profundidade_zero_no_limite_retorna_true": [
+   {
+    "brackets": "(())()"
+   }
+  ],
+  "test_gerado.py::test_r1_profundidade_menos_um_no_limite_retorna_false": [
+   {
+    "brackets": "(()))"
+   }
+  ],
+  "test_gerado.py::test_r1_profundidade_grande_balanceada_retorna_true": [
+   {
+    "brackets": "(((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((())))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))"
+   }
+  ],
+  "test_gerado.py::test_r1_profundidade_grande_desbalanceada_retorna_false": [
+   {
+    "brackets": "(((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((()))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))"
+   }
+  ],
+  "test_gerado.py::test_r1_caractere_invalido_e_tratado_como_fechamento_retorna_false": [
+   {
+    "brackets": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_espaco_tratado_como_fechamento": [
+   {
+    "brackets": "( )"
+   }
+  ],
+  "test_gerado.py::test_r1_caractere_invalido_apos_par_completo_retorna_false": [
+   {
+    "brackets": "()x"
+   }
+  ],
+  "test_gerado.py::test_r1_caracteres_invalidos_compensados_por_abertura_retornam_true": [
+   {
+    "brackets": "(x"
+   }
+  ],
+  "test_gerado.py::test_r1_colchete_tratado_como_fechamento": [
+   {
+    "brackets": "[]"
+   }
+  ],
+  "test_gerado.py::test_r1_none_levanta_type_error": [
+   {
+    "brackets": null
+   }
+  ],
+  "test_gerado.py::test_r1_inteiro_levanta_type_error": [
+   {
+    "brackets": 123
+   }
+  ],
+  "test_gerado.py::test_r1_lista_de_caracteres_funciona_como_iteravel": [
+   {
+    "brackets": [
+     "(",
+     ")"
+    ]
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 12,
+  "equivalentes": 0,
+  "mortos": 12,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

@@ -1,0 +1,406 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 57,
+ "n_validos": 38,
+ "falsos_alarmes": 0.3333333333333333,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_1_entrada_3": "passed",
+  "test_gerado.py::test_r1_exemplo_2_entrada_12": "passed",
+  "test_gerado.py::test_r1_limite_inferior_n_igual_1": "passed",
+  "test_gerado.py::test_r1_n_igual_2": "passed",
+  "test_gerado.py::test_r1_n_igual_9_todos_digitos_sao_palindromos": "passed",
+  "test_gerado.py::test_r1_n_igual_10_nao_adiciona_palindromo": "passed",
+  "test_gerado.py::test_r1_n_igual_11_primeiro_palindromo_dois_digitos": "passed",
+  "test_gerado.py::test_r1_n_igual_20_sem_palindromo_de_dois_digitos_par": "passed",
+  "test_gerado.py::test_r1_n_igual_22_inclui_palindromo_par_de_dois_digitos": "passed",
+  "test_gerado.py::test_r1_n_igual_99_todos_palindromos_ate_dois_digitos": "failed",
+  "test_gerado.py::test_r1_n_igual_100_nao_muda_com_centena_nao_palindromo": "failed",
+  "test_gerado.py::test_r1_n_igual_101_primeiro_palindromo_tres_digitos": "failed",
+  "test_gerado.py::test_r1_n_igual_111_palindromo_tres_digitos_impar": "failed",
+  "test_gerado.py::test_r1_n_igual_121_palindromo_tres_digitos_impar_extra": "failed",
+  "test_gerado.py::test_r1_limite_superior_n_igual_1000": "failed",
+  "test_gerado.py::test_r1_inclusivo_n_palindromo_entra_na_contagem": "passed",
+  "test_gerado.py::test_r1_inclusivo_n_nao_palindromo_nao_entra": "passed",
+  "test_gerado.py::test_r1_n_igual_4_par_palindromo_incluido": "passed",
+  "test_gerado.py::test_r1_ramo_impar_palindromo_incrementa_impares": "passed",
+  "test_gerado.py::test_r1_ramo_par_palindromo_incrementa_pares": "passed",
+  "test_gerado.py::test_r1_ramo_impar_nao_palindromo_nao_incrementa": "passed",
+  "test_gerado.py::test_r1_ramo_par_nao_palindromo_nao_incrementa": "passed",
+  "test_gerado.py::test_r1_ramo_par_palindromo_dois_digitos": "failed",
+  "test_gerado.py::test_r1_ramo_par_palindromo_tres_digitos_202": "failed",
+  "test_gerado.py::test_r1_ramo_impar_palindromo_tres_digitos_303": "failed",
+  "test_gerado.py::test_r1_laco_uma_iteracao_n_igual_1": "passed",
+  "test_gerado.py::test_r1_laco_duas_iteracoes_n_igual_2": "passed",
+  "test_gerado.py::test_r1_is_palindrome_verdadeiro_um_digito": "passed",
+  "test_gerado.py::test_r1_is_palindrome_verdadeiro_dois_digitos_mesmo_digito": "failed",
+  "test_gerado.py::test_r1_is_palindrome_falso_dois_digitos_distintos": "passed",
+  "test_gerado.py::test_r1_is_palindrome_falso_tres_digitos_distintos": "failed",
+  "test_gerado.py::test_r1_is_palindrome_verdadeiro_tres_digitos_pontas_iguais": "failed",
+  "test_gerado.py::test_r2_entrada_zero_retorna_zero_zero": "passed",
+  "test_gerado.py::test_r2_entrada_negativa_retorna_zero_zero": "passed",
+  "test_gerado.py::test_r2_entrada_negativa_grande_retorna_zero_zero": "passed",
+  "test_gerado.py::test_r2_retorno_e_tupla_de_dois_elementos": "passed",
+  "test_gerado.py::test_r2_retorno_elementos_sao_inteiros": "passed",
+  "test_gerado.py::test_r2_ordem_e_pares_primeiro_impares_depois": "passed",
+  "test_gerado.py::test_r2_soma_pares_impares_igual_total_palindromos_ate_1000": "failed",
+  "test_gerado.py::test_r2_soma_pares_impares_igual_total_palindromos_ate_12": "passed",
+  "test_gerado.py::test_r2_fronteira_n_igual_9_antes_da_dezena": "passed",
+  "test_gerado.py::test_r2_fronteira_n_igual_10_depois_da_dezena": "passed",
+  "test_gerado.py::test_r2_fronteira_n_igual_99_antes_da_centena": "failed",
+  "test_gerado.py::test_r2_fronteira_n_igual_100_depois_da_centena": "failed",
+  "test_gerado.py::test_r2_fronteira_n_igual_999_antes_do_milhar": "failed",
+  "test_gerado.py::test_r2_fronteira_n_igual_1000_limite_superior": "failed",
+  "test_gerado.py::test_r1_parametrizado_valores_conhecidos[1-esperado0]": "passed",
+  "test_gerado.py::test_r1_parametrizado_valores_conhecidos[2-esperado1]": "passed",
+  "test_gerado.py::test_r1_parametrizado_valores_conhecidos[3-esperado2]": "passed",
+  "test_gerado.py::test_r1_parametrizado_valores_conhecidos[4-esperado3]": "passed",
+  "test_gerado.py::test_r1_parametrizado_valores_conhecidos[5-esperado4]": "passed",
+  "test_gerado.py::test_r1_parametrizado_valores_conhecidos[9-esperado5]": "passed",
+  "test_gerado.py::test_r1_parametrizado_valores_conhecidos[11-esperado6]": "passed",
+  "test_gerado.py::test_r1_parametrizado_valores_conhecidos[12-esperado7]": "passed",
+  "test_gerado.py::test_r1_parametrizado_valores_conhecidos[22-esperado8]": "passed",
+  "test_gerado.py::test_r1_parametrizado_valores_conhecidos[101-esperado9]": "failed",
+  "test_gerado.py::test_r1_parametrizado_valores_conhecidos[1000-esperado10]": "failed"
+ },
+ "mensagens_referencia": {
+  "test_gerado.py::test_r1_n_igual_99_todos_palindromos_ate_dois_digitos": "def test_r1_n_igual_99_todos_palindromos_ate_dois_digitos():\n>       assert even_odd_palindrome(99) == (9, 9)\nE       assert (8, 10) == (9, 9)\nE         \nE         At index 0 diff: 8 != 9\nE         Use -v to get more diff\n\ntest_gerado.py:56: AssertionError",
+  "test_gerado.py::test_r1_n_igual_100_nao_muda_com_centena_nao_palindromo": "def test_r1_n_igual_100_nao_muda_com_centena_nao_palindromo():\n>       assert even_odd_palindrome(100) == (9, 9)\nE       assert (8, 10) == (9, 9)\nE         \nE         At index 0 diff: 8 != 9\nE         Use -v to get more diff\n\ntest_gerado.py:61: AssertionError",
+  "test_gerado.py::test_r1_n_igual_101_primeiro_palindromo_tres_digitos": "def test_r1_n_igual_101_primeiro_palindromo_tres_digitos():\n>       assert even_odd_palindrome(101) == (9, 10)\nE       assert (8, 11) == (9, 10)\nE         \nE         At index 0 diff: 8 != 9\nE         Use -v to get more diff\n\ntest_gerado.py:66: AssertionError",
+  "test_gerado.py::test_r1_n_igual_111_palindromo_tres_digitos_impar": "def test_r1_n_igual_111_palindromo_tres_digitos_impar():\n>       assert even_odd_palindrome(111) == (9, 11)\nE       assert (8, 12) == (9, 11)\nE         \nE         At index 0 diff: 8 != 9\nE         Use -v to get more diff\n\ntest_gerado.py:71: AssertionError",
+  "test_gerado.py::test_r1_n_igual_121_palindromo_tres_digitos_impar_extra": "def test_r1_n_igual_121_palindromo_tres_digitos_impar_extra():\n>       assert even_odd_palindrome(121) == (9, 12)\nE       assert (8, 13) == (9, 12)\nE         \nE         At index 0 diff: 8 != 9\nE         Use -v to get more diff\n\ntest_gerado.py:76: AssertionError",
+  "test_gerado.py::test_r1_limite_superior_n_igual_1000": "def test_r1_limite_superior_n_igual_1000():\n>       assert even_odd_palindrome(1000) == (9, 90)\nE       assert (48, 60) == (9, 90)\nE         \nE         At index 0 diff: 48 != 9\nE         Use -v to get more diff\n\ntest_gerado.py:81: AssertionError",
+  "test_gerado.py::test_r1_ramo_par_palindromo_dois_digitos": "def test_r1_ramo_par_palindromo_dois_digitos():\n>       assert even_odd_palindrome(44) == (5, 9)\nE       assert (6, 7) == (5, 9)\nE         \nE         At index 0 diff: 6 != 5\nE         Use -v to get more diff\n\ntest_gerado.py:129: AssertionError",
+  "test_gerado.py::test_r1_ramo_par_palindromo_tres_digitos_202": "def test_r1_ramo_par_palindromo_tres_digitos_202():\n>       assert even_odd_palindrome(202) == (10, 9)\nE       assert (9, 20) == (10, 9)\nE         \nE         At index 0 diff: 9 != 10\nE         Use -v to get more diff\n\ntest_gerado.py:134: AssertionError",
+  "test_gerado.py::test_r1_ramo_impar_palindromo_tres_digitos_303": "def test_r1_ramo_impar_palindromo_tres_digitos_303():\n>       assert even_odd_palindrome(303) == (10, 10)\nE       assert (18, 21) == (10, 10)\nE         \nE         At index 0 diff: 18 != 10\nE         Use -v to get more diff\n\ntest_gerado.py:138: AssertionError",
+  "test_gerado.py::test_r1_is_palindrome_verdadeiro_dois_digitos_mesmo_digito": "def test_r1_is_palindrome_verdadeiro_dois_digitos_mesmo_digito():\n>       assert even_odd_palindrome(55) == (4, 8)\nE       assert (6, 8) == (4, 8)\nE         \nE         At index 0 diff: 6 != 4\nE         Use -v to get more diff\n\ntest_gerado.py:166: AssertionError",
+  "test_gerado.py::test_r1_is_palindrome_falso_tres_digitos_distintos": "def test_r1_is_palindrome_falso_tres_digitos_distintos():\n>       assert even_odd_palindrome(123) == (9, 10)\nE       assert (8, 13) == (9, 10)\nE         \nE         At index 0 diff: 8 != 9\nE         Use -v to get more diff\n\ntest_gerado.py:174: AssertionError",
+  "test_gerado.py::test_r1_is_palindrome_verdadeiro_tres_digitos_pontas_iguais": "def test_r1_is_palindrome_verdadeiro_tres_digitos_pontas_iguais():\n>       assert even_odd_palindrome(131) == (9, 11)\nE       assert (8, 14) == (9, 11)\nE         \nE         At index 0 diff: 8 != 9\nE         Use -v to get more diff\n\ntest_gerado.py:178: AssertionError",
+  "test_gerado.py::test_r2_soma_pares_impares_igual_total_palindromos_ate_1000": "def test_r2_soma_pares_impares_igual_total_palindromos_ate_1000():\n        pares, impares = even_odd_palindrome(1000)\n>       assert pares + impares == 99\nE       assert (48 + 60) == 99\n\ntest_gerado.py:230: AssertionError",
+  "test_gerado.py::test_r2_fronteira_n_igual_99_antes_da_centena": "def test_r2_fronteira_n_igual_99_antes_da_centena():\n>       assert even_odd_palindrome(99) == (9, 9)\nE       assert (8, 10) == (9, 9)\nE         \nE         At index 0 diff: 8 != 9\nE         Use -v to get more diff\n\ntest_gerado.py:251: AssertionError",
+  "test_gerado.py::test_r2_fronteira_n_igual_100_depois_da_centena": "def test_r2_fronteira_n_igual_100_depois_da_centena():\n>       assert even_odd_palindrome(100) == (9, 9)\nE       assert (8, 10) == (9, 9)\nE         \nE         At index 0 diff: 8 != 9\nE         Use -v to get more diff\n\ntest_gerado.py:255: AssertionError",
+  "test_gerado.py::test_r2_fronteira_n_igual_999_antes_do_milhar": "def test_r2_fronteira_n_igual_999_antes_do_milhar():\n>       assert even_odd_palindrome(999) == (9, 90)\nE       assert (48, 60) == (9, 90)\nE         \nE         At index 0 diff: 48 != 9\nE         Use -v to get more diff\n\ntest_gerado.py:259: AssertionError",
+  "test_gerado.py::test_r2_fronteira_n_igual_1000_limite_superior": "def test_r2_fronteira_n_igual_1000_limite_superior():\n>       assert even_odd_palindrome(1000) == (9, 90)\nE       assert (48, 60) == (9, 90)\nE         \nE         At index 0 diff: 48 != 9\nE         Use -v to get more diff\n\ntest_gerado.py:263: AssertionError",
+  "test_gerado.py::test_r1_parametrizado_valores_conhecidos[101-esperado9]": "n = 101, esperado = (9, 10)\n\n    @pytest.mark.parametrize(\n        \"n, esperado\",\n        [\n            (1, (0, 1)),\n            (2, (1, 1)),\n            (3, (1, 2)),\n            (4, (2, 2)),\n            (5, (2, 3)),\n            (9, (4, 5)),\n            (11, (4, 6)),\n            (12, (4, 6)),\n            (22, (5, 6)),\n            (101, (9, 10)),\n            (1000, (9, 90)),\n        ],\n    )\n    def test_r1_parametrizado_valores_conhecidos(n, esperado):\n>       assert even_odd_palindrome(n) == esperado\nE       assert (8, 11) == (9, 10)\nE         \nE         At index 0 diff: 8 != 9\nE         Use -v to get more diff\n\ntest_gerado.py:287: AssertionError",
+  "test_gerado.py::test_r1_parametrizado_valores_conhecidos[1000-esperado10]": "n = 1000, esperado = (9, 90)\n\n    @pytest.mark.parametrize(\n        \"n, esperado\",\n        [\n            (1, (0, 1)),\n            (2, (1, 1)),\n            (3, (1, 2)),\n            (4, (2, 2)),\n            (5, (2, 3)),\n            (9, (4, 5)),\n            (11, (4, 6)),\n            (12, (4, 6)),\n            (22, (5, 6)),\n            (101, (9, 10)),\n            (1000, (9, 90)),\n        ],\n    )\n    def test_r1_parametrizado_valores_conhecidos(n, esperado):\n>       assert even_odd_palindrome(n) == esperado\nE       assert (48, 60) == (9, 90)\nE         \nE         At index 0 diff: 48 != 9\nE         Use -v to get more diff\n\ntest_gerado.py:287: AssertionError"
+ },
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_1_entrada_3": [
+   {
+    "n": 3
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_2_entrada_12": [
+   {
+    "n": 12
+   }
+  ],
+  "test_gerado.py::test_r1_limite_inferior_n_igual_1": [
+   {
+    "n": 1
+   }
+  ],
+  "test_gerado.py::test_r1_n_igual_2": [
+   {
+    "n": 2
+   }
+  ],
+  "test_gerado.py::test_r1_n_igual_9_todos_digitos_sao_palindromos": [
+   {
+    "n": 9
+   }
+  ],
+  "test_gerado.py::test_r1_n_igual_10_nao_adiciona_palindromo": [
+   {
+    "n": 10
+   }
+  ],
+  "test_gerado.py::test_r1_n_igual_11_primeiro_palindromo_dois_digitos": [
+   {
+    "n": 11
+   }
+  ],
+  "test_gerado.py::test_r1_n_igual_20_sem_palindromo_de_dois_digitos_par": [
+   {
+    "n": 20
+   }
+  ],
+  "test_gerado.py::test_r1_n_igual_22_inclui_palindromo_par_de_dois_digitos": [
+   {
+    "n": 22
+   }
+  ],
+  "test_gerado.py::test_r1_n_igual_99_todos_palindromos_ate_dois_digitos": [
+   {
+    "n": 99
+   }
+  ],
+  "test_gerado.py::test_r1_n_igual_100_nao_muda_com_centena_nao_palindromo": [
+   {
+    "n": 100
+   }
+  ],
+  "test_gerado.py::test_r1_n_igual_101_primeiro_palindromo_tres_digitos": [
+   {
+    "n": 101
+   }
+  ],
+  "test_gerado.py::test_r1_n_igual_111_palindromo_tres_digitos_impar": [
+   {
+    "n": 111
+   }
+  ],
+  "test_gerado.py::test_r1_n_igual_121_palindromo_tres_digitos_impar_extra": [
+   {
+    "n": 121
+   }
+  ],
+  "test_gerado.py::test_r1_limite_superior_n_igual_1000": [
+   {
+    "n": 1000
+   }
+  ],
+  "test_gerado.py::test_r1_inclusivo_n_palindromo_entra_na_contagem": [
+   {
+    "n": 2
+   },
+   {
+    "n": 3
+   }
+  ],
+  "test_gerado.py::test_r1_inclusivo_n_nao_palindromo_nao_entra": [
+   {
+    "n": 10
+   },
+   {
+    "n": 9
+   }
+  ],
+  "test_gerado.py::test_r1_n_igual_4_par_palindromo_incluido": [
+   {
+    "n": 4
+   }
+  ],
+  "test_gerado.py::test_r1_ramo_impar_palindromo_incrementa_impares": [
+   {
+    "n": 1
+   }
+  ],
+  "test_gerado.py::test_r1_ramo_par_palindromo_incrementa_pares": [
+   {
+    "n": 2
+   }
+  ],
+  "test_gerado.py::test_r1_ramo_impar_nao_palindromo_nao_incrementa": [
+   {
+    "n": 13
+   },
+   {
+    "n": 12
+   }
+  ],
+  "test_gerado.py::test_r1_ramo_par_nao_palindromo_nao_incrementa": [
+   {
+    "n": 10
+   },
+   {
+    "n": 9
+   }
+  ],
+  "test_gerado.py::test_r1_ramo_par_palindromo_dois_digitos": [
+   {
+    "n": 44
+   }
+  ],
+  "test_gerado.py::test_r1_ramo_par_palindromo_tres_digitos_202": [
+   {
+    "n": 202
+   }
+  ],
+  "test_gerado.py::test_r1_ramo_impar_palindromo_tres_digitos_303": [
+   {
+    "n": 303
+   }
+  ],
+  "test_gerado.py::test_r1_laco_uma_iteracao_n_igual_1": [
+   {
+    "n": 1
+   }
+  ],
+  "test_gerado.py::test_r1_laco_duas_iteracoes_n_igual_2": [
+   {
+    "n": 2
+   }
+  ],
+  "test_gerado.py::test_r1_is_palindrome_verdadeiro_um_digito": [
+   {
+    "n": 5
+   }
+  ],
+  "test_gerado.py::test_r1_is_palindrome_verdadeiro_dois_digitos_mesmo_digito": [
+   {
+    "n": 55
+   }
+  ],
+  "test_gerado.py::test_r1_is_palindrome_falso_dois_digitos_distintos": [
+   {
+    "n": 12
+   }
+  ],
+  "test_gerado.py::test_r1_is_palindrome_falso_tres_digitos_distintos": [
+   {
+    "n": 123
+   }
+  ],
+  "test_gerado.py::test_r1_is_palindrome_verdadeiro_tres_digitos_pontas_iguais": [
+   {
+    "n": 131
+   }
+  ],
+  "test_gerado.py::test_r2_entrada_zero_retorna_zero_zero": [
+   {
+    "n": 0
+   }
+  ],
+  "test_gerado.py::test_r2_entrada_negativa_retorna_zero_zero": [
+   {
+    "n": -1
+   }
+  ],
+  "test_gerado.py::test_r2_entrada_negativa_grande_retorna_zero_zero": [
+   {
+    "n": -1000
+   }
+  ],
+  "test_gerado.py::test_r2_retorno_e_tupla_de_dois_elementos": [
+   {
+    "n": 12
+   }
+  ],
+  "test_gerado.py::test_r2_retorno_elementos_sao_inteiros": [
+   {
+    "n": 12
+   }
+  ],
+  "test_gerado.py::test_r2_ordem_e_pares_primeiro_impares_depois": [
+   {
+    "n": 3
+   }
+  ],
+  "test_gerado.py::test_r2_soma_pares_impares_igual_total_palindromos_ate_1000": [
+   {
+    "n": 1000
+   }
+  ],
+  "test_gerado.py::test_r2_soma_pares_impares_igual_total_palindromos_ate_12": [
+   {
+    "n": 12
+   }
+  ],
+  "test_gerado.py::test_r2_fronteira_n_igual_9_antes_da_dezena": [
+   {
+    "n": 9
+   }
+  ],
+  "test_gerado.py::test_r2_fronteira_n_igual_10_depois_da_dezena": [
+   {
+    "n": 10
+   }
+  ],
+  "test_gerado.py::test_r2_fronteira_n_igual_99_antes_da_centena": [
+   {
+    "n": 99
+   }
+  ],
+  "test_gerado.py::test_r2_fronteira_n_igual_100_depois_da_centena": [
+   {
+    "n": 100
+   }
+  ],
+  "test_gerado.py::test_r2_fronteira_n_igual_999_antes_do_milhar": [
+   {
+    "n": 999
+   }
+  ],
+  "test_gerado.py::test_r2_fronteira_n_igual_1000_limite_superior": [
+   {
+    "n": 1000
+   }
+  ],
+  "test_gerado.py::test_r1_parametrizado_valores_conhecidos[1-esperado0]": [
+   {
+    "n": 1
+   }
+  ],
+  "test_gerado.py::test_r1_parametrizado_valores_conhecidos[2-esperado1]": [
+   {
+    "n": 2
+   }
+  ],
+  "test_gerado.py::test_r1_parametrizado_valores_conhecidos[3-esperado2]": [
+   {
+    "n": 3
+   }
+  ],
+  "test_gerado.py::test_r1_parametrizado_valores_conhecidos[4-esperado3]": [
+   {
+    "n": 4
+   }
+  ],
+  "test_gerado.py::test_r1_parametrizado_valores_conhecidos[5-esperado4]": [
+   {
+    "n": 5
+   }
+  ],
+  "test_gerado.py::test_r1_parametrizado_valores_conhecidos[9-esperado5]": [
+   {
+    "n": 9
+   }
+  ],
+  "test_gerado.py::test_r1_parametrizado_valores_conhecidos[11-esperado6]": [
+   {
+    "n": 11
+   }
+  ],
+  "test_gerado.py::test_r1_parametrizado_valores_conhecidos[12-esperado7]": [
+   {
+    "n": 12
+   }
+  ],
+  "test_gerado.py::test_r1_parametrizado_valores_conhecidos[22-esperado8]": [
+   {
+    "n": 22
+   }
+  ],
+  "test_gerado.py::test_r1_parametrizado_valores_conhecidos[101-esperado9]": [
+   {
+    "n": 101
+   }
+  ],
+  "test_gerado.py::test_r1_parametrizado_valores_conhecidos[1000-esperado10]": [
+   {
+    "n": 1000
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 21,
+  "equivalentes": 0,
+  "mortos": 21,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

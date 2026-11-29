@@ -1,0 +1,106 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 10,
+ "n_validos": 10,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_add_exemplo_2_3": "passed",
+  "test_gerado.py::test_r1_add_exemplo_5_7": "passed",
+  "test_gerado.py::test_r1_add_zeros": "passed",
+  "test_gerado.py::test_r1_add_zero_a_esquerda": "passed",
+  "test_gerado.py::test_r1_add_zero_a_direita": "passed",
+  "test_gerado.py::test_r1_add_negativos": "passed",
+  "test_gerado.py::test_r1_add_positivo_e_negativo": "passed",
+  "test_gerado.py::test_r1_add_negativo_e_positivo_resultado_negativo": "passed",
+  "test_gerado.py::test_r1_add_comutativa": "passed",
+  "test_gerado.py::test_r1_add_inteiros_grandes": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_add_exemplo_2_3": [
+   {
+    "x": 2,
+    "y": 3
+   }
+  ],
+  "test_gerado.py::test_r1_add_exemplo_5_7": [
+   {
+    "x": 5,
+    "y": 7
+   }
+  ],
+  "test_gerado.py::test_r1_add_zeros": [
+   {
+    "x": 0,
+    "y": 0
+   }
+  ],
+  "test_gerado.py::test_r1_add_zero_a_esquerda": [
+   {
+    "x": 0,
+    "y": 9
+   }
+  ],
+  "test_gerado.py::test_r1_add_zero_a_direita": [
+   {
+    "x": 9,
+    "y": 0
+   }
+  ],
+  "test_gerado.py::test_r1_add_negativos": [
+   {
+    "x": -4,
+    "y": -6
+   }
+  ],
+  "test_gerado.py::test_r1_add_positivo_e_negativo": [
+   {
+    "x": 10,
+    "y": -3
+   }
+  ],
+  "test_gerado.py::test_r1_add_negativo_e_positivo_resultado_negativo": [
+   {
+    "x": -10,
+    "y": 3
+   }
+  ],
+  "test_gerado.py::test_r1_add_comutativa": [
+   {
+    "x": 4,
+    "y": 11
+   },
+   {
+    "x": 11,
+    "y": 4
+   }
+  ],
+  "test_gerado.py::test_r1_add_inteiros_grandes": [
+   {
+    "x": 1000000000000000000,
+    "y": 1000000000000000000
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": null,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 1,
+  "equivalentes": 0,
+  "mortos": 1,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

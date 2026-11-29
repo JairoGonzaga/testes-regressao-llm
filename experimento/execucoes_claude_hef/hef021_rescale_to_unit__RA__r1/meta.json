@@ -1,0 +1,22 @@
+{
+ "run_id": "hef021_rescale_to_unit__RA__r1",
+ "funcao": "hef021_rescale_to_unit",
+ "condicao": "RA",
+ "repeticao": 1,
+ "piloto": false,
+ "provedor": "anthropic",
+ "modelo": "claude-haiku-5-5",
+ "temperatura": null,
+ "max_chamadas": 3,
+ "versao_prompts": "63328cdf9f",
+ "versao_regressao": "96ca3dde2e",
+ "data": "2026-11-28T22:58:03",
+ "status": "ok",
+ "rodadas": 0,
+ "removidos_total": 0,
+ "chamadas": 1,
+ "tokens_entrada": 1085,
+ "tokens_saida": 1657,
+ "tempo_modelo_s": 6.1,
+ "tempo_total_s": 18.49
+}

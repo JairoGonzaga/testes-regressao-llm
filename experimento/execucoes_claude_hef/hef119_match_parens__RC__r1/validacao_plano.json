@@ -1,0 +1,12 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_r1_limite_val_final_negativo_sem_passar_por_zero_antes",
+   "test_r1_limite_um_fechamento_extra_nao_resolve_por_ordem"
+  ],
+  "erro": null,
+  "mutantes_retorno": 11,
+  "sobreviventes_retorno": []
+ }
+]

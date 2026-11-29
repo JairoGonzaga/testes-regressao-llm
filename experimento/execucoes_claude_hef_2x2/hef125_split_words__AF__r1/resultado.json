@@ -1,0 +1,122 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 15,
+ "n_validos": 15,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_split_on_whitespace_basic": "passed",
+  "test_gerado.py::test_r1_split_on_whitespace_multiple_words": "passed",
+  "test_gerado.py::test_r1_whitespace_takes_precedence_over_commas": "passed",
+  "test_gerado.py::test_r1_split_on_commas_when_no_whitespace": "passed",
+  "test_gerado.py::test_r1_split_on_commas_multiple_parts": "passed",
+  "test_gerado.py::test_r1_odd_order_lowercase_letters_example": "passed",
+  "test_gerado.py::test_r1_odd_order_counts_only_odd_positions": "passed",
+  "test_gerado.py::test_r1_odd_order_first_and_last_letters": "passed",
+  "test_gerado.py::test_r1_odd_order_all_odd_letters": "passed",
+  "test_gerado.py::test_r1_odd_order_all_even_letters_returns_zero": "passed",
+  "test_gerado.py::test_r1_odd_order_full_alphabet": "passed",
+  "test_gerado.py::test_r1_odd_order_ignores_uppercase_letters": "passed",
+  "test_gerado.py::test_r1_odd_order_mixed_case_counts_only_lowercase": "passed",
+  "test_gerado.py::test_r1_odd_order_empty_string_returns_zero": "passed",
+  "test_gerado.py::test_r1_odd_order_non_letter_characters_ignored": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_split_on_whitespace_basic": [
+   {
+    "txt": "Hello world!"
+   }
+  ],
+  "test_gerado.py::test_r1_split_on_whitespace_multiple_words": [
+   {
+    "txt": "one two three"
+   }
+  ],
+  "test_gerado.py::test_r1_whitespace_takes_precedence_over_commas": [
+   {
+    "txt": "Hello, world!"
+   }
+  ],
+  "test_gerado.py::test_r1_split_on_commas_when_no_whitespace": [
+   {
+    "txt": "Hello,world!"
+   }
+  ],
+  "test_gerado.py::test_r1_split_on_commas_multiple_parts": [
+   {
+    "txt": "a,b,c"
+   }
+  ],
+  "test_gerado.py::test_r1_odd_order_lowercase_letters_example": [
+   {
+    "txt": "abcdef"
+   }
+  ],
+  "test_gerado.py::test_r1_odd_order_counts_only_odd_positions": [
+   {
+    "txt": "abcd"
+   }
+  ],
+  "test_gerado.py::test_r1_odd_order_first_and_last_letters": [
+   {
+    "txt": "az"
+   }
+  ],
+  "test_gerado.py::test_r1_odd_order_all_odd_letters": [
+   {
+    "txt": "bdfhjlnprtvxz"
+   }
+  ],
+  "test_gerado.py::test_r1_odd_order_all_even_letters_returns_zero": [
+   {
+    "txt": "acegikmoqsuwy"
+   }
+  ],
+  "test_gerado.py::test_r1_odd_order_full_alphabet": [
+   {
+    "txt": "abcdefghijklmnopqrstuvwxyz"
+   }
+  ],
+  "test_gerado.py::test_r1_odd_order_ignores_uppercase_letters": [
+   {
+    "txt": "ABCDEF"
+   }
+  ],
+  "test_gerado.py::test_r1_odd_order_mixed_case_counts_only_lowercase": [
+   {
+    "txt": "bBdD"
+   }
+  ],
+  "test_gerado.py::test_r1_odd_order_empty_string_returns_zero": [
+   {
+    "txt": ""
+   }
+  ],
+  "test_gerado.py::test_r1_odd_order_non_letter_characters_ignored": [
+   {
+    "txt": "b1d2f!"
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 11,
+  "equivalentes": 0,
+  "mortos": 11,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

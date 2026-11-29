@@ -1,0 +1,107 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 12,
+ "n_validos": 12,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_da_docstring": "passed",
+  "test_gerado.py::test_r1_somente_minusculas_viram_maiusculas": "passed",
+  "test_gerado.py::test_r1_somente_maiusculas_viram_minusculas": "passed",
+  "test_gerado.py::test_r1_mistura_alternada": "passed",
+  "test_gerado.py::test_r1_string_vazia": "passed",
+  "test_gerado.py::test_r1_sem_letras_permanece_igual": "passed",
+  "test_gerado.py::test_r1_letras_e_nao_letras_misturados": "passed",
+  "test_gerado.py::test_r1_inverter_duas_vezes_restaura_original": "passed",
+  "test_gerado.py::test_r1_caractere_unico_fronteira[a-A]": "passed",
+  "test_gerado.py::test_r1_caractere_unico_fronteira[A-a]": "passed",
+  "test_gerado.py::test_r1_caractere_unico_fronteira[Z-z]": "passed",
+  "test_gerado.py::test_r1_caractere_unico_fronteira[z-Z]": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_da_docstring": [
+   {
+    "string": "Hello"
+   }
+  ],
+  "test_gerado.py::test_r1_somente_minusculas_viram_maiusculas": [
+   {
+    "string": "abc"
+   }
+  ],
+  "test_gerado.py::test_r1_somente_maiusculas_viram_minusculas": [
+   {
+    "string": "XYZ"
+   }
+  ],
+  "test_gerado.py::test_r1_mistura_alternada": [
+   {
+    "string": "aBcDeF"
+   }
+  ],
+  "test_gerado.py::test_r1_string_vazia": [
+   {
+    "string": ""
+   }
+  ],
+  "test_gerado.py::test_r1_sem_letras_permanece_igual": [
+   {
+    "string": "123 !?"
+   }
+  ],
+  "test_gerado.py::test_r1_letras_e_nao_letras_misturados": [
+   {
+    "string": "a1B2-c3"
+   }
+  ],
+  "test_gerado.py::test_r1_inverter_duas_vezes_restaura_original": [
+   {
+    "string": "Hello World 123"
+   },
+   {
+    "string": "hELLO wORLD 123"
+   }
+  ],
+  "test_gerado.py::test_r1_caractere_unico_fronteira[a-A]": [
+   {
+    "string": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_caractere_unico_fronteira[A-a]": [
+   {
+    "string": "A"
+   }
+  ],
+  "test_gerado.py::test_r1_caractere_unico_fronteira[Z-z]": [
+   {
+    "string": "Z"
+   }
+  ],
+  "test_gerado.py::test_r1_caractere_unico_fronteira[z-Z]": [
+   {
+    "string": "z"
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": null,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 0,
+  "equivalentes": 0,
+  "mortos": 0,
+  "sobreviventes": []
+ },
+ "mutation_score": null
+}

@@ -1,0 +1,21 @@
+{
+ "run_id": "hef077_iscube__RS__r1",
+ "funcao": "hef077_iscube",
+ "condicao": "RS",
+ "repeticao": 1,
+ "piloto": false,
+ "provedor": "anthropic",
+ "modelo": "claude-haiku-5-5",
+ "temperatura": null,
+ "max_chamadas": 3,
+ "versao_prompts": "63328cdf9f",
+ "versao_regressao": "96ca3dde2e",
+ "data": "2026-11-28T23:19:31",
+ "status": "ok",
+ "chamadas": 1,
+ "tokens_entrada": 1042,
+ "tokens_saida": 1731,
+ "tempo_modelo_s": 6.01,
+ "tempo_total_s": 18.48,
+ "origem": "hef077_iscube__RA__r1"
+}

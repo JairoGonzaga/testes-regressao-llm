@@ -1,0 +1,23 @@
+{
+ "run_id": "hef038_decode_cyclic__RC__r1",
+ "funcao": "hef038_decode_cyclic",
+ "condicao": "RC",
+ "repeticao": 1,
+ "piloto": false,
+ "provedor": "anthropic",
+ "modelo": "claude-haiku-5-5",
+ "temperatura": null,
+ "max_chamadas": 3,
+ "versao_prompts": "63328cdf9f",
+ "versao_regressao": "96ca3dde2e",
+ "data": "2026-11-28T23:03:01",
+ "status": "ok",
+ "rodadas": 2,
+ "removidos_total": 5,
+ "aviso": "coleta:      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\ntest_gerado.py:3: in <module>\n    from alvo import decode_cyclic, encode_cyclic\nE   ImportError: cannot import name 'encode_cyclic' from 'alvo' (C:\\Users\\isaac\\AppData\\Local\\Temp\\agente_testes_uy3qhiqk\\alvo.py). Did you mean: 'decode_cyclic'?",
+ "chamadas": 3,
+ "tokens_entrada": 9724,
+ "tokens_saida": 5398,
+ "tempo_modelo_s": 21.51,
+ "tempo_total_s": 114.46
+}

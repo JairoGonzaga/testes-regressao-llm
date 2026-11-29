@@ -1,0 +1,288 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 24,
+ "n_validos": 23,
+ "falsos_alarmes": 0.041666666666666664,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_da_docstring": "passed",
+  "test_gerado.py::test_r1_exemplo_com_numeros_estranhos_da_docstring": "passed",
+  "test_gerado.py::test_r1_mapeamento_completo_1_a_9": "passed",
+  "test_gerado.py::test_r1_mapeamento_individual_cada_digito": "passed",
+  "test_gerado.py::test_r1_ordenacao_decrescente_antes_do_mapeamento": "passed",
+  "test_gerado.py::test_r1_array_vazio_retorna_lista_vazia": "passed",
+  "test_gerado.py::test_r1_retorno_e_lista_para_array_vazio": "passed",
+  "test_gerado.py::test_r1_limite_inferior_zero_e_ignorado": "passed",
+  "test_gerado.py::test_r1_limite_inferior_um_e_aceito": "passed",
+  "test_gerado.py::test_r1_limite_superior_nove_e_aceito": "passed",
+  "test_gerado.py::test_r1_limite_superior_dez_e_ignorado": "passed",
+  "test_gerado.py::test_r1_numeros_negativos_sao_ignorados": "passed",
+  "test_gerado.py::test_r1_numeros_grandes_sao_ignorados": "passed",
+  "test_gerado.py::test_r1_zero_e_negativos_misturados_com_validos": "passed",
+  "test_gerado.py::test_r1_floats_nao_mapeados_sao_ignorados": "passed",
+  "test_gerado.py::test_r1_float_inteiro_equivalente_e_mapeado": "passed",
+  "test_gerado.py::test_r1_strings_sao_ignoradas": "passed",
+  "test_gerado.py::test_r1_none_e_ignorado": "passed",
+  "test_gerado.py::test_r1_booleanos_sao_mapeados_como_inteiros": "passed",
+  "test_gerado.py::test_r1_mistura_de_tipos_invalidos_e_validos": "failed",
+  "test_gerado.py::test_r1_duplicatas_sao_preservadas": "passed",
+  "test_gerado.py::test_r1_duplicatas_com_ordem_decrescente": "passed",
+  "test_gerado.py::test_r1_entrada_original_nao_e_modificada": "passed",
+  "test_gerado.py::test_r1_somente_invalidos_retorna_lista_vazia": "passed"
+ },
+ "mensagens_referencia": {
+  "test_gerado.py::test_r1_mistura_de_tipos_invalidos_e_validos": "\"Five\", \"Four\", \"Three\", \"Two\", \"Two\", \"One\", \"One\"]\n    \n          If the array is empty, return an empty array:\n          arr = []\n          return []\n    \n          If the array has any strange number ignore it:\n          arr = [1, -1 , 55]\n                -> sort arr -> [-1, 1, 55]\n                -> reverse arr -> [55, 1, -1]\n          return = ['One']\n        \"\"\"\n        dic = {\n            1: \"One\",\n            2: \"Two\",\n            3: \"Three\",\n            4: \"Four\",\n            5: \"Five\",\n            6: \"Six\",\n            7: \"Seven\",\n            8: \"Eight\",\n            9: \"Nine\",\n        }\n>       sorted_arr = sorted(arr, reverse=True)\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^\nE       TypeError: '<' not supported between instances of 'NoneType' and 'int'\n\nalvo.py:36: TypeError"
+ },
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_da_docstring": [
+   {
+    "arr": [
+     2,
+     1,
+     1,
+     4,
+     5,
+     8,
+     2,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_com_numeros_estranhos_da_docstring": [
+   {
+    "arr": [
+     1,
+     -1,
+     55
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_mapeamento_completo_1_a_9": [
+   {
+    "arr": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_mapeamento_individual_cada_digito": [
+   {
+    "arr": [
+     1
+    ]
+   },
+   {
+    "arr": [
+     2
+    ]
+   },
+   {
+    "arr": [
+     3
+    ]
+   },
+   {
+    "arr": [
+     4
+    ]
+   },
+   {
+    "arr": [
+     5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_ordenacao_decrescente_antes_do_mapeamento": [
+   {
+    "arr": [
+     3,
+     9,
+     1,
+     7
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_array_vazio_retorna_lista_vazia": [
+   {
+    "arr": []
+   }
+  ],
+  "test_gerado.py::test_r1_retorno_e_lista_para_array_vazio": [
+   {
+    "arr": []
+   }
+  ],
+  "test_gerado.py::test_r1_limite_inferior_zero_e_ignorado": [
+   {
+    "arr": [
+     0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_limite_inferior_um_e_aceito": [
+   {
+    "arr": [
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_limite_superior_nove_e_aceito": [
+   {
+    "arr": [
+     9
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_limite_superior_dez_e_ignorado": [
+   {
+    "arr": [
+     10
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_numeros_negativos_sao_ignorados": [
+   {
+    "arr": [
+     -1,
+     -5,
+     -9
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_numeros_grandes_sao_ignorados": [
+   {
+    "arr": [
+     55,
+     100,
+     1000
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_zero_e_negativos_misturados_com_validos": [
+   {
+    "arr": [
+     0,
+     1,
+     -1,
+     9,
+     10
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_floats_nao_mapeados_sao_ignorados": [
+   {
+    "arr": [
+     2.5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_float_inteiro_equivalente_e_mapeado": [
+   {
+    "arr": [
+     1.0,
+     2.0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_strings_sao_ignoradas": [
+   {
+    "arr": [
+     "1",
+     "2"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_none_e_ignorado": [
+   {
+    "arr": [
+     null
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_booleanos_sao_mapeados_como_inteiros": [
+   {
+    "arr": [
+     true,
+     false
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_mistura_de_tipos_invalidos_e_validos": [
+   {
+    "arr": [
+     3,
+     "x",
+     null,
+     7,
+     2.5,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_duplicatas_sao_preservadas": [
+   {
+    "arr": [
+     5,
+     5,
+     5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_duplicatas_com_ordem_decrescente": [
+   {
+    "arr": [
+     2,
+     1,
+     1,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_original_nao_e_modificada": [
+   {
+    "arr": [
+     3,
+     1,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_somente_invalidos_retorna_lista_vazia": [
+   {
+    "arr": [
+     0,
+     -3,
+     10,
+     99
+    ]
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 19,
+  "equivalentes": 4,
+  "mortos": 15,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

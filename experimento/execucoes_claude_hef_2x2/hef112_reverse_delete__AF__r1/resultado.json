@@ -1,0 +1,155 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 17,
+ "n_validos": 17,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_abcde_ae_retorna_bcd_false": "passed",
+  "test_gerado.py::test_r1_exemplo_abcdef_b_retorna_acdef_false": "passed",
+  "test_gerado.py::test_r1_exemplo_abcdedcba_ab_retorna_cdedc_true": "passed",
+  "test_gerado.py::test_r1_retorno_e_tupla_com_string_e_bool": "passed",
+  "test_gerado.py::test_r1_remove_todas_ocorrencias_do_caractere": "passed",
+  "test_gerado.py::test_r1_c_sem_caracteres_presentes_em_s_mantem_s": "passed",
+  "test_gerado.py::test_r1_c_vazio_mantem_s_e_verifica_palindromo": "passed",
+  "test_gerado.py::test_r1_s_vazio_retorna_string_vazia_e_true": "passed",
+  "test_gerado.py::test_r1_s_e_c_vazios_retorna_string_vazia_e_true": "passed",
+  "test_gerado.py::test_r1_remover_todos_os_caracteres_resulta_em_vazio_true": "passed",
+  "test_gerado.py::test_r1_resultado_de_um_caractere_e_palindromo": "passed",
+  "test_gerado.py::test_r1_resultado_palindromo_de_dois_caracteres_iguais": "passed",
+  "test_gerado.py::test_r1_resultado_nao_palindromo_quando_inverso_difere": "passed",
+  "test_gerado.py::test_r1_distingue_maiusculas_de_minusculas": "passed",
+  "test_gerado.py::test_r1_ordem_dos_caracteres_em_c_nao_importa": "passed",
+  "test_gerado.py::test_r1_caracteres_repetidos_em_c_nao_alteram_resultado": "passed",
+  "test_gerado.py::test_r1_palindromo_com_caracteres_nao_removidos_no_meio": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_abcde_ae_retorna_bcd_false": [
+   {
+    "s": "abcde",
+    "c": "ae"
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_abcdef_b_retorna_acdef_false": [
+   {
+    "s": "abcdef",
+    "c": "b"
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_abcdedcba_ab_retorna_cdedc_true": [
+   {
+    "s": "abcdedcba",
+    "c": "ab"
+   }
+  ],
+  "test_gerado.py::test_r1_retorno_e_tupla_com_string_e_bool": [
+   {
+    "s": "abcde",
+    "c": "ae"
+   }
+  ],
+  "test_gerado.py::test_r1_remove_todas_ocorrencias_do_caractere": [
+   {
+    "s": "aabaa",
+    "c": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_c_sem_caracteres_presentes_em_s_mantem_s": [
+   {
+    "s": "abc",
+    "c": "xyz"
+   }
+  ],
+  "test_gerado.py::test_r1_c_vazio_mantem_s_e_verifica_palindromo": [
+   {
+    "s": "aba",
+    "c": ""
+   }
+  ],
+  "test_gerado.py::test_r1_s_vazio_retorna_string_vazia_e_true": [
+   {
+    "s": "",
+    "c": "abc"
+   }
+  ],
+  "test_gerado.py::test_r1_s_e_c_vazios_retorna_string_vazia_e_true": [
+   {
+    "s": "",
+    "c": ""
+   }
+  ],
+  "test_gerado.py::test_r1_remover_todos_os_caracteres_resulta_em_vazio_true": [
+   {
+    "s": "abc",
+    "c": "abc"
+   }
+  ],
+  "test_gerado.py::test_r1_resultado_de_um_caractere_e_palindromo": [
+   {
+    "s": "xa",
+    "c": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_resultado_palindromo_de_dois_caracteres_iguais": [
+   {
+    "s": "aabb",
+    "c": "b"
+   }
+  ],
+  "test_gerado.py::test_r1_resultado_nao_palindromo_quando_inverso_difere": [
+   {
+    "s": "abcz",
+    "c": "z"
+   }
+  ],
+  "test_gerado.py::test_r1_distingue_maiusculas_de_minusculas": [
+   {
+    "s": "aAa",
+    "c": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_ordem_dos_caracteres_em_c_nao_importa": [
+   {
+    "s": "abcde",
+    "c": "ea"
+   },
+   {
+    "s": "abcde",
+    "c": "ae"
+   }
+  ],
+  "test_gerado.py::test_r1_caracteres_repetidos_em_c_nao_alteram_resultado": [
+   {
+    "s": "abcde",
+    "c": "aaee"
+   }
+  ],
+  "test_gerado.py::test_r1_palindromo_com_caracteres_nao_removidos_no_meio": [
+   {
+    "s": "axbxa",
+    "c": "x"
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": null,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 4,
+  "equivalentes": 0,
+  "mortos": 4,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

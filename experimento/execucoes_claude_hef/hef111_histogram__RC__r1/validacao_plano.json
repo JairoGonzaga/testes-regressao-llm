@@ -1,0 +1,33 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_r1_tokens_vazios_nao_sao_contados_como_maximo",
+   "test_r1_espacos_duplicados_entre_letras"
+  ],
+  "erro": null,
+  "mutantes_retorno": 4,
+  "sobreviventes_retorno": [
+   "m008"
+  ]
+ },
+ {
+  "rodada": 1,
+  "removidos": [],
+  "erro": null,
+  "mutantes_retorno": 4,
+  "sobreviventes_retorno": [
+   "m008"
+  ]
+ },
+ {
+  "rodada": 2,
+  "removidos": [],
+  "erro": null,
+  "descartada": "resposta não compila",
+  "mutantes_retorno": 4,
+  "sobreviventes_retorno": [
+   "m008"
+  ]
+ }
+]

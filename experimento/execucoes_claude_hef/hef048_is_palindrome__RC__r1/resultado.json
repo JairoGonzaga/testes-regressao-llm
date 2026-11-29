@@ -1,0 +1,247 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 31,
+ "n_validos": 31,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_empty_string_is_palindrome": "passed",
+  "test_gerado.py::test_r1_odd_length_palindrome_aba": "passed",
+  "test_gerado.py::test_r1_all_same_characters_aaaaa": "passed",
+  "test_gerado.py::test_r1_non_palindrome_zbcd": "passed",
+  "test_gerado.py::test_r1_single_character_is_palindrome": "passed",
+  "test_gerado.py::test_r1_two_equal_characters_is_palindrome": "passed",
+  "test_gerado.py::test_r1_two_different_characters_is_not_palindrome": "passed",
+  "test_gerado.py::test_r1_even_length_palindrome": "passed",
+  "test_gerado.py::test_r1_even_length_non_palindrome_fails_on_middle_pair": "passed",
+  "test_gerado.py::test_r1_mismatch_only_on_last_pair": "passed",
+  "test_gerado.py::test_r1_mismatch_at_second_position_only": "passed",
+  "test_gerado.py::test_r1_odd_length_palindrome_with_longer_content": "passed",
+  "test_gerado.py::test_r1_case_sensitive_uppercase_vs_lowercase": "passed",
+  "test_gerado.py::test_r1_case_sensitive_mixed_string": "passed",
+  "test_gerado.py::test_r1_whitespace_is_significant": "passed",
+  "test_gerado.py::test_r1_digits_and_symbols_are_compared_literally": "passed",
+  "test_gerado.py::test_r1_unicode_characters": "passed",
+  "test_gerado.py::test_r1_returns_bool_type_true": "passed",
+  "test_gerado.py::test_r1_returns_bool_type_false": "passed",
+  "test_gerado.py::test_r1_parametrized_regression_table[-True]": "passed",
+  "test_gerado.py::test_r1_parametrized_regression_table[a-True]": "passed",
+  "test_gerado.py::test_r1_parametrized_regression_table[aa-True]": "passed",
+  "test_gerado.py::test_r1_parametrized_regression_table[ab-False]": "passed",
+  "test_gerado.py::test_r1_parametrized_regression_table[aba-True]": "passed",
+  "test_gerado.py::test_r1_parametrized_regression_table[aaaaa-True]": "passed",
+  "test_gerado.py::test_r1_parametrized_regression_table[zbcd-False]": "passed",
+  "test_gerado.py::test_r1_parametrized_regression_table[abba-True]": "passed",
+  "test_gerado.py::test_r1_parametrized_regression_table[abca-False]": "passed",
+  "test_gerado.py::test_r1_none_input_raises_type_error": "passed",
+  "test_gerado.py::test_r1_integer_input_raises_type_error": "passed",
+  "test_gerado.py::test_r1_list_input_is_accepted_by_duck_typing": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_empty_string_is_palindrome": [
+   {
+    "text": ""
+   }
+  ],
+  "test_gerado.py::test_r1_odd_length_palindrome_aba": [
+   {
+    "text": "aba"
+   }
+  ],
+  "test_gerado.py::test_r1_all_same_characters_aaaaa": [
+   {
+    "text": "aaaaa"
+   }
+  ],
+  "test_gerado.py::test_r1_non_palindrome_zbcd": [
+   {
+    "text": "zbcd"
+   }
+  ],
+  "test_gerado.py::test_r1_single_character_is_palindrome": [
+   {
+    "text": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_two_equal_characters_is_palindrome": [
+   {
+    "text": "aa"
+   }
+  ],
+  "test_gerado.py::test_r1_two_different_characters_is_not_palindrome": [
+   {
+    "text": "ab"
+   }
+  ],
+  "test_gerado.py::test_r1_even_length_palindrome": [
+   {
+    "text": "abba"
+   }
+  ],
+  "test_gerado.py::test_r1_even_length_non_palindrome_fails_on_middle_pair": [
+   {
+    "text": "abca"
+   }
+  ],
+  "test_gerado.py::test_r1_mismatch_only_on_last_pair": [
+   {
+    "text": "abcb"
+   }
+  ],
+  "test_gerado.py::test_r1_mismatch_at_second_position_only": [
+   {
+    "text": "abcdcbx"
+   }
+  ],
+  "test_gerado.py::test_r1_odd_length_palindrome_with_longer_content": [
+   {
+    "text": "racecar"
+   }
+  ],
+  "test_gerado.py::test_r1_case_sensitive_uppercase_vs_lowercase": [
+   {
+    "text": "Aa"
+   },
+   {
+    "text": "aA"
+   }
+  ],
+  "test_gerado.py::test_r1_case_sensitive_mixed_string": [
+   {
+    "text": "Racecar"
+   }
+  ],
+  "test_gerado.py::test_r1_whitespace_is_significant": [
+   {
+    "text": "a a"
+   },
+   {
+    "text": "a  a"
+   },
+   {
+    "text": "ab a"
+   }
+  ],
+  "test_gerado.py::test_r1_digits_and_symbols_are_compared_literally": [
+   {
+    "text": "12321"
+   },
+   {
+    "text": "1232"
+   },
+   {
+    "text": "!@!"
+   }
+  ],
+  "test_gerado.py::test_r1_unicode_characters": [
+   {
+    "text": "ação"
+   },
+   {
+    "text": "ótó"
+   }
+  ],
+  "test_gerado.py::test_r1_returns_bool_type_true": [
+   {
+    "text": "aba"
+   }
+  ],
+  "test_gerado.py::test_r1_returns_bool_type_false": [
+   {
+    "text": "zbcd"
+   }
+  ],
+  "test_gerado.py::test_r1_parametrized_regression_table[-True]": [
+   {
+    "text": ""
+   }
+  ],
+  "test_gerado.py::test_r1_parametrized_regression_table[a-True]": [
+   {
+    "text": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_parametrized_regression_table[aa-True]": [
+   {
+    "text": "aa"
+   }
+  ],
+  "test_gerado.py::test_r1_parametrized_regression_table[ab-False]": [
+   {
+    "text": "ab"
+   }
+  ],
+  "test_gerado.py::test_r1_parametrized_regression_table[aba-True]": [
+   {
+    "text": "aba"
+   }
+  ],
+  "test_gerado.py::test_r1_parametrized_regression_table[aaaaa-True]": [
+   {
+    "text": "aaaaa"
+   }
+  ],
+  "test_gerado.py::test_r1_parametrized_regression_table[zbcd-False]": [
+   {
+    "text": "zbcd"
+   }
+  ],
+  "test_gerado.py::test_r1_parametrized_regression_table[abba-True]": [
+   {
+    "text": "abba"
+   }
+  ],
+  "test_gerado.py::test_r1_parametrized_regression_table[abca-False]": [
+   {
+    "text": "abca"
+   }
+  ],
+  "test_gerado.py::test_r1_none_input_raises_type_error": [
+   {
+    "text": null
+   }
+  ],
+  "test_gerado.py::test_r1_integer_input_raises_type_error": [
+   {
+    "text": 12321
+   }
+  ],
+  "test_gerado.py::test_r1_list_input_is_accepted_by_duck_typing": [
+   {
+    "text": [
+     1,
+     2,
+     1
+    ]
+   },
+   {
+    "text": [
+     1,
+     2,
+     3
+    ]
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 6,
+  "equivalentes": 0,
+  "mortos": 6,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

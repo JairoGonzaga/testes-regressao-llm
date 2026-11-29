@@ -1,0 +1,247 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 29,
+ "n_validos": 29,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_da_docstring": "passed",
+  "test_gerado.py::test_r1_xor_iguais_resulta_zeros": "passed",
+  "test_gerado.py::test_r1_xor_iguais_zeros_resulta_zeros": "passed",
+  "test_gerado.py::test_r1_xor_opostos_resulta_uns": "passed",
+  "test_gerado.py::test_r1_xor_opostos_inverso_resulta_uns": "passed",
+  "test_gerado.py::test_r1_xor_um_bit_igual_zero": "passed",
+  "test_gerado.py::test_r1_xor_um_bit_igual_um": "passed",
+  "test_gerado.py::test_r1_xor_um_bit_diferente_zero_um": "passed",
+  "test_gerado.py::test_r1_xor_um_bit_diferente_um_zero": "passed",
+  "test_gerado.py::test_r1_xor_alternado": "passed",
+  "test_gerado.py::test_r1_xor_alternado_mesmo_padrao": "passed",
+  "test_gerado.py::test_r1_xor_mistura_combinacoes": "passed",
+  "test_gerado.py::test_r1_xor_resultado_e_string": "passed",
+  "test_gerado.py::test_r1_xor_comprimento_do_resultado_igual_ao_menor_input_mesmo_tamanho": "passed",
+  "test_gerado.py::test_r1_xor_comutativo": "passed",
+  "test_gerado.py::test_r1_xor_com_si_mesmo_resulta_zeros": "passed",
+  "test_gerado.py::test_r1_xor_com_zeros_preserva_valor": "passed",
+  "test_gerado.py::test_r1_xor_com_uns_inverte_valor": "passed",
+  "test_gerado.py::test_r1_xor_strings_longas": "passed",
+  "test_gerado.py::test_r1_entradas_vazias_resultam_string_vazia": "passed",
+  "test_gerado.py::test_r1_primeira_vazia_resulta_string_vazia": "passed",
+  "test_gerado.py::test_r1_segunda_vazia_resulta_string_vazia": "passed",
+  "test_gerado.py::test_r1_tamanhos_diferentes_trunca_no_menor_segunda_menor": "passed",
+  "test_gerado.py::test_r1_tamanhos_diferentes_um_caractere_contra_muitos": "passed",
+  "test_gerado.py::test_r1_tamanhos_diferentes_muitos_contra_um_caractere": "passed",
+  "test_gerado.py::test_r1_caractere_fora_do_dominio_iguais_resulta_zero": "passed",
+  "test_gerado.py::test_r1_caractere_fora_do_dominio_diferentes_resulta_um": "passed",
+  "test_gerado.py::test_r1_caractere_fora_do_dominio_com_digito_dois": "passed",
+  "test_gerado.py::test_r1_espacos_tratados_como_caracteres_distintos": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_da_docstring": [
+   {
+    "a": "010",
+    "b": "110"
+   }
+  ],
+  "test_gerado.py::test_r1_xor_iguais_resulta_zeros": [
+   {
+    "a": "1111",
+    "b": "1111"
+   }
+  ],
+  "test_gerado.py::test_r1_xor_iguais_zeros_resulta_zeros": [
+   {
+    "a": "0000",
+    "b": "0000"
+   }
+  ],
+  "test_gerado.py::test_r1_xor_opostos_resulta_uns": [
+   {
+    "a": "0000",
+    "b": "1111"
+   }
+  ],
+  "test_gerado.py::test_r1_xor_opostos_inverso_resulta_uns": [
+   {
+    "a": "1111",
+    "b": "0000"
+   }
+  ],
+  "test_gerado.py::test_r1_xor_um_bit_igual_zero": [
+   {
+    "a": "0",
+    "b": "0"
+   }
+  ],
+  "test_gerado.py::test_r1_xor_um_bit_igual_um": [
+   {
+    "a": "1",
+    "b": "1"
+   }
+  ],
+  "test_gerado.py::test_r1_xor_um_bit_diferente_zero_um": [
+   {
+    "a": "0",
+    "b": "1"
+   }
+  ],
+  "test_gerado.py::test_r1_xor_um_bit_diferente_um_zero": [
+   {
+    "a": "1",
+    "b": "0"
+   }
+  ],
+  "test_gerado.py::test_r1_xor_alternado": [
+   {
+    "a": "0101",
+    "b": "1010"
+   }
+  ],
+  "test_gerado.py::test_r1_xor_alternado_mesmo_padrao": [
+   {
+    "a": "0101",
+    "b": "0101"
+   }
+  ],
+  "test_gerado.py::test_r1_xor_mistura_combinacoes": [
+   {
+    "a": "0011",
+    "b": "0101"
+   }
+  ],
+  "test_gerado.py::test_r1_xor_resultado_e_string": [
+   {
+    "a": "101",
+    "b": "011"
+   }
+  ],
+  "test_gerado.py::test_r1_xor_comprimento_do_resultado_igual_ao_menor_input_mesmo_tamanho": [
+   {
+    "a": "10101",
+    "b": "01010"
+   }
+  ],
+  "test_gerado.py::test_r1_xor_comutativo": [
+   {
+    "a": "1100",
+    "b": "1010"
+   },
+   {
+    "a": "1010",
+    "b": "1100"
+   }
+  ],
+  "test_gerado.py::test_r1_xor_com_si_mesmo_resulta_zeros": [
+   {
+    "a": "110010",
+    "b": "110010"
+   }
+  ],
+  "test_gerado.py::test_r1_xor_com_zeros_preserva_valor": [
+   {
+    "a": "1011",
+    "b": "0000"
+   }
+  ],
+  "test_gerado.py::test_r1_xor_com_uns_inverte_valor": [
+   {
+    "a": "1011",
+    "b": "1111"
+   }
+  ],
+  "test_gerado.py::test_r1_xor_strings_longas": [
+   {
+    "a": "10101010101010101010101010101010",
+    "b": "01100110011001100110011001100110"
+   }
+  ],
+  "test_gerado.py::test_r1_entradas_vazias_resultam_string_vazia": [
+   {
+    "a": "",
+    "b": ""
+   }
+  ],
+  "test_gerado.py::test_r1_primeira_vazia_resulta_string_vazia": [
+   {
+    "a": "",
+    "b": "1010"
+   }
+  ],
+  "test_gerado.py::test_r1_segunda_vazia_resulta_string_vazia": [
+   {
+    "a": "1010",
+    "b": ""
+   }
+  ],
+  "test_gerado.py::test_r1_tamanhos_diferentes_trunca_no_menor_segunda_menor": [
+   {
+    "a": "1100",
+    "b": "10"
+   }
+  ],
+  "test_gerado.py::test_r1_tamanhos_diferentes_um_caractere_contra_muitos": [
+   {
+    "a": "1",
+    "b": "1010"
+   }
+  ],
+  "test_gerado.py::test_r1_tamanhos_diferentes_muitos_contra_um_caractere": [
+   {
+    "a": "1010",
+    "b": "1"
+   }
+  ],
+  "test_gerado.py::test_r1_caractere_fora_do_dominio_iguais_resulta_zero": [
+   {
+    "a": "a",
+    "b": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_caractere_fora_do_dominio_diferentes_resulta_um": [
+   {
+    "a": "a",
+    "b": "0"
+   }
+  ],
+  "test_gerado.py::test_r1_caractere_fora_do_dominio_com_digito_dois": [
+   {
+    "a": "2",
+    "b": "2"
+   },
+   {
+    "a": "2",
+    "b": "0"
+   }
+  ],
+  "test_gerado.py::test_r1_espacos_tratados_como_caracteres_distintos": [
+   {
+    "a": " ",
+    "b": " "
+   },
+   {
+    "a": " ",
+    "b": "1"
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 4,
+  "equivalentes": 0,
+  "mortos": 4,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

@@ -1,0 +1,230 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 26,
+ "n_validos": 26,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_string_vazia_retorna_string_vazia": "passed",
+  "test_gerado.py::test_r1_exemplo_quebra_de_linha_preservada": "passed",
+  "test_gerado.py::test_r1_remove_vogais_minusculas_de_palavra": "passed",
+  "test_gerado.py::test_r1_string_somente_vogais_retorna_vazia": "passed",
+  "test_gerado.py::test_r1_vogais_maiusculas_e_minusculas_misturadas": "passed",
+  "test_gerado.py::test_r1_string_sem_vogais_permanece_igual": "passed",
+  "test_gerado.py::test_r1_remove_cada_vogal_individualmente": "passed",
+  "test_gerado.py::test_r1_remove_cada_vogal_maiuscula_individualmente": "passed",
+  "test_gerado.py::test_r1_remove_vogais_em_qualquer_posicao": "passed",
+  "test_gerado.py::test_r1_limite_consoante_logo_antes_e_depois_das_vogais_preservada": "passed",
+  "test_gerado.py::test_r1_preserva_espacos_e_tabs": "passed",
+  "test_gerado.py::test_r1_preserva_digitos_e_simbolos": "passed",
+  "test_gerado.py::test_r1_preserva_caracteres_nao_ascii": "passed",
+  "test_gerado.py::test_r1_multiplas_quebras_de_linha_preservadas": "passed",
+  "test_gerado.py::test_r1_somente_quebra_de_linha_permanece": "passed",
+  "test_gerado.py::test_r1_string_com_um_caractere_consoante": "passed",
+  "test_gerado.py::test_r1_vogais_consecutivas_todas_removidas": "passed",
+  "test_gerado.py::test_r1_palavra_mista_longa": "passed",
+  "test_gerado.py::test_r1_entrada_grande_repetida": "passed",
+  "test_gerado.py::test_r1_parametrizado_casos_diversos[-]": "passed",
+  "test_gerado.py::test_r1_parametrizado_casos_diversos[a-]": "passed",
+  "test_gerado.py::test_r1_parametrizado_casos_diversos[b-b]": "passed",
+  "test_gerado.py::test_r1_parametrizado_casos_diversos[AaEeIiOoUu-]": "passed",
+  "test_gerado.py::test_r1_parametrizado_casos_diversos[hello world-hll wrld]": "passed",
+  "test_gerado.py::test_r1_parametrizado_casos_diversos[xyz-xyz]": "passed",
+  "test_gerado.py::test_r1_parametrizado_casos_diversos[AEIOUaeiou-]": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_string_vazia_retorna_string_vazia": [
+   {
+    "text": ""
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_quebra_de_linha_preservada": [
+   {
+    "text": "abcdef\nghijklm"
+   }
+  ],
+  "test_gerado.py::test_r1_remove_vogais_minusculas_de_palavra": [
+   {
+    "text": "abcdef"
+   }
+  ],
+  "test_gerado.py::test_r1_string_somente_vogais_retorna_vazia": [
+   {
+    "text": "aaaaa"
+   }
+  ],
+  "test_gerado.py::test_r1_vogais_maiusculas_e_minusculas_misturadas": [
+   {
+    "text": "aaBAA"
+   }
+  ],
+  "test_gerado.py::test_r1_string_sem_vogais_permanece_igual": [
+   {
+    "text": "zbcd"
+   }
+  ],
+  "test_gerado.py::test_r1_remove_cada_vogal_individualmente": [
+   {
+    "text": "a"
+   },
+   {
+    "text": "e"
+   },
+   {
+    "text": "i"
+   },
+   {
+    "text": "o"
+   },
+   {
+    "text": "u"
+   }
+  ],
+  "test_gerado.py::test_r1_remove_cada_vogal_maiuscula_individualmente": [
+   {
+    "text": "A"
+   },
+   {
+    "text": "E"
+   },
+   {
+    "text": "I"
+   },
+   {
+    "text": "O"
+   },
+   {
+    "text": "U"
+   }
+  ],
+  "test_gerado.py::test_r1_remove_vogais_em_qualquer_posicao": [
+   {
+    "text": "aXe"
+   },
+   {
+    "text": "Xae"
+   },
+   {
+    "text": "XaX"
+   }
+  ],
+  "test_gerado.py::test_r1_limite_consoante_logo_antes_e_depois_das_vogais_preservada": [
+   {
+    "text": "bad"
+   },
+   {
+    "text": "vzy"
+   }
+  ],
+  "test_gerado.py::test_r1_preserva_espacos_e_tabs": [
+   {
+    "text": "a e i o u"
+   },
+   {
+    "text": "\t\tabc\t"
+   }
+  ],
+  "test_gerado.py::test_r1_preserva_digitos_e_simbolos": [
+   {
+    "text": "a1!e2@i3#o4$u5%"
+   }
+  ],
+  "test_gerado.py::test_r1_preserva_caracteres_nao_ascii": [
+   {
+    "text": "áéíóú"
+   },
+   {
+    "text": "çãb"
+   }
+  ],
+  "test_gerado.py::test_r1_multiplas_quebras_de_linha_preservadas": [
+   {
+    "text": "a\n\nb\nc\n"
+   }
+  ],
+  "test_gerado.py::test_r1_somente_quebra_de_linha_permanece": [
+   {
+    "text": "\n"
+   }
+  ],
+  "test_gerado.py::test_r1_string_com_um_caractere_consoante": [
+   {
+    "text": "b"
+   },
+   {
+    "text": "B"
+   }
+  ],
+  "test_gerado.py::test_r1_vogais_consecutivas_todas_removidas": [
+   {
+    "text": "aeiouAEIOU"
+   }
+  ],
+  "test_gerado.py::test_r1_palavra_mista_longa": [
+   {
+    "text": "Programming In Python"
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_grande_repetida": [
+   {
+    "text": "abcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabc"
+   }
+  ],
+  "test_gerado.py::test_r1_parametrizado_casos_diversos[-]": [
+   {
+    "text": ""
+   }
+  ],
+  "test_gerado.py::test_r1_parametrizado_casos_diversos[a-]": [
+   {
+    "text": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_parametrizado_casos_diversos[b-b]": [
+   {
+    "text": "b"
+   }
+  ],
+  "test_gerado.py::test_r1_parametrizado_casos_diversos[AaEeIiOoUu-]": [
+   {
+    "text": "AaEeIiOoUu"
+   }
+  ],
+  "test_gerado.py::test_r1_parametrizado_casos_diversos[hello world-hll wrld]": [
+   {
+    "text": "hello world"
+   }
+  ],
+  "test_gerado.py::test_r1_parametrizado_casos_diversos[xyz-xyz]": [
+   {
+    "text": "xyz"
+   }
+  ],
+  "test_gerado.py::test_r1_parametrizado_casos_diversos[AEIOUaeiou-]": [
+   {
+    "text": "AEIOUaeiou"
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": null,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 7,
+  "equivalentes": 1,
+  "mortos": 6,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

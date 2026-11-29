@@ -1,0 +1,104 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 11,
+ "n_validos": 11,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_string_vazia_retorna_zero": "passed",
+  "test_gerado.py::test_r1_string_abc_retorna_tres": "passed",
+  "test_gerado.py::test_r1_string_de_um_caractere_retorna_um": "passed",
+  "test_gerado.py::test_r1_string_com_espacos_conta_espacos": "passed",
+  "test_gerado.py::test_r1_string_com_caracteres_nao_ascii_conta_caracteres": "passed",
+  "test_gerado.py::test_r1_string_longa_retorna_comprimento_correto": "passed",
+  "test_gerado.py::test_r1_parametrizado_comprimentos[-0]": "passed",
+  "test_gerado.py::test_r1_parametrizado_comprimentos[a-1]": "passed",
+  "test_gerado.py::test_r1_parametrizado_comprimentos[ab-2]": "passed",
+  "test_gerado.py::test_r1_parametrizado_comprimentos[abc-3]": "passed",
+  "test_gerado.py::test_r1_parametrizado_comprimentos[hello world-11]": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_string_vazia_retorna_zero": [
+   {
+    "string": ""
+   }
+  ],
+  "test_gerado.py::test_r1_string_abc_retorna_tres": [
+   {
+    "string": "abc"
+   }
+  ],
+  "test_gerado.py::test_r1_string_de_um_caractere_retorna_um": [
+   {
+    "string": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_string_com_espacos_conta_espacos": [
+   {
+    "string": "   "
+   },
+   {
+    "string": "a b c"
+   }
+  ],
+  "test_gerado.py::test_r1_string_com_caracteres_nao_ascii_conta_caracteres": [
+   {
+    "string": "ção"
+   },
+   {
+    "string": "é"
+   }
+  ],
+  "test_gerado.py::test_r1_string_longa_retorna_comprimento_correto": [
+   {
+    "string": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+   }
+  ],
+  "test_gerado.py::test_r1_parametrizado_comprimentos[-0]": [
+   {
+    "string": ""
+   }
+  ],
+  "test_gerado.py::test_r1_parametrizado_comprimentos[a-1]": [
+   {
+    "string": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_parametrizado_comprimentos[ab-2]": [
+   {
+    "string": "ab"
+   }
+  ],
+  "test_gerado.py::test_r1_parametrizado_comprimentos[abc-3]": [
+   {
+    "string": "abc"
+   }
+  ],
+  "test_gerado.py::test_r1_parametrizado_comprimentos[hello world-11]": [
+   {
+    "string": "hello world"
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": null,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 0,
+  "equivalentes": 0,
+  "mortos": 0,
+  "sobreviventes": []
+ },
+ "mutation_score": null
+}

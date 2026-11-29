@@ -1,0 +1,215 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 27,
+ "n_validos": 27,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_docstring_n1_retorna_2": "passed",
+  "test_gerado.py::test_r1_docstring_n2_retorna_3": "passed",
+  "test_gerado.py::test_r1_docstring_n3_retorna_5": "passed",
+  "test_gerado.py::test_r1_docstring_n4_retorna_13": "passed",
+  "test_gerado.py::test_r1_docstring_n5_retorna_89": "passed",
+  "test_gerado.py::test_r1_sequencia_primos_de_fibonacci[1-2]": "passed",
+  "test_gerado.py::test_r1_sequencia_primos_de_fibonacci[2-3]": "passed",
+  "test_gerado.py::test_r1_sequencia_primos_de_fibonacci[3-5]": "passed",
+  "test_gerado.py::test_r1_sequencia_primos_de_fibonacci[4-13]": "passed",
+  "test_gerado.py::test_r1_sequencia_primos_de_fibonacci[5-89]": "passed",
+  "test_gerado.py::test_r1_sequencia_primos_de_fibonacci[6-233]": "passed",
+  "test_gerado.py::test_r1_sequencia_primos_de_fibonacci[7-1597]": "passed",
+  "test_gerado.py::test_r1_sequencia_primos_de_fibonacci[8-28657]": "passed",
+  "test_gerado.py::test_r1_retorno_apenas_no_primo_que_zera_contador": "passed",
+  "test_gerado.py::test_r1_nao_primos_de_fibonacci_sao_ignorados": "passed",
+  "test_gerado.py::test_r1_primo_repetido_1_nao_conta_duas_vezes": "passed",
+  "test_gerado.py::test_limite_n_menor_que_1_comportamento_atual_n0": "passed",
+  "test_gerado.py::test_limite_inferior_valido_n1_e_n2_fronteira": "passed",
+  "test_gerado.py::test_limite_crescimento_monotonico_entre_valores_consecutivos": "passed",
+  "test_gerado.py::test_is_prime_menor_primo_2_e_aceito": "passed",
+  "test_gerado.py::test_is_prime_3_aceito_como_primo": "passed",
+  "test_gerado.py::test_is_prime_composto_5_e_13_89_filtrados_corretamente": "passed",
+  "test_gerado.py::test_r1_retorno_e_inteiro[1]": "passed",
+  "test_gerado.py::test_r1_retorno_e_inteiro[2]": "passed",
+  "test_gerado.py::test_r1_retorno_e_inteiro[3]": "passed",
+  "test_gerado.py::test_r1_retorno_e_inteiro[4]": "passed",
+  "test_gerado.py::test_r1_retorno_e_inteiro[5]": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_docstring_n1_retorna_2": [
+   {
+    "n": 1
+   }
+  ],
+  "test_gerado.py::test_r1_docstring_n2_retorna_3": [
+   {
+    "n": 2
+   }
+  ],
+  "test_gerado.py::test_r1_docstring_n3_retorna_5": [
+   {
+    "n": 3
+   }
+  ],
+  "test_gerado.py::test_r1_docstring_n4_retorna_13": [
+   {
+    "n": 4
+   }
+  ],
+  "test_gerado.py::test_r1_docstring_n5_retorna_89": [
+   {
+    "n": 5
+   }
+  ],
+  "test_gerado.py::test_r1_sequencia_primos_de_fibonacci[1-2]": [
+   {
+    "n": 1
+   }
+  ],
+  "test_gerado.py::test_r1_sequencia_primos_de_fibonacci[2-3]": [
+   {
+    "n": 2
+   }
+  ],
+  "test_gerado.py::test_r1_sequencia_primos_de_fibonacci[3-5]": [
+   {
+    "n": 3
+   }
+  ],
+  "test_gerado.py::test_r1_sequencia_primos_de_fibonacci[4-13]": [
+   {
+    "n": 4
+   }
+  ],
+  "test_gerado.py::test_r1_sequencia_primos_de_fibonacci[5-89]": [
+   {
+    "n": 5
+   }
+  ],
+  "test_gerado.py::test_r1_sequencia_primos_de_fibonacci[6-233]": [
+   {
+    "n": 6
+   }
+  ],
+  "test_gerado.py::test_r1_sequencia_primos_de_fibonacci[7-1597]": [
+   {
+    "n": 7
+   }
+  ],
+  "test_gerado.py::test_r1_sequencia_primos_de_fibonacci[8-28657]": [
+   {
+    "n": 8
+   }
+  ],
+  "test_gerado.py::test_r1_retorno_apenas_no_primo_que_zera_contador": [
+   {
+    "n": 1
+   }
+  ],
+  "test_gerado.py::test_r1_nao_primos_de_fibonacci_sao_ignorados": [
+   {
+    "n": 2
+   },
+   {
+    "n": 3
+   }
+  ],
+  "test_gerado.py::test_r1_primo_repetido_1_nao_conta_duas_vezes": [
+   {
+    "n": 1
+   }
+  ],
+  "test_gerado.py::test_limite_n_menor_que_1_comportamento_atual_n0": [
+   {
+    "n": 1
+   }
+  ],
+  "test_gerado.py::test_limite_inferior_valido_n1_e_n2_fronteira": [
+   {
+    "n": 1
+   },
+   {
+    "n": 2
+   }
+  ],
+  "test_gerado.py::test_limite_crescimento_monotonico_entre_valores_consecutivos": [
+   {
+    "n": 1
+   },
+   {
+    "n": 2
+   },
+   {
+    "n": 3
+   },
+   {
+    "n": 4
+   },
+   {
+    "n": 5
+   }
+  ],
+  "test_gerado.py::test_is_prime_menor_primo_2_e_aceito": [
+   {
+    "n": 1
+   }
+  ],
+  "test_gerado.py::test_is_prime_3_aceito_como_primo": [
+   {
+    "n": 2
+   }
+  ],
+  "test_gerado.py::test_is_prime_composto_5_e_13_89_filtrados_corretamente": [
+   {
+    "n": 4
+   },
+   {
+    "n": 5
+   }
+  ],
+  "test_gerado.py::test_r1_retorno_e_inteiro[1]": [
+   {
+    "n": 1
+   }
+  ],
+  "test_gerado.py::test_r1_retorno_e_inteiro[2]": [
+   {
+    "n": 2
+   }
+  ],
+  "test_gerado.py::test_r1_retorno_e_inteiro[3]": [
+   {
+    "n": 3
+   }
+  ],
+  "test_gerado.py::test_r1_retorno_e_inteiro[4]": [
+   {
+    "n": 4
+   }
+  ],
+  "test_gerado.py::test_r1_retorno_e_inteiro[5]": [
+   {
+    "n": 5
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 25,
+  "equivalentes": 4,
+  "mortos": 21,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

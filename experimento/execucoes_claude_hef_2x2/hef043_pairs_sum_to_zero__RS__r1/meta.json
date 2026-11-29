@@ -1,0 +1,21 @@
+{
+ "run_id": "hef043_pairs_sum_to_zero__RS__r1",
+ "funcao": "hef043_pairs_sum_to_zero",
+ "condicao": "RS",
+ "repeticao": 1,
+ "piloto": false,
+ "provedor": "anthropic",
+ "modelo": "claude-haiku-5-5",
+ "temperatura": null,
+ "max_chamadas": 3,
+ "versao_prompts": "63328cdf9f",
+ "versao_regressao": "96ca3dde2e",
+ "data": "2026-11-28T23:08:40",
+ "status": "ok",
+ "chamadas": 1,
+ "tokens_entrada": 1338,
+ "tokens_saida": 2819,
+ "tempo_modelo_s": 10.71,
+ "tempo_total_s": 24.97,
+ "origem": "hef043_pairs_sum_to_zero__RA__r1"
+}

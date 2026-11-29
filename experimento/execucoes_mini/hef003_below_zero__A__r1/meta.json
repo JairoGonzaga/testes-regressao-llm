@@ -1,0 +1,20 @@
+{
+ "run_id": "hef003_below_zero__A__r1",
+ "funcao": "hef003_below_zero",
+ "condicao": "A",
+ "repeticao": 1,
+ "piloto": false,
+ "provedor": "anthropic",
+ "modelo": "claude-haiku-5-5",
+ "temperatura": null,
+ "max_chamadas": 3,
+ "versao_prompts": "63328cdf9f",
+ "versao_regressao": null,
+ "data": "2026-11-28T22:38:40",
+ "status": "ok",
+ "chamadas": 1,
+ "tokens_entrada": 806,
+ "tokens_saida": 900,
+ "tempo_modelo_s": 4.08,
+ "tempo_total_s": 4.08
+}

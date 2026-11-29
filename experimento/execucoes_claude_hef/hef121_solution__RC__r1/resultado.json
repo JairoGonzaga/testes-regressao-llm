@@ -1,0 +1,246 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 20,
+ "n_validos": 20,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_docstring_1": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_2": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_3": "passed",
+  "test_gerado.py::test_r1_lista_unitaria_impar_na_posicao_zero": "passed",
+  "test_gerado.py::test_r1_lista_unitaria_par_na_posicao_zero": "passed",
+  "test_gerado.py::test_r1_lista_vazia_retorna_zero": "passed",
+  "test_gerado.py::test_r1_ignora_impares_em_posicoes_impares": "passed",
+  "test_gerado.py::test_r1_inclui_impar_na_ultima_posicao_par": "passed",
+  "test_gerado.py::test_r1_inclui_impar_no_primeiro_indice": "passed",
+  "test_gerado.py::test_r1_posicao_impar_logo_apos_par_nao_entra": "passed",
+  "test_gerado.py::test_r1_par_em_posicao_par_nao_soma": "passed",
+  "test_gerado.py::test_r1_impar_em_posicao_par_soma": "passed",
+  "test_gerado.py::test_r1_negativo_impar_em_posicao_par_soma": "passed",
+  "test_gerado.py::test_r1_negativo_par_em_posicao_par_nao_soma": "passed",
+  "test_gerado.py::test_r1_soma_mista_negativos_e_positivos": "passed",
+  "test_gerado.py::test_r1_zero_em_posicao_par_nao_soma": "passed",
+  "test_gerado.py::test_r1_valores_grandes_impares": "passed",
+  "test_gerado.py::test_r1_lista_par_todos_impares_soma_so_posicoes_pares": "passed",
+  "test_gerado.py::test_r1_lista_impar_todos_impares_soma_so_posicoes_pares": "passed",
+  "test_gerado.py::test_r1_mistura_pares_e_impares": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_docstring_1": [
+   {
+    "lst": [
+     5,
+     8,
+     7,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_2": [
+   {
+    "lst": [
+     3,
+     3,
+     3,
+     3,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_3": [
+   {
+    "lst": [
+     30,
+     13,
+     24,
+     321
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lista_unitaria_impar_na_posicao_zero": [
+   {
+    "lst": [
+     7
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lista_unitaria_par_na_posicao_zero": [
+   {
+    "lst": [
+     8
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lista_vazia_retorna_zero": [
+   {
+    "lst": []
+   }
+  ],
+  "test_gerado.py::test_r1_ignora_impares_em_posicoes_impares": [
+   {
+    "lst": [
+     2,
+     1,
+     4,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_inclui_impar_na_ultima_posicao_par": [
+   {
+    "lst": [
+     2,
+     4,
+     5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_inclui_impar_no_primeiro_indice": [
+   {
+    "lst": [
+     9,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_posicao_impar_logo_apos_par_nao_entra": [
+   {
+    "lst": [
+     4,
+     5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_par_em_posicao_par_nao_soma": [
+   {
+    "lst": [
+     2,
+     4,
+     6,
+     8
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_impar_em_posicao_par_soma": [
+   {
+    "lst": [
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_negativo_impar_em_posicao_par_soma": [
+   {
+    "lst": [
+     -3,
+     0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_negativo_par_em_posicao_par_nao_soma": [
+   {
+    "lst": [
+     -4,
+     0,
+     -2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_soma_mista_negativos_e_positivos": [
+   {
+    "lst": [
+     -1,
+     9,
+     5,
+     2,
+     -7
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_zero_em_posicao_par_nao_soma": [
+   {
+    "lst": [
+     0,
+     1,
+     0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_valores_grandes_impares": [
+   {
+    "lst": [
+     1000000001,
+     0,
+     1000000003
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lista_par_todos_impares_soma_so_posicoes_pares": [
+   {
+    "lst": [
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lista_impar_todos_impares_soma_so_posicoes_pares": [
+   {
+    "lst": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_mistura_pares_e_impares": [
+   {
+    "lst": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "lst": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": null,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 9,
+  "equivalentes": 0,
+  "mortos": 9,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

@@ -1,0 +1,161 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 21,
+ "n_validos": 21,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_da_docstring": "passed",
+  "test_gerado.py::test_r1_string_com_um_caractere": "passed",
+  "test_gerado.py::test_r1_string_com_dois_caracteres": "passed",
+  "test_gerado.py::test_r1_string_com_varios_caracteres": "passed",
+  "test_gerado.py::test_r1_ordem_do_mais_curto_para_o_mais_longo": "passed",
+  "test_gerado.py::test_r1_cada_prefixo_e_inicio_da_entrada": "passed",
+  "test_gerado.py::test_r1_quantidade_de_prefixos_igual_ao_comprimento": "passed",
+  "test_gerado.py::test_r1_ultimo_elemento_e_a_propria_string": "passed",
+  "test_gerado.py::test_r1_primeiro_elemento_e_o_primeiro_caractere": "passed",
+  "test_gerado.py::test_r1_string_vazia_retorna_lista_vazia": "passed",
+  "test_gerado.py::test_r1_caracteres_repetidos": "passed",
+  "test_gerado.py::test_r1_caracteres_especiais_e_espacos": "passed",
+  "test_gerado.py::test_r1_caracteres_unicode": "passed",
+  "test_gerado.py::test_r1_retorno_e_lista": "passed",
+  "test_gerado.py::test_r1_nao_altera_a_string_de_entrada": "passed",
+  "test_gerado.py::test_r1_chamadas_independentes_nao_compartilham_estado": "passed",
+  "test_gerado.py::test_r1_parametrizado_limites_de_comprimento[-esperado0]": "passed",
+  "test_gerado.py::test_r1_parametrizado_limites_de_comprimento[a-esperado1]": "passed",
+  "test_gerado.py::test_r1_parametrizado_limites_de_comprimento[ab-esperado2]": "passed",
+  "test_gerado.py::test_r1_parametrizado_limites_de_comprimento[abc-esperado3]": "passed",
+  "test_gerado.py::test_r1_parametrizado_limites_de_comprimento[abcd-esperado4]": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_da_docstring": [
+   {
+    "string": "abc"
+   }
+  ],
+  "test_gerado.py::test_r1_string_com_um_caractere": [
+   {
+    "string": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_string_com_dois_caracteres": [
+   {
+    "string": "ab"
+   }
+  ],
+  "test_gerado.py::test_r1_string_com_varios_caracteres": [
+   {
+    "string": "abcdef"
+   }
+  ],
+  "test_gerado.py::test_r1_ordem_do_mais_curto_para_o_mais_longo": [
+   {
+    "string": "xyz"
+   }
+  ],
+  "test_gerado.py::test_r1_cada_prefixo_e_inicio_da_entrada": [
+   {
+    "string": "python"
+   }
+  ],
+  "test_gerado.py::test_r1_quantidade_de_prefixos_igual_ao_comprimento": [
+   {
+    "string": "regressao"
+   }
+  ],
+  "test_gerado.py::test_r1_ultimo_elemento_e_a_propria_string": [
+   {
+    "string": "teste"
+   }
+  ],
+  "test_gerado.py::test_r1_primeiro_elemento_e_o_primeiro_caractere": [
+   {
+    "string": "hello"
+   }
+  ],
+  "test_gerado.py::test_r1_string_vazia_retorna_lista_vazia": [
+   {
+    "string": ""
+   }
+  ],
+  "test_gerado.py::test_r1_caracteres_repetidos": [
+   {
+    "string": "aaa"
+   }
+  ],
+  "test_gerado.py::test_r1_caracteres_especiais_e_espacos": [
+   {
+    "string": "a b!"
+   }
+  ],
+  "test_gerado.py::test_r1_caracteres_unicode": [
+   {
+    "string": "çã"
+   }
+  ],
+  "test_gerado.py::test_r1_retorno_e_lista": [
+   {
+    "string": "abc"
+   }
+  ],
+  "test_gerado.py::test_r1_nao_altera_a_string_de_entrada": [
+   {
+    "string": "abc"
+   }
+  ],
+  "test_gerado.py::test_r1_chamadas_independentes_nao_compartilham_estado": [
+   {
+    "string": "ab"
+   },
+   {
+    "string": "xy"
+   }
+  ],
+  "test_gerado.py::test_r1_parametrizado_limites_de_comprimento[-esperado0]": [
+   {
+    "string": ""
+   }
+  ],
+  "test_gerado.py::test_r1_parametrizado_limites_de_comprimento[a-esperado1]": [
+   {
+    "string": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_parametrizado_limites_de_comprimento[ab-esperado2]": [
+   {
+    "string": "ab"
+   }
+  ],
+  "test_gerado.py::test_r1_parametrizado_limites_de_comprimento[abc-esperado3]": [
+   {
+    "string": "abc"
+   }
+  ],
+  "test_gerado.py::test_r1_parametrizado_limites_de_comprimento[abcd-esperado4]": [
+   {
+    "string": "abcd"
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 2,
+  "equivalentes": 0,
+  "mortos": 2,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

@@ -1,0 +1,21 @@
+{
+ "run_id": "hef104_unique_digits__RS__r1",
+ "funcao": "hef104_unique_digits",
+ "condicao": "RS",
+ "repeticao": 1,
+ "piloto": false,
+ "provedor": "anthropic",
+ "modelo": "claude-haiku-5-5",
+ "temperatura": null,
+ "max_chamadas": 3,
+ "versao_prompts": "63328cdf9f",
+ "versao_regressao": "96ca3dde2e",
+ "data": "2026-11-28T23:23:55",
+ "status": "ok",
+ "chamadas": 1,
+ "tokens_entrada": 1059,
+ "tokens_saida": 1911,
+ "tempo_modelo_s": 7.57,
+ "tempo_total_s": 21.17,
+ "origem": "hef104_unique_digits__RA__r1"
+}

@@ -1,0 +1,227 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 28,
+ "n_validos": 28,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_15_retorna_db1111db": "passed",
+  "test_gerado.py::test_r1_exemplo_32_retorna_db100000db": "passed",
+  "test_gerado.py::test_r1_zero_retorna_db0db": "passed",
+  "test_gerado.py::test_r1_um_retorna_db1db": "passed",
+  "test_gerado.py::test_r1_dois_retorna_db10db": "passed",
+  "test_gerado.py::test_r1_tres_retorna_db11db": "passed",
+  "test_gerado.py::test_r1_quatro_retorna_db100db": "passed",
+  "test_gerado.py::test_r1_sete_retorna_db111db": "passed",
+  "test_gerado.py::test_r1_oito_retorna_db1000db": "passed",
+  "test_gerado.py::test_r1_quinze_retorna_db1111db_limite_superior_4_bits": "passed",
+  "test_gerado.py::test_r1_dezesseis_retorna_db10000db": "passed",
+  "test_gerado.py::test_r1_trinta_e_um_retorna_db11111db": "passed",
+  "test_gerado.py::test_r1_trinta_e_dois_retorna_db100000db_limite_seis_bits": "passed",
+  "test_gerado.py::test_r1_potencia_de_dois_produz_um_bit_1_seguido_de_zeros": "passed",
+  "test_gerado.py::test_r1_valor_grande_e_preservado": "passed",
+  "test_gerado.py::test_r1_resultado_contem_apenas_0_1_entre_prefixo_e_sufixo": "passed",
+  "test_gerado.py::test_r1_miolo_nao_tem_zeros_a_esquerda_exceto_zero": "passed",
+  "test_gerado.py::test_r1_zero_nao_gera_zeros_a_esquerda_extras": "passed",
+  "test_gerado.py::test_r1_resultado_corresponde_a_bin_sem_prefixo_0b": "passed",
+  "test_gerado.py::test_r1_tipo_de_retorno_e_str": "passed",
+  "test_gerado.py::test_r1_bool_true_tratado_como_inteiro_um": "passed",
+  "test_gerado.py::test_r1_bool_false_tratado_como_inteiro_zero": "passed",
+  "test_gerado.py::test_r1_entrada_negativa_levanta_valueerror": "passed",
+  "test_gerado.py::test_r1_entrada_negativa_fixa_comportamento_atual": "passed",
+  "test_gerado.py::test_r1_float_levanta_typeerror": "passed",
+  "test_gerado.py::test_r1_string_levanta_typeerror": "passed",
+  "test_gerado.py::test_r1_none_levanta_typeerror": "passed",
+  "test_gerado.py::test_r1_lista_levanta_typeerror": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_15_retorna_db1111db": [
+   {
+    "decimal": 15
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_32_retorna_db100000db": [
+   {
+    "decimal": 32
+   }
+  ],
+  "test_gerado.py::test_r1_zero_retorna_db0db": [
+   {
+    "decimal": 0
+   }
+  ],
+  "test_gerado.py::test_r1_um_retorna_db1db": [
+   {
+    "decimal": 1
+   }
+  ],
+  "test_gerado.py::test_r1_dois_retorna_db10db": [
+   {
+    "decimal": 2
+   }
+  ],
+  "test_gerado.py::test_r1_tres_retorna_db11db": [
+   {
+    "decimal": 3
+   }
+  ],
+  "test_gerado.py::test_r1_quatro_retorna_db100db": [
+   {
+    "decimal": 4
+   }
+  ],
+  "test_gerado.py::test_r1_sete_retorna_db111db": [
+   {
+    "decimal": 7
+   }
+  ],
+  "test_gerado.py::test_r1_oito_retorna_db1000db": [
+   {
+    "decimal": 8
+   }
+  ],
+  "test_gerado.py::test_r1_quinze_retorna_db1111db_limite_superior_4_bits": [
+   {
+    "decimal": 15
+   }
+  ],
+  "test_gerado.py::test_r1_dezesseis_retorna_db10000db": [
+   {
+    "decimal": 16
+   }
+  ],
+  "test_gerado.py::test_r1_trinta_e_um_retorna_db11111db": [
+   {
+    "decimal": 31
+   }
+  ],
+  "test_gerado.py::test_r1_trinta_e_dois_retorna_db100000db_limite_seis_bits": [
+   {
+    "decimal": 32
+   }
+  ],
+  "test_gerado.py::test_r1_potencia_de_dois_produz_um_bit_1_seguido_de_zeros": [
+   {
+    "decimal": 1024
+   }
+  ],
+  "test_gerado.py::test_r1_valor_grande_e_preservado": [
+   {
+    "decimal": 1048575
+   }
+  ],
+  "test_gerado.py::test_r1_resultado_contem_apenas_0_1_entre_prefixo_e_sufixo": [
+   {
+    "decimal": 123456
+   }
+  ],
+  "test_gerado.py::test_r1_miolo_nao_tem_zeros_a_esquerda_exceto_zero": [
+   {
+    "decimal": 1
+   },
+   {
+    "decimal": 2
+   },
+   {
+    "decimal": 5
+   },
+   {
+    "decimal": 9
+   },
+   {
+    "decimal": 100
+   }
+  ],
+  "test_gerado.py::test_r1_zero_nao_gera_zeros_a_esquerda_extras": [
+   {
+    "decimal": 0
+   }
+  ],
+  "test_gerado.py::test_r1_resultado_corresponde_a_bin_sem_prefixo_0b": [
+   {
+    "decimal": 0
+   },
+   {
+    "decimal": 1
+   },
+   {
+    "decimal": 5
+   },
+   {
+    "decimal": 42
+   },
+   {
+    "decimal": 255
+   }
+  ],
+  "test_gerado.py::test_r1_tipo_de_retorno_e_str": [
+   {
+    "decimal": 10
+   }
+  ],
+  "test_gerado.py::test_r1_bool_true_tratado_como_inteiro_um": [
+   {
+    "decimal": true
+   }
+  ],
+  "test_gerado.py::test_r1_bool_false_tratado_como_inteiro_zero": [
+   {
+    "decimal": false
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_negativa_levanta_valueerror": [
+   {
+    "decimal": -5
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_negativa_fixa_comportamento_atual": [
+   {
+    "decimal": -1
+   }
+  ],
+  "test_gerado.py::test_r1_float_levanta_typeerror": [
+   {
+    "decimal": 3.0
+   }
+  ],
+  "test_gerado.py::test_r1_string_levanta_typeerror": [
+   {
+    "decimal": "15"
+   }
+  ],
+  "test_gerado.py::test_r1_none_levanta_typeerror": [
+   {
+    "decimal": null
+   }
+  ],
+  "test_gerado.py::test_r1_lista_levanta_typeerror": [
+   {
+    "decimal": [
+     1,
+     2
+    ]
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": null,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 5,
+  "equivalentes": 0,
+  "mortos": 5,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

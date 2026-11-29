@@ -1,0 +1,33 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_r1_precisao_da_bisseccao_raiz_nao_inteira"
+  ],
+  "erro": null,
+  "mutantes_retorno": 6,
+  "sobreviventes_retorno": [
+   "m003"
+  ]
+ },
+ {
+  "rodada": 1,
+  "removidos": [],
+  "erro": null,
+  "mutantes_retorno": 6,
+  "sobreviventes_retorno": [
+   "m003"
+  ]
+ },
+ {
+  "rodada": 2,
+  "removidos": [
+   "test_r1_poly_coeficientes_que_se_cancelam_resultam_em_zero_exato"
+  ],
+  "erro": null,
+  "mutantes_retorno": 6,
+  "sobreviventes_retorno": [
+   "m003"
+  ]
+ }
+]

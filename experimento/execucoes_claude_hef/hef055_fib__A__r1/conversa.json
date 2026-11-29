@@ -1,0 +1,10 @@
+[
+ {
+  "chamada": 1,
+  "enviado": "Você vai criar testes unitários para a função descrita abaixo.\nVocê NÃO tem acesso ao código da função: baseie-se apenas nas regras de negócio.\n\n## Assinatura\n```python\ndef fib(n: int)\n```\n\n## Como importar\n```python\nfrom alvo import fib\n```\n\n## Regras de negócio\n# fib\n\nEspecificação original do HumanEval (docstring, em inglês).\n\n## Regras\n\n- **R1** — Comportamento descrito na docstring abaixo:\n\n  ```text\n  Return n-th Fibonacci number.\n  >>> fib(10)\n  55\n  >>> fib(1)\n  1\n  >>> fib(8)\n  21\n  ```\n\nCódigo completo da declaração (sem implementação):\n\n```python\n\n\ndef fib(n: int):\n    \"\"\"Return n-th Fibonacci number.\n    >>> fib(10)\n    55\n    >>> fib(1)\n    1\n    >>> fib(8)\n    21\n    \"\"\"\n```\n\n## O que se espera dos testes\n- Cubra todas as regras (R1, R2, …).\n- Inclua valores-limite (fronteiras) e entradas inválidas sempre que as regras os definirem.\n- Cada expectativa (asserção) deve decorrer das regras. Não invente comportamento que as\n  regras não definem e não teste o que está \"fora do escopo\".\n- Indique qual regra cada caso verifica.\n\n## Formato da resposta\nResponda com UM arquivo pytest completo, dentro de um único bloco ```python ... ```.\n- Use apenas pytest e a biblioteca padrão do Python.\n- Importe a função exatamente como indicado acima.\n- Coloque o identificador da regra no nome de cada teste (por exemplo, `test_r2_...`).",
+  "recebido": "```python\nimport pytest\n\nfrom alvo import fib\n\n\n# R1 - Casos da docstring\n\ndef test_r1_fib_10_retorna_55():\n    assert fib(10) == 55\n\n\ndef test_r1_fib_1_retorna_1():\n    assert fib(1) == 1\n\n\ndef test_r1_fib_8_retorna_21():\n    assert fib(8) == 21\n```",
+  "tokens_entrada": 634,
+  "tokens_saida": 122,
+  "tempo_s": 0.99
+ }
+]

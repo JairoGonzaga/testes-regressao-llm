@@ -1,0 +1,315 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 29,
+ "n_validos": 29,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_empty_list_returns_zero_sum_and_one_product": "passed",
+  "test_gerado.py::test_r1_docstring_example_1_2_3_4": "passed",
+  "test_gerado.py::test_r1_returns_tuple_type": "passed",
+  "test_gerado.py::test_r1_returns_ints": "passed",
+  "test_gerado.py::test_r1_single_element_positive": "passed",
+  "test_gerado.py::test_r1_single_element_zero": "passed",
+  "test_gerado.py::test_r1_single_element_negative": "passed",
+  "test_gerado.py::test_r1_two_elements": "passed",
+  "test_gerado.py::test_r1_all_positive_numbers": "passed",
+  "test_gerado.py::test_r1_all_negative_numbers": "passed",
+  "test_gerado.py::test_r1_mixed_positive_and_negative": "passed",
+  "test_gerado.py::test_r1_contains_zero_product_is_zero": "passed",
+  "test_gerado.py::test_r1_all_zeros": "passed",
+  "test_gerado.py::test_r1_list_with_one_and_produce_identity": "passed",
+  "test_gerado.py::test_r1_sum_cancels_to_zero": "passed",
+  "test_gerado.py::test_r1_product_overflow_like_large_values_python_int": "passed",
+  "test_gerado.py::test_r1_does_not_modify_input_list": "passed",
+  "test_gerado.py::test_r1_order_independent_result": "passed",
+  "test_gerado.py::test_r1_long_list": "passed",
+  "test_gerado.py::test_r1_loop_boundary_zero_iterations": "passed",
+  "test_gerado.py::test_r1_loop_boundary_one_iteration": "passed",
+  "test_gerado.py::test_r1_loop_boundary_two_iterations": "passed",
+  "test_gerado.py::test_r1_loop_zero_first_then_nonzero": "passed",
+  "test_gerado.py::test_r1_loop_zero_last_then_nonzero": "passed",
+  "test_gerado.py::test_r1_none_input_raises_type_error": "passed",
+  "test_gerado.py::test_r1_non_iterable_input_raises_type_error": "passed",
+  "test_gerado.py::test_r1_string_elements_raise_type_error": "passed",
+  "test_gerado.py::test_r1_float_elements_are_accepted_and_return_float_values": "passed",
+  "test_gerado.py::test_r1_none_element_raises_type_error": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_empty_list_returns_zero_sum_and_one_product": [
+   {
+    "numbers": []
+   }
+  ],
+  "test_gerado.py::test_r1_docstring_example_1_2_3_4": [
+   {
+    "numbers": [
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_returns_tuple_type": [
+   {
+    "numbers": [
+     1,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_returns_ints": [
+   {
+    "numbers": [
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_single_element_positive": [
+   {
+    "numbers": [
+     5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_single_element_zero": [
+   {
+    "numbers": [
+     0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_single_element_negative": [
+   {
+    "numbers": [
+     -7
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_two_elements": [
+   {
+    "numbers": [
+     2,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_all_positive_numbers": [
+   {
+    "numbers": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_all_negative_numbers": [
+   {
+    "numbers": [
+     -1,
+     -2,
+     -3
+    ]
+   },
+   {
+    "numbers": [
+     -1,
+     -2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_mixed_positive_and_negative": [
+   {
+    "numbers": [
+     -1,
+     2,
+     -3,
+     4
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_contains_zero_product_is_zero": [
+   {
+    "numbers": [
+     3,
+     0,
+     4
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_all_zeros": [
+   {
+    "numbers": [
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_list_with_one_and_produce_identity": [
+   {
+    "numbers": [
+     1,
+     1,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_sum_cancels_to_zero": [
+   {
+    "numbers": [
+     5,
+     -5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_product_overflow_like_large_values_python_int": [
+   {
+    "numbers": [
+     100000000000000000000,
+     100000000000000000000
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_does_not_modify_input_list": [
+   {
+    "numbers": [
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_order_independent_result": [
+   {
+    "numbers": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "numbers": [
+     4,
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_long_list": [
+   {
+    "numbers": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_loop_boundary_zero_iterations": [
+   {
+    "numbers": []
+   }
+  ],
+  "test_gerado.py::test_r1_loop_boundary_one_iteration": [
+   {
+    "numbers": [
+     9
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_loop_boundary_two_iterations": [
+   {
+    "numbers": [
+     9,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_loop_zero_first_then_nonzero": [
+   {
+    "numbers": [
+     0,
+     7
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_loop_zero_last_then_nonzero": [
+   {
+    "numbers": [
+     7,
+     0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_none_input_raises_type_error": [
+   {
+    "numbers": null
+   }
+  ],
+  "test_gerado.py::test_r1_non_iterable_input_raises_type_error": [
+   {
+    "numbers": 5
+   }
+  ],
+  "test_gerado.py::test_r1_string_elements_raise_type_error": [
+   {
+    "numbers": [
+     "a",
+     "b"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_float_elements_are_accepted_and_return_float_values": [
+   {
+    "numbers": [
+     1.5,
+     2.0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_none_element_raises_type_error": [
+   {
+    "numbers": [
+     1,
+     null,
+     3
+    ]
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 4,
+  "equivalentes": 0,
+  "mortos": 4,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

@@ -1,0 +1,11 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_r1_maiusculas_e_minusculas_sao_diferentes_retorna_true"
+  ],
+  "erro": null,
+  "mutantes_retorno": 9,
+  "sobreviventes_retorno": []
+ }
+]

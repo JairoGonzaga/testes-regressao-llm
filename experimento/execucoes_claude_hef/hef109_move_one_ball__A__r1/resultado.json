@@ -1,0 +1,192 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 15,
+ "n_validos": 15,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_rotacao_de_duas_posicoes_retorna_true": "passed",
+  "test_gerado.py::test_r1_permutacao_nao_rotacional_retorna_false": "passed",
+  "test_gerado.py::test_r1_array_ja_ordenado_retorna_true": "passed",
+  "test_gerado.py::test_r1_rotacao_de_uma_posicao_retorna_true": "passed",
+  "test_gerado.py::test_r1_rotacao_completa_do_array_ordenado_retorna_true": "passed",
+  "test_gerado.py::test_r1_rotacao_de_n_menos_um_retorna_true": "passed",
+  "test_gerado.py::test_r1_array_ordenado_decrescente_retorna_false": "passed",
+  "test_gerado.py::test_r1_rotacao_invalida_com_dois_blocos_trocados_retorna_false": "passed",
+  "test_gerado.py::test_r1_array_vazio_retorna_true": "passed",
+  "test_gerado.py::test_r1_elemento_unico_retorna_true": "passed",
+  "test_gerado.py::test_r1_dois_elementos_em_ordem_retorna_true": "passed",
+  "test_gerado.py::test_r1_dois_elementos_invertidos_retorna_true": "passed",
+  "test_gerado.py::test_r1_tres_elementos_rotacao_retorna_true": "passed",
+  "test_gerado.py::test_r1_tres_elementos_nao_rotacional_retorna_false": "passed",
+  "test_gerado.py::test_r1_valores_negativos_rotacao_retorna_true": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_rotacao_de_duas_posicoes_retorna_true": [
+   {
+    "arr": [
+     3,
+     4,
+     5,
+     1,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_permutacao_nao_rotacional_retorna_false": [
+   {
+    "arr": [
+     3,
+     5,
+     4,
+     1,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_array_ja_ordenado_retorna_true": [
+   {
+    "arr": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_rotacao_de_uma_posicao_retorna_true": [
+   {
+    "arr": [
+     2,
+     3,
+     4,
+     5,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_rotacao_completa_do_array_ordenado_retorna_true": [
+   {
+    "arr": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_rotacao_de_n_menos_um_retorna_true": [
+   {
+    "arr": [
+     2,
+     3,
+     4,
+     5,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_array_ordenado_decrescente_retorna_false": [
+   {
+    "arr": [
+     5,
+     4,
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_rotacao_invalida_com_dois_blocos_trocados_retorna_false": [
+   {
+    "arr": [
+     1,
+     3,
+     2,
+     4,
+     5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_array_vazio_retorna_true": [
+   {
+    "arr": []
+   }
+  ],
+  "test_gerado.py::test_r1_elemento_unico_retorna_true": [
+   {
+    "arr": [
+     7
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_dois_elementos_em_ordem_retorna_true": [
+   {
+    "arr": [
+     1,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_dois_elementos_invertidos_retorna_true": [
+   {
+    "arr": [
+     2,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_tres_elementos_rotacao_retorna_true": [
+   {
+    "arr": [
+     3,
+     1,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_tres_elementos_nao_rotacional_retorna_false": [
+   {
+    "arr": [
+     1,
+     3,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_valores_negativos_rotacao_retorna_true": [
+   {
+    "arr": [
+     -1,
+     0,
+     1,
+     -3,
+     -2
+    ]
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 8,
+  "equivalentes": 0,
+  "mortos": 8,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

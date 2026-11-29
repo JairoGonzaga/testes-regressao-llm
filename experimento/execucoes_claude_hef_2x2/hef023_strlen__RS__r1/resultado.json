@@ -1,0 +1,165 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 19,
+ "n_validos": 19,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_string_vazia_retorna_zero": "passed",
+  "test_gerado.py::test_r1_string_abc_retorna_tres": "passed",
+  "test_gerado.py::test_r1_um_caractere_retorna_um": "passed",
+  "test_gerado.py::test_r1_string_com_espacos_conta_espacos": "passed",
+  "test_gerado.py::test_r1_string_com_espaco_no_inicio_e_fim": "passed",
+  "test_gerado.py::test_r1_string_com_quebra_de_linha_conta_como_caractere": "passed",
+  "test_gerado.py::test_r1_string_com_tabulacao_conta_como_caractere": "passed",
+  "test_gerado.py::test_r1_string_longa_retorna_comprimento_correto": "passed",
+  "test_gerado.py::test_r1_string_com_digitos_e_simbolos": "passed",
+  "test_gerado.py::test_r1_caracteres_unicode_contam_como_um_cada": "passed",
+  "test_gerado.py::test_r1_emoji_simples_conta_como_um_codepoint": "passed",
+  "test_gerado.py::test_r1_caractere_combinante_conta_como_codepoints_separados": "passed",
+  "test_gerado.py::test_r1_string_com_caractere_nulo_conta_o_nulo": "passed",
+  "test_gerado.py::test_r1_resultado_e_inteiro": "passed",
+  "test_gerado.py::test_r1_strings_iguais_retornam_mesmo_valor": "passed",
+  "test_gerado.py::test_r1_entrada_none_levanta_type_error": "passed",
+  "test_gerado.py::test_r1_entrada_inteiro_levanta_type_error": "passed",
+  "test_gerado.py::test_r1_entrada_lista_retorna_quantidade_de_elementos": "passed",
+  "test_gerado.py::test_r1_entrada_bytes_retorna_quantidade_de_bytes": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_string_vazia_retorna_zero": [
+   {
+    "string": ""
+   }
+  ],
+  "test_gerado.py::test_r1_string_abc_retorna_tres": [
+   {
+    "string": "abc"
+   }
+  ],
+  "test_gerado.py::test_r1_um_caractere_retorna_um": [
+   {
+    "string": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_string_com_espacos_conta_espacos": [
+   {
+    "string": "a b c"
+   },
+   {
+    "string": "   "
+   }
+  ],
+  "test_gerado.py::test_r1_string_com_espaco_no_inicio_e_fim": [
+   {
+    "string": " abc "
+   }
+  ],
+  "test_gerado.py::test_r1_string_com_quebra_de_linha_conta_como_caractere": [
+   {
+    "string": "ab\ncd"
+   }
+  ],
+  "test_gerado.py::test_r1_string_com_tabulacao_conta_como_caractere": [
+   {
+    "string": "a\tb"
+   }
+  ],
+  "test_gerado.py::test_r1_string_longa_retorna_comprimento_correto": [
+   {
+    "string": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+   }
+  ],
+  "test_gerado.py::test_r1_string_com_digitos_e_simbolos": [
+   {
+    "string": "123!@#"
+   }
+  ],
+  "test_gerado.py::test_r1_caracteres_unicode_contam_como_um_cada": [
+   {
+    "string": "ção"
+   },
+   {
+    "string": "日本語"
+   }
+  ],
+  "test_gerado.py::test_r1_emoji_simples_conta_como_um_codepoint": [
+   {
+    "string": "😀"
+   }
+  ],
+  "test_gerado.py::test_r1_caractere_combinante_conta_como_codepoints_separados": [
+   {
+    "string": "é"
+   }
+  ],
+  "test_gerado.py::test_r1_string_com_caractere_nulo_conta_o_nulo": [
+   {
+    "string": "\u0000"
+   },
+   {
+    "string": "a\u0000b"
+   }
+  ],
+  "test_gerado.py::test_r1_resultado_e_inteiro": [
+   {
+    "string": "abc"
+   },
+   {
+    "string": ""
+   }
+  ],
+  "test_gerado.py::test_r1_strings_iguais_retornam_mesmo_valor": [
+   {
+    "string": "hello"
+   },
+   {
+    "string": "hello"
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_none_levanta_type_error": [
+   {
+    "string": null
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_inteiro_levanta_type_error": [
+   {
+    "string": 123
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_lista_retorna_quantidade_de_elementos": [
+   {
+    "string": [
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_bytes_retorna_quantidade_de_bytes": [
+   {
+    "string": "b'abc'"
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": null,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 0,
+  "equivalentes": 0,
+  "mortos": 0,
+  "sobreviventes": []
+ },
+ "mutation_score": null
+}

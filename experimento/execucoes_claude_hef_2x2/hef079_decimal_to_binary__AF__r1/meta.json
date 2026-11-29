@@ -1,0 +1,22 @@
+{
+ "run_id": "hef079_decimal_to_binary__AF__r1",
+ "funcao": "hef079_decimal_to_binary",
+ "condicao": "AF",
+ "repeticao": 1,
+ "piloto": false,
+ "provedor": "anthropic",
+ "modelo": "claude-haiku-5-5",
+ "temperatura": null,
+ "max_chamadas": 3,
+ "versao_prompts": "63328cdf9f",
+ "versao_regressao": null,
+ "data": "2026-11-28T23:21:50",
+ "status": "ok",
+ "chamadas": 1,
+ "tokens_entrada": 870,
+ "tokens_saida": 565,
+ "tempo_modelo_s": 2.4,
+ "tempo_total_s": 2.4,
+ "origem": "hef079_decimal_to_binary__A__r1",
+ "removidos_total": 0
+}

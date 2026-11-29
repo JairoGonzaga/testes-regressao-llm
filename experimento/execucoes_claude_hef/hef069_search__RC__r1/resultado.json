@@ -1,0 +1,455 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 39,
+ "n_validos": 39,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_docstring_1": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_2": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_3_sem_resposta_retorna_menos_um": "passed",
+  "test_gerado.py::test_r1_lista_com_um_unico_elemento_1_retorna_1": "passed",
+  "test_gerado.py::test_r1_lista_com_um_unico_elemento_maior_que_1_retorna_menos_um": "passed",
+  "test_gerado.py::test_r1_lista_com_um_unico_elemento_grande_retorna_menos_um": "passed",
+  "test_gerado.py::test_r1_frequencia_exatamente_igual_ao_valor_e_aceita": "passed",
+  "test_gerado.py::test_r1_frequencia_uma_abaixo_do_valor_e_rejeitada": "passed",
+  "test_gerado.py::test_r1_frequencia_uma_acima_do_valor_e_aceita": "passed",
+  "test_gerado.py::test_r1_retorna_maior_inteiro_quando_ha_varios_candidatos": "passed",
+  "test_gerado.py::test_r1_candidatos_fora_de_ordem_retorna_maior": "passed",
+  "test_gerado.py::test_r1_candidato_maior_com_frequencia_insuficiente_e_ignorado": "passed",
+  "test_gerado.py::test_r1_zero_nao_e_candidato_mesmo_que_apareca": "passed",
+  "test_gerado.py::test_r1_somente_zeros_retorna_menos_um": "passed",
+  "test_gerado.py::test_r1_sem_candidatos_com_varios_valores_retorna_menos_um": "passed",
+  "test_gerado.py::test_r1_todos_os_elementos_iguais_a_1_retorna_1": "passed",
+  "test_gerado.py::test_r1_valor_1_com_frequencia_2_ainda_retorna_1_se_unico_candidato": "passed",
+  "test_gerado.py::test_r1_lista_com_muitas_repeticoes_de_valor_pequeno": "passed",
+  "test_gerado.py::test_r1_lista_com_muitas_repeticoes_de_valor_maior_que_frequencia": "passed",
+  "test_gerado.py::test_r1_ordem_dos_elementos_nao_altera_resultado": "passed",
+  "test_gerado.py::test_r1_lista_com_repeticao_mista_retorna_maior_valido": "passed",
+  "test_gerado.py::test_r1_lista_vazia_levanta_value_error": "passed",
+  "test_gerado.py::test_r1_lista_com_negativo_e_positivo_ignora_negativo_na_resposta": "passed",
+  "test_gerado.py::test_r1_elemento_nao_inteiro_levanta_type_error": "passed",
+  "test_gerado.py::test_r1_incremento_unitario_frequencia_2_nao_vira_4_para_valor_2": "passed",
+  "test_gerado.py::test_r1_incremento_unitario_frequencia_3_nao_e_aceita_para_valor_4": "passed",
+  "test_gerado.py::test_r1_incremento_unitario_valor_1_aparece_uma_vez_retorna_1": "passed",
+  "test_gerado.py::test_r1_incremento_unitario_candidato_maior_com_frequencia_exata_menor_que_valor": "passed",
+  "test_gerado.py::test_r1_incremento_unitario_dois_valores_limite_so_um_valido": "passed",
+  "test_gerado.py::test_r1_incremento_unitario_frequencia_exatamente_valor_menos_um": "passed",
+  "test_gerado.py::test_r1_contagem_real_um_nao_atinge_limiar_dois": "passed",
+  "test_gerado.py::test_r1_contagem_real_dois_atinge_limiar_dois_sem_dobrar": "passed",
+  "test_gerado.py::test_r1_contagem_real_dois_com_candidato_maior_que_nao_atinge_limiar": "passed",
+  "test_gerado.py::test_r1_contagem_real_tres_nao_atinge_limiar_quatro": "passed",
+  "test_gerado.py::test_r1_contagem_real_cinco_nao_atinge_limiar_seis": "passed",
+  "test_gerado.py::test_r1_contagem_real_seis_atinge_limiar_seis": "passed",
+  "test_gerado.py::test_r1_contagem_real_um_com_candidato_dois_que_nao_atinge": "passed",
+  "test_gerado.py::test_r1_contagem_real_dois_com_terceiro_valor_fora_do_limiar": "passed",
+  "test_gerado.py::test_r1_contagem_real_quatro_nao_atinge_limiar_cinco": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_docstring_1": [
+   {
+    "lst": [
+     4,
+     1,
+     2,
+     2,
+     3,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_2": [
+   {
+    "lst": [
+     1,
+     2,
+     2,
+     3,
+     3,
+     3,
+     4,
+     4,
+     4
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_3_sem_resposta_retorna_menos_um": [
+   {
+    "lst": [
+     5,
+     5,
+     4,
+     4,
+     4
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lista_com_um_unico_elemento_1_retorna_1": [
+   {
+    "lst": [
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lista_com_um_unico_elemento_maior_que_1_retorna_menos_um": [
+   {
+    "lst": [
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lista_com_um_unico_elemento_grande_retorna_menos_um": [
+   {
+    "lst": [
+     10
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_frequencia_exatamente_igual_ao_valor_e_aceita": [
+   {
+    "lst": [
+     3,
+     3,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_frequencia_uma_abaixo_do_valor_e_rejeitada": [
+   {
+    "lst": [
+     3,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_frequencia_uma_acima_do_valor_e_aceita": [
+   {
+    "lst": [
+     2,
+     2,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_retorna_maior_inteiro_quando_ha_varios_candidatos": [
+   {
+    "lst": [
+     1,
+     2,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_candidatos_fora_de_ordem_retorna_maior": [
+   {
+    "lst": [
+     3,
+     3,
+     3,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_candidato_maior_com_frequencia_insuficiente_e_ignorado": [
+   {
+    "lst": [
+     4,
+     4,
+     4,
+     2,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_zero_nao_e_candidato_mesmo_que_apareca": [
+   {
+    "lst": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_somente_zeros_retorna_menos_um": [
+   {
+    "lst": [
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_sem_candidatos_com_varios_valores_retorna_menos_um": [
+   {
+    "lst": [
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_todos_os_elementos_iguais_a_1_retorna_1": [
+   {
+    "lst": [
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_valor_1_com_frequencia_2_ainda_retorna_1_se_unico_candidato": [
+   {
+    "lst": [
+     1,
+     1,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lista_com_muitas_repeticoes_de_valor_pequeno": [
+   {
+    "lst": [
+     7,
+     7,
+     7,
+     7,
+     7,
+     7,
+     7
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lista_com_muitas_repeticoes_de_valor_maior_que_frequencia": [
+   {
+    "lst": [
+     7,
+     7,
+     7,
+     7,
+     7,
+     7
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_ordem_dos_elementos_nao_altera_resultado": [
+   {
+    "lst": [
+     2,
+     1,
+     2
+    ]
+   },
+   {
+    "lst": [
+     1,
+     2,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lista_com_repeticao_mista_retorna_maior_valido": [
+   {
+    "lst": [
+     1,
+     2,
+     2,
+     2,
+     3,
+     3,
+     5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lista_vazia_levanta_value_error": [
+   {
+    "lst": []
+   }
+  ],
+  "test_gerado.py::test_r1_lista_com_negativo_e_positivo_ignora_negativo_na_resposta": [
+   {
+    "lst": [
+     1,
+     -1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_elemento_nao_inteiro_levanta_type_error": [
+   {
+    "lst": [
+     1,
+     "2"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_incremento_unitario_frequencia_2_nao_vira_4_para_valor_2": [
+   {
+    "lst": [
+     2,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_incremento_unitario_frequencia_3_nao_e_aceita_para_valor_4": [
+   {
+    "lst": [
+     4,
+     4,
+     4
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_incremento_unitario_valor_1_aparece_uma_vez_retorna_1": [
+   {
+    "lst": [
+     1,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_incremento_unitario_candidato_maior_com_frequencia_exata_menor_que_valor": [
+   {
+    "lst": [
+     5,
+     5,
+     5,
+     5,
+     3,
+     3,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_incremento_unitario_dois_valores_limite_so_um_valido": [
+   {
+    "lst": [
+     2,
+     2,
+     3,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_incremento_unitario_frequencia_exatamente_valor_menos_um": [
+   {
+    "lst": [
+     4,
+     4,
+     4,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_contagem_real_um_nao_atinge_limiar_dois": [
+   {
+    "lst": [
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_contagem_real_dois_atinge_limiar_dois_sem_dobrar": [
+   {
+    "lst": [
+     2,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_contagem_real_dois_com_candidato_maior_que_nao_atinge_limiar": [
+   {
+    "lst": [
+     3,
+     3,
+     2,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_contagem_real_tres_nao_atinge_limiar_quatro": [
+   {
+    "lst": [
+     4,
+     4,
+     4
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_contagem_real_cinco_nao_atinge_limiar_seis": [
+   {
+    "lst": [
+     6,
+     6,
+     6,
+     6,
+     6
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_contagem_real_seis_atinge_limiar_seis": [
+   {
+    "lst": [
+     6,
+     6,
+     6,
+     6,
+     6,
+     6
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_contagem_real_um_com_candidato_dois_que_nao_atinge": [
+   {
+    "lst": [
+     1,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_contagem_real_dois_com_terceiro_valor_fora_do_limiar": [
+   {
+    "lst": [
+     2,
+     2,
+     4,
+     4,
+     4
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_contagem_real_quatro_nao_atinge_limiar_cinco": [
+   {
+    "lst": [
+     5,
+     5,
+     5,
+     5
+    ]
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 9,
+  "equivalentes": 1,
+  "mortos": 8,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

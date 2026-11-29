@@ -1,0 +1,23 @@
+{
+ "run_id": "hef051_remove_vowels__RC__r1",
+ "funcao": "hef051_remove_vowels",
+ "condicao": "RC",
+ "repeticao": 1,
+ "piloto": false,
+ "provedor": "anthropic",
+ "modelo": "claude-haiku-5-5",
+ "temperatura": null,
+ "max_chamadas": 3,
+ "versao_prompts": "63328cdf9f",
+ "versao_regressao": "96ca3dde2e",
+ "data": "2026-11-28T23:11:00",
+ "status": "ok",
+ "rodadas": 0,
+ "removidos_total": 0,
+ "aviso": "filtro: test_gerado.py:63: in <module>\n    @pytest.mark.parametrize(\"vizinho\", ['`', 'b', 'f', 'v', 'A' - 'A' + '@', '[', '{', '/', ':'])\n                                                             ^^^^^^^^^\nE   TypeError: unsupported operand type(s) for -: 'str' and 'str'",
+ "chamadas": 1,
+ "tokens_entrada": 1184,
+ "tokens_saida": 3757,
+ "tempo_modelo_s": 12.48,
+ "tempo_total_s": 15.45
+}

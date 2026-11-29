@@ -1,0 +1,22 @@
+{
+ "run_id": "hef032_find_zero__AF__r1",
+ "funcao": "hef032_find_zero",
+ "condicao": "AF",
+ "repeticao": 1,
+ "piloto": false,
+ "provedor": "anthropic",
+ "modelo": "claude-haiku-5-5",
+ "temperatura": null,
+ "max_chamadas": 3,
+ "versao_prompts": "63328cdf9f",
+ "versao_regressao": null,
+ "data": "2026-11-28T22:58:41",
+ "status": "ok",
+ "chamadas": 1,
+ "tokens_entrada": 1116,
+ "tokens_saida": 1372,
+ "tempo_modelo_s": 6.2,
+ "tempo_total_s": 6.21,
+ "origem": "hef032_find_zero__A__r1",
+ "removidos_total": 0
+}

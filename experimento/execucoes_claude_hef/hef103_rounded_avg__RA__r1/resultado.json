@@ -1,0 +1,214 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 26,
+ "n_validos": 26,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_1_5_retorna_0b11": "passed",
+  "test_gerado.py::test_r1_exemplo_7_5_retorna_menos_um": "passed",
+  "test_gerado.py::test_r1_exemplo_10_20_retorna_0b1111": "passed",
+  "test_gerado.py::test_r1_exemplo_20_33_retorna_0b11010": "passed",
+  "test_gerado.py::test_r1_n_maior_que_m_retorna_menos_um": "passed",
+  "test_gerado.py::test_r1_n_maior_que_m_por_um_retorna_menos_um": "passed",
+  "test_gerado.py::test_r1_n_maior_que_m_com_valores_grandes_retorna_menos_um": "passed",
+  "test_gerado.py::test_r1_n_igual_m_nao_retorna_menos_um": "passed",
+  "test_gerado.py::test_r1_n_igual_m_retorna_o_proprio_valor_em_binario": "passed",
+  "test_gerado.py::test_r1_n_igual_m_igual_a_um": "passed",
+  "test_gerado.py::test_r1_n_igual_m_zero": "passed",
+  "test_gerado.py::test_r1_intervalo_de_dois_elementos": "passed",
+  "test_gerado.py::test_r1_intervalo_de_tres_elementos": "passed",
+  "test_gerado.py::test_r1_intervalo_com_um_elemento_via_n_igual_m_grande": "passed",
+  "test_gerado.py::test_r1_arredondamento_empate_para_cima_quando_par": "passed",
+  "test_gerado.py::test_r1_arredondamento_empate_para_cima_quando_impar": "passed",
+  "test_gerado.py::test_r1_arredondamento_nao_empate_para_baixo": "passed",
+  "test_gerado.py::test_r1_arredondamento_para_cima_sem_empate": "passed",
+  "test_gerado.py::test_r1_saida_e_string_com_prefixo_0b": "passed",
+  "test_gerado.py::test_r1_saida_para_resultado_zero": "passed",
+  "test_gerado.py::test_r1_saida_para_potencia_de_dois": "passed",
+  "test_gerado.py::test_r1_saida_para_valores_grandes": "passed",
+  "test_gerado.py::test_r1_limite_n_um_m_um": "passed",
+  "test_gerado.py::test_r1_limite_entrada_grande_intervalo": "passed",
+  "test_gerado.py::test_r1_intervalo_deslocado": "passed",
+  "test_gerado.py::test_r1_intervalo_de_diferenca_par": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_1_5_retorna_0b11": [
+   {
+    "n": 1,
+    "m": 5
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_7_5_retorna_menos_um": [
+   {
+    "n": 7,
+    "m": 5
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_10_20_retorna_0b1111": [
+   {
+    "n": 10,
+    "m": 20
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_20_33_retorna_0b11010": [
+   {
+    "n": 20,
+    "m": 33
+   }
+  ],
+  "test_gerado.py::test_r1_n_maior_que_m_retorna_menos_um": [
+   {
+    "n": 10,
+    "m": 5
+   }
+  ],
+  "test_gerado.py::test_r1_n_maior_que_m_por_um_retorna_menos_um": [
+   {
+    "n": 5,
+    "m": 4
+   }
+  ],
+  "test_gerado.py::test_r1_n_maior_que_m_com_valores_grandes_retorna_menos_um": [
+   {
+    "n": 1000,
+    "m": 999
+   }
+  ],
+  "test_gerado.py::test_r1_n_igual_m_nao_retorna_menos_um": [
+   {
+    "n": 5,
+    "m": 5
+   }
+  ],
+  "test_gerado.py::test_r1_n_igual_m_retorna_o_proprio_valor_em_binario": [
+   {
+    "n": 5,
+    "m": 5
+   }
+  ],
+  "test_gerado.py::test_r1_n_igual_m_igual_a_um": [
+   {
+    "n": 1,
+    "m": 1
+   }
+  ],
+  "test_gerado.py::test_r1_n_igual_m_zero": [
+   {
+    "n": 0,
+    "m": 0
+   }
+  ],
+  "test_gerado.py::test_r1_intervalo_de_dois_elementos": [
+   {
+    "n": 1,
+    "m": 2
+   }
+  ],
+  "test_gerado.py::test_r1_intervalo_de_tres_elementos": [
+   {
+    "n": 1,
+    "m": 3
+   }
+  ],
+  "test_gerado.py::test_r1_intervalo_com_um_elemento_via_n_igual_m_grande": [
+   {
+    "n": 100,
+    "m": 100
+   }
+  ],
+  "test_gerado.py::test_r1_arredondamento_empate_para_cima_quando_par": [
+   {
+    "n": 2,
+    "m": 3
+   }
+  ],
+  "test_gerado.py::test_r1_arredondamento_empate_para_cima_quando_impar": [
+   {
+    "n": 3,
+    "m": 4
+   }
+  ],
+  "test_gerado.py::test_r1_arredondamento_nao_empate_para_baixo": [
+   {
+    "n": 1,
+    "m": 4
+   }
+  ],
+  "test_gerado.py::test_r1_arredondamento_para_cima_sem_empate": [
+   {
+    "n": 2,
+    "m": 5
+   }
+  ],
+  "test_gerado.py::test_r1_saida_e_string_com_prefixo_0b": [
+   {
+    "n": 1,
+    "m": 5
+   }
+  ],
+  "test_gerado.py::test_r1_saida_para_resultado_zero": [
+   {
+    "n": 0,
+    "m": 0
+   }
+  ],
+  "test_gerado.py::test_r1_saida_para_potencia_de_dois": [
+   {
+    "n": 1,
+    "m": 3
+   }
+  ],
+  "test_gerado.py::test_r1_saida_para_valores_grandes": [
+   {
+    "n": 1,
+    "m": 100
+   }
+  ],
+  "test_gerado.py::test_r1_limite_n_um_m_um": [
+   {
+    "n": 1,
+    "m": 1
+   }
+  ],
+  "test_gerado.py::test_r1_limite_entrada_grande_intervalo": [
+   {
+    "n": 1,
+    "m": 1000
+   }
+  ],
+  "test_gerado.py::test_r1_intervalo_deslocado": [
+   {
+    "n": 20,
+    "m": 33
+   }
+  ],
+  "test_gerado.py::test_r1_intervalo_de_diferenca_par": [
+   {
+    "n": 10,
+    "m": 20
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 10,
+  "equivalentes": 0,
+  "mortos": 10,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

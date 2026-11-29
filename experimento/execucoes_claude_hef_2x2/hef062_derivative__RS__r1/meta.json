@@ -1,0 +1,21 @@
+{
+ "run_id": "hef062_derivative__RS__r1",
+ "funcao": "hef062_derivative",
+ "condicao": "RS",
+ "repeticao": 1,
+ "piloto": false,
+ "provedor": "anthropic",
+ "modelo": "claude-haiku-5-5",
+ "temperatura": null,
+ "max_chamadas": 3,
+ "versao_prompts": "63328cdf9f",
+ "versao_regressao": "96ca3dde2e",
+ "data": "2026-11-28T23:07:42",
+ "status": "ok",
+ "chamadas": 1,
+ "tokens_entrada": 1023,
+ "tokens_saida": 1416,
+ "tempo_modelo_s": 5.33,
+ "tempo_total_s": 14.71,
+ "origem": "hef062_derivative__RA__r1"
+}

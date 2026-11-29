@@ -1,0 +1,13 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_r1_profundidade_negativa_seguida_de_abertura_retorna_a_zero_e_emite",
+   "test_r1_caracteres_nao_parenteses_sao_anexados_se_nao_forem_espacos",
+   "test_r1_letras_entre_parenteses_nao_entram_no_resultado"
+  ],
+  "erro": null,
+  "mutantes_retorno": 6,
+  "sobreviventes_retorno": []
+ }
+]

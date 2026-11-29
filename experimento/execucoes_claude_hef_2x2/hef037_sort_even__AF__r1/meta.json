@@ -1,0 +1,22 @@
+{
+ "run_id": "hef037_sort_even__AF__r1",
+ "funcao": "hef037_sort_even",
+ "condicao": "AF",
+ "repeticao": 1,
+ "piloto": false,
+ "provedor": "anthropic",
+ "modelo": "claude-haiku-5-5",
+ "temperatura": null,
+ "max_chamadas": 3,
+ "versao_prompts": "63328cdf9f",
+ "versao_regressao": null,
+ "data": "2026-11-28T23:05:49",
+ "status": "ok",
+ "chamadas": 1,
+ "tokens_entrada": 794,
+ "tokens_saida": 1122,
+ "tempo_modelo_s": 4.77,
+ "tempo_total_s": 4.77,
+ "origem": "hef037_sort_even__A__r1",
+ "removidos_total": 0
+}

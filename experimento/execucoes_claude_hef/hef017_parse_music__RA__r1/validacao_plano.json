@@ -1,0 +1,11 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_r1_each_symbol_maps_independently_in_sequence"
+  ],
+  "erro": null,
+  "mutantes_retorno": 3,
+  "sobreviventes_retorno": []
+ }
+]

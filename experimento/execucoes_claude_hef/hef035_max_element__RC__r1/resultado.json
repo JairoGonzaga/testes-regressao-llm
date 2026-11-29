@@ -1,0 +1,312 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 27,
+ "n_validos": 27,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_docstring_simples": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_com_negativos": "passed",
+  "test_gerado.py::test_r1_elemento_unico": "passed",
+  "test_gerado.py::test_r1_elemento_unico_negativo": "passed",
+  "test_gerado.py::test_r1_elemento_unico_zero": "passed",
+  "test_gerado.py::test_r1_primeiro_elemento_e_o_maximo": "passed",
+  "test_gerado.py::test_r1_primeiro_elemento_e_o_maximo_com_negativos": "passed",
+  "test_gerado.py::test_r1_ultimo_elemento_e_o_maximo": "passed",
+  "test_gerado.py::test_r1_ultimo_elemento_maximo_com_negativos_antes": "passed",
+  "test_gerado.py::test_r1_maximo_no_meio": "passed",
+  "test_gerado.py::test_r1_valor_igual_ao_maximo_nao_substitui": "passed",
+  "test_gerado.py::test_r1_duplicata_do_maximo_em_posicoes_distintas": "passed",
+  "test_gerado.py::test_r1_diferenca_minima_acima_do_atual": "passed",
+  "test_gerado.py::test_r1_diferenca_minima_abaixo_do_atual": "passed",
+  "test_gerado.py::test_r1_ordem_crescente": "passed",
+  "test_gerado.py::test_r1_ordem_decrescente": "passed",
+  "test_gerado.py::test_r1_todos_negativos": "passed",
+  "test_gerado.py::test_r1_zero_como_maximo_entre_negativos": "passed",
+  "test_gerado.py::test_r1_negativo_como_maximo_entre_zeros_e_negativos": "passed",
+  "test_gerado.py::test_r1_valores_grandes": "passed",
+  "test_gerado.py::test_r1_floats": "passed",
+  "test_gerado.py::test_r1_floats_e_inteiros_misturados": "passed",
+  "test_gerado.py::test_r1_strings_comparaveis": "passed",
+  "test_gerado.py::test_r1_nao_modifica_a_lista_original": "passed",
+  "test_gerado.py::test_r1_lista_vazia_levanta_indexerror": "passed",
+  "test_gerado.py::test_r1_tipos_incomparaveis_levantam_typeerror": "passed",
+  "test_gerado.py::test_r1_none_na_lista_levanta_typeerror": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_docstring_simples": [
+   {
+    "l": [
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_com_negativos": [
+   {
+    "l": [
+     5,
+     3,
+     -5,
+     2,
+     -3,
+     3,
+     9,
+     0,
+     123,
+     1,
+     -10
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_elemento_unico": [
+   {
+    "l": [
+     7
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_elemento_unico_negativo": [
+   {
+    "l": [
+     -4
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_elemento_unico_zero": [
+   {
+    "l": [
+     0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_primeiro_elemento_e_o_maximo": [
+   {
+    "l": [
+     10,
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_primeiro_elemento_e_o_maximo_com_negativos": [
+   {
+    "l": [
+     -1,
+     -2,
+     -3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_ultimo_elemento_e_o_maximo": [
+   {
+    "l": [
+     1,
+     2,
+     3,
+     4,
+     10
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_ultimo_elemento_maximo_com_negativos_antes": [
+   {
+    "l": [
+     -5,
+     -3,
+     -10,
+     -1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_maximo_no_meio": [
+   {
+    "l": [
+     1,
+     9,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_valor_igual_ao_maximo_nao_substitui": [
+   {
+    "l": [
+     3,
+     3,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_duplicata_do_maximo_em_posicoes_distintas": [
+   {
+    "l": [
+     3,
+     1,
+     3,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_diferenca_minima_acima_do_atual": [
+   {
+    "l": [
+     5,
+     6
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_diferenca_minima_abaixo_do_atual": [
+   {
+    "l": [
+     6,
+     5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_ordem_crescente": [
+   {
+    "l": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_ordem_decrescente": [
+   {
+    "l": [
+     5,
+     4,
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_todos_negativos": [
+   {
+    "l": [
+     -5,
+     -3,
+     -10,
+     -2,
+     -7
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_zero_como_maximo_entre_negativos": [
+   {
+    "l": [
+     -5,
+     0,
+     -3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_negativo_como_maximo_entre_zeros_e_negativos": [
+   {
+    "l": [
+     0,
+     -1,
+     -2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_valores_grandes": [
+   {
+    "l": [
+     1000000000000,
+     1000000000,
+     1000000000000000,
+     -1000000000000000000
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_floats": [
+   {
+    "l": [
+     1.5,
+     2.25,
+     -0.5,
+     2.0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_floats_e_inteiros_misturados": [
+   {
+    "l": [
+     1,
+     2.5,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_strings_comparaveis": [
+   {
+    "l": [
+     "a",
+     "c",
+     "b"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_nao_modifica_a_lista_original": [
+   {
+    "l": [
+     4,
+     9,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lista_vazia_levanta_indexerror": [
+   {
+    "l": []
+   }
+  ],
+  "test_gerado.py::test_r1_tipos_incomparaveis_levantam_typeerror": [
+   {
+    "l": [
+     1,
+     "a",
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_none_na_lista_levanta_typeerror": [
+   {
+    "l": [
+     1,
+     null,
+     2
+    ]
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 2,
+  "equivalentes": 2,
+  "mortos": 0,
+  "sobreviventes": []
+ },
+ "mutation_score": null
+}

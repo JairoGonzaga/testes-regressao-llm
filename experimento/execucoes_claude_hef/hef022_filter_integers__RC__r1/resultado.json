@@ -1,0 +1,342 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 32,
+ "n_validos": 32,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_docstring_strings_float_e_int": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_misto_com_containers": "passed",
+  "test_gerado.py::test_r1_lista_vazia_retorna_lista_vazia": "passed",
+  "test_gerado.py::test_r1_lista_somente_inteiros_retorna_todos_na_mesma_ordem": "passed",
+  "test_gerado.py::test_r1_lista_sem_inteiros_retorna_vazia": "passed",
+  "test_gerado.py::test_r1_preserva_ordem_original": "passed",
+  "test_gerado.py::test_r1_preserva_duplicatas": "passed",
+  "test_gerado.py::test_r1_retorna_nova_lista_e_nao_altera_entrada": "passed",
+  "test_gerado.py::test_r1_retorna_tipo_lista": "passed",
+  "test_gerado.py::test_r1_inteiros_negativos_sao_mantidos": "passed",
+  "test_gerado.py::test_r1_zero_e_inteiro_e_e_mantido": "passed",
+  "test_gerado.py::test_r1_um_e_menos_um_limites_de_sinal": "passed",
+  "test_gerado.py::test_r1_float_inteiro_nao_e_mantido": "passed",
+  "test_gerado.py::test_r1_float_zero_nao_e_mantido": "passed",
+  "test_gerado.py::test_r1_float_negativo_nao_e_mantido": "passed",
+  "test_gerado.py::test_r1_booleanos_sao_mantidos_porque_bool_herda_de_int": "passed",
+  "test_gerado.py::test_r1_booleanos_isolados_sao_mantidos": "passed",
+  "test_gerado.py::test_r1_inteiro_grande_e_mantido": "passed",
+  "test_gerado.py::test_r1_string_numerica_nao_e_mantida": "passed",
+  "test_gerado.py::test_r1_none_nao_e_mantido": "passed",
+  "test_gerado.py::test_r1_complex_nao_e_mantido": "passed",
+  "test_gerado.py::test_r1_bytes_nao_sao_mantidos": "passed",
+  "test_gerado.py::test_r1_tupla_e_set_nao_sao_mantidos": "passed",
+  "test_gerado.py::test_r1_dict_e_list_aninhadas_nao_sao_expandidas": "passed",
+  "test_gerado.py::test_r1_objetos_customizados_nao_sao_mantidos": "passed",
+  "test_gerado.py::test_r1_subclasse_de_int_e_mantida_sem_conversao": "passed",
+  "test_gerado.py::test_r1_lista_com_somente_none_retorna_vazia": "passed",
+  "test_gerado.py::test_r1_lista_com_um_unico_inteiro": "passed",
+  "test_gerado.py::test_r1_lista_com_um_unico_nao_inteiro": "passed",
+  "test_gerado.py::test_r1_entrada_nao_iteravel_levanta_typeerror": "passed",
+  "test_gerado.py::test_r1_string_como_entrada_itera_caracteres_sem_inteiros": "passed",
+  "test_gerado.py::test_r1_tupla_como_entrada_funciona": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_docstring_strings_float_e_int": [
+   {
+    "values": [
+     "a",
+     3.14,
+     5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_misto_com_containers": [
+   {
+    "values": [
+     1,
+     2,
+     3,
+     "abc",
+     {},
+     []
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lista_vazia_retorna_lista_vazia": [
+   {
+    "values": []
+   }
+  ],
+  "test_gerado.py::test_r1_lista_somente_inteiros_retorna_todos_na_mesma_ordem": [
+   {
+    "values": [
+     3,
+     1,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lista_sem_inteiros_retorna_vazia": [
+   {
+    "values": [
+     "a",
+     "b",
+     3.0,
+     null,
+     [],
+     {}
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_preserva_ordem_original": [
+   {
+    "values": [
+     5,
+     "x",
+     1,
+     "y",
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_preserva_duplicatas": [
+   {
+    "values": [
+     2,
+     2,
+     "a",
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_retorna_nova_lista_e_nao_altera_entrada": [
+   {
+    "values": [
+     1,
+     "a",
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_retorna_tipo_lista": [
+   {
+    "values": [
+     1,
+     "a"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_inteiros_negativos_sao_mantidos": [
+   {
+    "values": [
+     -1,
+     -100,
+     0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_zero_e_inteiro_e_e_mantido": [
+   {
+    "values": [
+     0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_um_e_menos_um_limites_de_sinal": [
+   {
+    "values": [
+     1,
+     -1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_float_inteiro_nao_e_mantido": [
+   {
+    "values": [
+     5.0,
+     5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_float_zero_nao_e_mantido": [
+   {
+    "values": [
+     0.0,
+     0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_float_negativo_nao_e_mantido": [
+   {
+    "values": [
+     -2.5,
+     -2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_booleanos_sao_mantidos_porque_bool_herda_de_int": [
+   {
+    "values": [
+     true,
+     false,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_booleanos_isolados_sao_mantidos": [
+   {
+    "values": [
+     true
+    ]
+   },
+   {
+    "values": [
+     false
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_inteiro_grande_e_mantido": [
+   {
+    "values": [
+     1000000000000000000000000000000,
+     "x"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_string_numerica_nao_e_mantida": [
+   {
+    "values": [
+     "5",
+     "0",
+     5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_none_nao_e_mantido": [
+   {
+    "values": [
+     null,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_complex_nao_e_mantido": [
+   {
+    "values": [
+     "1j",
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_bytes_nao_sao_mantidos": [
+   {
+    "values": [
+     "b'1'",
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_tupla_e_set_nao_sao_mantidos": [
+   {
+    "values": [
+     [
+      1
+     ],
+     "{1}",
+     "frozenset({2})",
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_dict_e_list_aninhadas_nao_sao_expandidas": [
+   {
+    "values": [
+     [
+      1,
+      2
+     ],
+     {
+      "a": 3
+     },
+     4
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_objetos_customizados_nao_sao_mantidos": [
+   {
+    "values": [
+     "<test_gerado.test_r1_objetos_customizados_nao_sao_mantidos.<locals>.NaoInt object at 0x00000214D2A98EC0>",
+     7
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_subclasse_de_int_e_mantida_sem_conversao": [
+   {
+    "values": [
+     9,
+     "a"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lista_com_somente_none_retorna_vazia": [
+   {
+    "values": [
+     null,
+     null
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lista_com_um_unico_inteiro": [
+   {
+    "values": [
+     42
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lista_com_um_unico_nao_inteiro": [
+   {
+    "values": [
+     "42"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_nao_iteravel_levanta_typeerror": [
+   {
+    "values": 5
+   }
+  ],
+  "test_gerado.py::test_r1_string_como_entrada_itera_caracteres_sem_inteiros": [
+   {
+    "values": "123"
+   }
+  ],
+  "test_gerado.py::test_r1_tupla_como_entrada_funciona": [
+   {
+    "values": [
+     1,
+     "a",
+     2
+    ]
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": null,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 0,
+  "equivalentes": 0,
+  "mortos": 0,
+  "sobreviventes": []
+ },
+ "mutation_score": null
+}

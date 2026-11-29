@@ -1,0 +1,20 @@
+{
+ "run_id": "hef115_max_fill__A__r1",
+ "funcao": "hef115_max_fill",
+ "condicao": "A",
+ "repeticao": 1,
+ "piloto": false,
+ "provedor": "anthropic",
+ "modelo": "claude-haiku-5-5",
+ "temperatura": null,
+ "max_chamadas": 3,
+ "versao_prompts": "63328cdf9f",
+ "versao_regressao": null,
+ "data": "2026-11-28T23:22:01",
+ "status": "ok",
+ "chamadas": 1,
+ "tokens_entrada": 1354,
+ "tokens_saida": 1574,
+ "tempo_modelo_s": 6.09,
+ "tempo_total_s": 6.09
+}

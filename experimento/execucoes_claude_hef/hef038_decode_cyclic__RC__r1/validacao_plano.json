@@ -1,0 +1,36 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_r1_decode_valor_esperado_fixado_grupo_completo",
+   "test_r1_decode_valor_esperado_fixado_tamanho_cinco"
+  ],
+  "erro": null,
+  "mutantes_retorno": 8,
+  "sobreviventes_retorno": [
+   "m007"
+  ]
+ },
+ {
+  "rodada": 1,
+  "removidos": [],
+  "erro": null,
+  "mutantes_retorno": 8,
+  "sobreviventes_retorno": [
+   "m007"
+  ]
+ },
+ {
+  "rodada": 2,
+  "removidos": [
+   "test_r1_encode_multiplo_de_tres_rotaciona_todos_os_grupos",
+   "test_r1_decode_igual_ao_oraculo_ceil_para_tamanhos_0_a_15",
+   "test_r1_decode_multiplo_de_tres_rotaciona_todos_os_grupos"
+  ],
+  "erro": null,
+  "mutantes_retorno": 8,
+  "sobreviventes_retorno": [
+   "m007"
+  ]
+ }
+]

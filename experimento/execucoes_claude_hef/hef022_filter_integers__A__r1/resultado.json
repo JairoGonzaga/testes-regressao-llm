@@ -1,0 +1,128 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 9,
+ "n_validos": 9,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_mixed_types_keeps_only_integers": "passed",
+  "test_gerado.py::test_r1_mixed_with_containers_keeps_only_integers": "passed",
+  "test_gerado.py::test_r1_empty_list_returns_empty_list": "passed",
+  "test_gerado.py::test_r1_no_integers_returns_empty_list": "passed",
+  "test_gerado.py::test_r1_all_integers_are_kept": "passed",
+  "test_gerado.py::test_r1_preserves_order_of_integers": "passed",
+  "test_gerado.py::test_r1_negative_and_zero_integers_are_kept": "passed",
+  "test_gerado.py::test_r1_returns_list_type": "passed",
+  "test_gerado.py::test_r1_returns_only_int_elements": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_mixed_types_keeps_only_integers": [
+   {
+    "values": [
+     "a",
+     3.14,
+     5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_mixed_with_containers_keeps_only_integers": [
+   {
+    "values": [
+     1,
+     2,
+     3,
+     "abc",
+     {},
+     []
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_empty_list_returns_empty_list": [
+   {
+    "values": []
+   }
+  ],
+  "test_gerado.py::test_r1_no_integers_returns_empty_list": [
+   {
+    "values": [
+     "a",
+     3.14,
+     "b",
+     null,
+     [],
+     {}
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_all_integers_are_kept": [
+   {
+    "values": [
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_preserves_order_of_integers": [
+   {
+    "values": [
+     3,
+     "x",
+     1,
+     2.5,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_negative_and_zero_integers_are_kept": [
+   {
+    "values": [
+     -1,
+     0,
+     7,
+     -10
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_returns_list_type": [
+   {
+    "values": [
+     1,
+     "a"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_returns_only_int_elements": [
+   {
+    "values": [
+     1,
+     "a",
+     2.0,
+     3,
+     true
+    ]
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": null,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 0,
+  "equivalentes": 0,
+  "mortos": 0,
+  "sobreviventes": []
+ },
+ "mutation_score": null
+}

@@ -1,0 +1,33 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [],
+  "erro": null,
+  "mutantes_retorno": 10,
+  "sobreviventes_retorno": [
+   "m008",
+   "m014"
+  ]
+ },
+ {
+  "rodada": 1,
+  "removidos": [
+   "test_r1_produto_com_fator_primo_101_2_2_101_retorna_true",
+   "test_r1_produto_com_fator_primo_101_2_3_101_retorna_true",
+   "test_r1_produto_com_fator_primo_101_triplo_retorna_true"
+  ],
+  "erro": null,
+  "mutantes_retorno": 10,
+  "sobreviventes_retorno": [
+   "m008",
+   "m014"
+  ]
+ },
+ {
+  "rodada": 2,
+  "removidos": [],
+  "erro": null,
+  "mutantes_retorno": 10,
+  "sobreviventes_retorno": []
+ }
+]

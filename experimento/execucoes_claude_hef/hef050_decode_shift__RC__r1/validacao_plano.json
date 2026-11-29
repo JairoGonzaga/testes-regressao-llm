@@ -1,0 +1,16 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_r1_digitos_sao_transformados_pelo_mesmo_calculo",
+   "test_r1_espaco_e_transformado_pelo_mesmo_calculo",
+   "test_r1_pontuacao_e_transformada_pelo_mesmo_calculo",
+   "test_r1_caractere_unicode_nao_ascii_e_transformado",
+   "test_r1_string_mista_com_fora_do_intervalo_preserva_tamanho",
+   "test_r1_entrada_lista_levanta_type_error"
+  ],
+  "erro": null,
+  "mutantes_retorno": 9,
+  "sobreviventes_retorno": []
+ }
+]

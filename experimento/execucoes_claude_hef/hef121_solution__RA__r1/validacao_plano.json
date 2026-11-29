@@ -1,0 +1,12 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_r1_negativo_impar_em_posicao_par_e_ignorado_pelo_codigo_atual",
+   "test_r1_negativos_mistura_retorna_zero_pelo_comportamento_atual"
+  ],
+  "erro": null,
+  "mutantes_retorno": 4,
+  "sobreviventes_retorno": []
+ }
+]

@@ -1,0 +1,511 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 44,
+ "n_validos": 44,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_desbalanceado_dentro_do_peso_retorna_false": "passed",
+  "test_gerado.py::test_r1_exemplo_palindromo_acima_do_peso_retorna_false": "passed",
+  "test_gerado.py::test_r1_exemplo_palindromo_dentro_do_peso_retorna_true": "passed",
+  "test_gerado.py::test_r1_exemplo_elemento_unico_dentro_do_peso_retorna_true": "passed",
+  "test_gerado.py::test_r1_soma_maior_que_peso_retorna_false_mesmo_sendo_palindromo": "passed",
+  "test_gerado.py::test_r1_soma_igual_ao_peso_nao_reprova_por_peso": "passed",
+  "test_gerado.py::test_r1_soma_uma_unidade_acima_do_peso_retorna_false": "passed",
+  "test_gerado.py::test_r1_soma_uma_unidade_abaixo_do_peso_retorna_true": "passed",
+  "test_gerado.py::test_r1_soma_zero_com_peso_zero_palindromo_retorna_true": "passed",
+  "test_gerado.py::test_r1_soma_positiva_com_peso_zero_retorna_false": "passed",
+  "test_gerado.py::test_r1_soma_negativa_menor_que_peso_negativo_retorna_false": "passed",
+  "test_gerado.py::test_r1_soma_negativa_igual_ao_peso_negativo_nao_reprova_por_peso": "passed",
+  "test_gerado.py::test_r1_soma_negativa_acima_do_peso_negativo_retorna_false": "passed",
+  "test_gerado.py::test_r1_lista_vazia_com_peso_nao_negativo_retorna_true": "passed",
+  "test_gerado.py::test_r1_lista_vazia_com_peso_negativo_retorna_false": "passed",
+  "test_gerado.py::test_r1_dois_elementos_iguais_palindromo_retorna_true": "passed",
+  "test_gerado.py::test_r1_dois_elementos_diferentes_retorna_false": "passed",
+  "test_gerado.py::test_r1_palindromo_par_com_pares_internos_iguais_retorna_true": "passed",
+  "test_gerado.py::test_r1_palindromo_par_com_par_externo_diferente_retorna_false": "passed",
+  "test_gerado.py::test_r1_diferenca_no_penultimo_par_retorna_false": "passed",
+  "test_gerado.py::test_r1_palindromo_impar_com_miolo_arbitrario_retorna_true": "passed",
+  "test_gerado.py::test_r1_palindromo_longo_retorna_true": "passed",
+  "test_gerado.py::test_r1_palindromo_longo_com_uma_quebra_retorna_false": "passed",
+  "test_gerado.py::test_r1_elementos_iguais_com_extremos_diferentes_retorna_false": "passed",
+  "test_gerado.py::test_r1_palindromo_com_zeros_retorna_true": "passed",
+  "test_gerado.py::test_r1_palindromo_com_negativos_retorna_true_se_peso_permitir": "passed",
+  "test_gerado.py::test_r1_palindromo_com_negativos_acima_do_peso_retorna_false": "passed",
+  "test_gerado.py::test_r1_peso_excedido_com_nao_palindromo_retorna_false": "passed",
+  "test_gerado.py::test_r1_peso_excedido_nao_depende_de_palindromo": "passed",
+  "test_gerado.py::test_r1_elementos_float_palindromo_retorna_true": "passed",
+  "test_gerado.py::test_r1_elementos_float_com_soma_acima_do_peso_retorna_false": "passed",
+  "test_gerado.py::test_r1_tupla_palindromo_retorna_true": "passed",
+  "test_gerado.py::test_r1_string_nao_numerica_levanta_type_error": "passed",
+  "test_gerado.py::test_r1_none_como_q_levanta_type_error": "passed",
+  "test_gerado.py::test_r1_peso_none_levanta_type_error_na_comparacao": "passed",
+  "test_gerado.py::test_r1_inteiro_como_q_levanta_type_error": "passed",
+  "test_gerado.py::test_r1_palindromo_impar_de_tres_elementos_com_miolo_diferente_dos_extremos_retorna_true": "passed",
+  "test_gerado.py::test_r1_palindromo_impar_de_cinco_elementos_retorna_true": "passed",
+  "test_gerado.py::test_r1_palindromo_impar_de_sete_elementos_retorna_true": "passed",
+  "test_gerado.py::test_r1_palindromo_par_de_quatro_elementos_retorna_true": "passed",
+  "test_gerado.py::test_r1_quebra_logo_apos_o_centro_de_palindromo_impar_retorna_false": "passed",
+  "test_gerado.py::test_r1_quebra_no_par_mais_externo_de_lista_impar_retorna_false": "passed",
+  "test_gerado.py::test_r1_lista_de_um_elemento_com_peso_exato_retorna_true": "passed",
+  "test_gerado.py::test_r1_lista_de_um_elemento_acima_do_peso_retorna_false": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_desbalanceado_dentro_do_peso_retorna_false": [
+   {
+    "q": [
+     1,
+     2
+    ],
+    "w": 5
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_palindromo_acima_do_peso_retorna_false": [
+   {
+    "q": [
+     3,
+     2,
+     3
+    ],
+    "w": 1
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_palindromo_dentro_do_peso_retorna_true": [
+   {
+    "q": [
+     3,
+     2,
+     3
+    ],
+    "w": 9
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_elemento_unico_dentro_do_peso_retorna_true": [
+   {
+    "q": [
+     3
+    ],
+    "w": 5
+   }
+  ],
+  "test_gerado.py::test_r1_soma_maior_que_peso_retorna_false_mesmo_sendo_palindromo": [
+   {
+    "q": [
+     5,
+     5
+    ],
+    "w": 9
+   }
+  ],
+  "test_gerado.py::test_r1_soma_igual_ao_peso_nao_reprova_por_peso": [
+   {
+    "q": [
+     3,
+     2,
+     3
+    ],
+    "w": 8
+   }
+  ],
+  "test_gerado.py::test_r1_soma_uma_unidade_acima_do_peso_retorna_false": [
+   {
+    "q": [
+     3,
+     2,
+     3
+    ],
+    "w": 7
+   }
+  ],
+  "test_gerado.py::test_r1_soma_uma_unidade_abaixo_do_peso_retorna_true": [
+   {
+    "q": [
+     3,
+     2,
+     3
+    ],
+    "w": 9
+   }
+  ],
+  "test_gerado.py::test_r1_soma_zero_com_peso_zero_palindromo_retorna_true": [
+   {
+    "q": [
+     0,
+     0,
+     0
+    ],
+    "w": 0
+   }
+  ],
+  "test_gerado.py::test_r1_soma_positiva_com_peso_zero_retorna_false": [
+   {
+    "q": [
+     1
+    ],
+    "w": 0
+   }
+  ],
+  "test_gerado.py::test_r1_soma_negativa_menor_que_peso_negativo_retorna_false": [
+   {
+    "q": [
+     -2,
+     -2
+    ],
+    "w": -5
+   }
+  ],
+  "test_gerado.py::test_r1_soma_negativa_igual_ao_peso_negativo_nao_reprova_por_peso": [
+   {
+    "q": [
+     -2,
+     -2
+    ],
+    "w": -4
+   }
+  ],
+  "test_gerado.py::test_r1_soma_negativa_acima_do_peso_negativo_retorna_false": [
+   {
+    "q": [
+     -2,
+     -2
+    ],
+    "w": -6
+   }
+  ],
+  "test_gerado.py::test_r1_lista_vazia_com_peso_nao_negativo_retorna_true": [
+   {
+    "q": [],
+    "w": 0
+   },
+   {
+    "q": [],
+    "w": 10
+   }
+  ],
+  "test_gerado.py::test_r1_lista_vazia_com_peso_negativo_retorna_false": [
+   {
+    "q": [],
+    "w": -1
+   }
+  ],
+  "test_gerado.py::test_r1_dois_elementos_iguais_palindromo_retorna_true": [
+   {
+    "q": [
+     4,
+     4
+    ],
+    "w": 8
+   }
+  ],
+  "test_gerado.py::test_r1_dois_elementos_diferentes_retorna_false": [
+   {
+    "q": [
+     4,
+     5
+    ],
+    "w": 100
+   }
+  ],
+  "test_gerado.py::test_r1_palindromo_par_com_pares_internos_iguais_retorna_true": [
+   {
+    "q": [
+     1,
+     2,
+     2,
+     1
+    ],
+    "w": 10
+   }
+  ],
+  "test_gerado.py::test_r1_palindromo_par_com_par_externo_diferente_retorna_false": [
+   {
+    "q": [
+     1,
+     2,
+     2,
+     3
+    ],
+    "w": 100
+   }
+  ],
+  "test_gerado.py::test_r1_diferenca_no_penultimo_par_retorna_false": [
+   {
+    "q": [
+     1,
+     2,
+     3,
+     4,
+     2,
+     1
+    ],
+    "w": 100
+   }
+  ],
+  "test_gerado.py::test_r1_palindromo_impar_com_miolo_arbitrario_retorna_true": [
+   {
+    "q": [
+     1,
+     9,
+     1
+    ],
+    "w": 100
+   }
+  ],
+  "test_gerado.py::test_r1_palindromo_longo_retorna_true": [
+   {
+    "q": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     4,
+     3,
+     2,
+     1
+    ],
+    "w": 100
+   }
+  ],
+  "test_gerado.py::test_r1_palindromo_longo_com_uma_quebra_retorna_false": [
+   {
+    "q": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     4,
+     3,
+     2,
+     2
+    ],
+    "w": 100
+   }
+  ],
+  "test_gerado.py::test_r1_elementos_iguais_com_extremos_diferentes_retorna_false": [
+   {
+    "q": [
+     7,
+     7,
+     7,
+     8
+    ],
+    "w": 100
+   }
+  ],
+  "test_gerado.py::test_r1_palindromo_com_zeros_retorna_true": [
+   {
+    "q": [
+     0,
+     0
+    ],
+    "w": 0
+   }
+  ],
+  "test_gerado.py::test_r1_palindromo_com_negativos_retorna_true_se_peso_permitir": [
+   {
+    "q": [
+     -3,
+     -3
+    ],
+    "w": -6
+   }
+  ],
+  "test_gerado.py::test_r1_palindromo_com_negativos_acima_do_peso_retorna_false": [
+   {
+    "q": [
+     -3,
+     -3
+    ],
+    "w": -7
+   }
+  ],
+  "test_gerado.py::test_r1_peso_excedido_com_nao_palindromo_retorna_false": [
+   {
+    "q": [
+     1,
+     2
+    ],
+    "w": 2
+   }
+  ],
+  "test_gerado.py::test_r1_peso_excedido_nao_depende_de_palindromo": [
+   {
+    "q": [
+     10,
+     10
+    ],
+    "w": 19
+   }
+  ],
+  "test_gerado.py::test_r1_elementos_float_palindromo_retorna_true": [
+   {
+    "q": [
+     1.5,
+     2.0,
+     1.5
+    ],
+    "w": 10
+   }
+  ],
+  "test_gerado.py::test_r1_elementos_float_com_soma_acima_do_peso_retorna_false": [
+   {
+    "q": [
+     1.5,
+     2.0,
+     1.5
+    ],
+    "w": 4.9
+   }
+  ],
+  "test_gerado.py::test_r1_tupla_palindromo_retorna_true": [
+   {
+    "q": [
+     1,
+     2,
+     1
+    ],
+    "w": 10
+   }
+  ],
+  "test_gerado.py::test_r1_string_nao_numerica_levanta_type_error": [
+   {
+    "q": [
+     "a",
+     "b"
+    ],
+    "w": 10
+   }
+  ],
+  "test_gerado.py::test_r1_none_como_q_levanta_type_error": [
+   {
+    "q": null,
+    "w": 10
+   }
+  ],
+  "test_gerado.py::test_r1_peso_none_levanta_type_error_na_comparacao": [
+   {
+    "q": [
+     1,
+     1
+    ],
+    "w": null
+   }
+  ],
+  "test_gerado.py::test_r1_inteiro_como_q_levanta_type_error": [
+   {
+    "q": 5,
+    "w": 10
+   }
+  ],
+  "test_gerado.py::test_r1_palindromo_impar_de_tres_elementos_com_miolo_diferente_dos_extremos_retorna_true": [
+   {
+    "q": [
+     1,
+     0,
+     1
+    ],
+    "w": 100
+   }
+  ],
+  "test_gerado.py::test_r1_palindromo_impar_de_cinco_elementos_retorna_true": [
+   {
+    "q": [
+     7,
+     8,
+     9,
+     8,
+     7
+    ],
+    "w": 100
+   }
+  ],
+  "test_gerado.py::test_r1_palindromo_impar_de_sete_elementos_retorna_true": [
+   {
+    "q": [
+     1,
+     2,
+     3,
+     4,
+     3,
+     2,
+     1
+    ],
+    "w": 100
+   }
+  ],
+  "test_gerado.py::test_r1_palindromo_par_de_quatro_elementos_retorna_true": [
+   {
+    "q": [
+     5,
+     6,
+     6,
+     5
+    ],
+    "w": 100
+   }
+  ],
+  "test_gerado.py::test_r1_quebra_logo_apos_o_centro_de_palindromo_impar_retorna_false": [
+   {
+    "q": [
+     1,
+     2,
+     9,
+     3,
+     1
+    ],
+    "w": 100
+   }
+  ],
+  "test_gerado.py::test_r1_quebra_no_par_mais_externo_de_lista_impar_retorna_false": [
+   {
+    "q": [
+     1,
+     5,
+     9,
+     5,
+     2
+    ],
+    "w": 100
+   }
+  ],
+  "test_gerado.py::test_r1_lista_de_um_elemento_com_peso_exato_retorna_true": [
+   {
+    "q": [
+     42
+    ],
+    "w": 42
+   }
+  ],
+  "test_gerado.py::test_r1_lista_de_um_elemento_acima_do_peso_retorna_false": [
+   {
+    "q": [
+     42
+    ],
+    "w": 41
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 13,
+  "equivalentes": 3,
+  "mortos": 10,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

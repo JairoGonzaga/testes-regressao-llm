@@ -1,0 +1,246 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 19,
+ "n_validos": 19,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_docstring_true": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_false": "passed",
+  "test_gerado.py::test_r1_lista_vazia_retorna_true": "passed",
+  "test_gerado.py::test_r1_ja_ordenado_retorna_true": "passed",
+  "test_gerado.py::test_r1_ja_ordenado_um_elemento_retorna_true": "passed",
+  "test_gerado.py::test_r1_ja_ordenado_dois_elementos_retorna_true": "passed",
+  "test_gerado.py::test_r1_rotacao_uma_posicao_retorna_true": "passed",
+  "test_gerado.py::test_r1_rotacao_meio_do_array_retorna_true": "passed",
+  "test_gerado.py::test_r1_rotacao_maxima_retorna_true": "passed",
+  "test_gerado.py::test_r1_nao_ordenavel_por_rotacao_retorna_false": "passed",
+  "test_gerado.py::test_r1_nao_ordenavel_dois_elementos_retorna_false": "passed",
+  "test_gerado.py::test_r1_nao_ordenavel_com_mínimo_no_fim_retorna_false": "passed",
+  "test_gerado.py::test_r1_nao_ordenavel_todos_invertidos_retorna_false": "passed",
+  "test_gerado.py::test_r1_nao_ordenavel_dois_blocos_trocados_retorna_false": "passed",
+  "test_gerado.py::test_r1_divergencia_no_primeiro_indice_retorna_false": "passed",
+  "test_gerado.py::test_r1_divergencia_no_ultimo_indice_retorna_false": "passed",
+  "test_gerado.py::test_r1_divergencia_no_meio_retorna_false": "passed",
+  "test_gerado.py::test_r1_inteiros_grandes_rotacionados_retorna_true": "passed",
+  "test_gerado.py::test_r1_retorno_e_booleano": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_docstring_true": [
+   {
+    "arr": [
+     3,
+     4,
+     5,
+     1,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_false": [
+   {
+    "arr": [
+     3,
+     5,
+     4,
+     1,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_lista_vazia_retorna_true": [
+   {
+    "arr": []
+   }
+  ],
+  "test_gerado.py::test_r1_ja_ordenado_retorna_true": [
+   {
+    "arr": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_ja_ordenado_um_elemento_retorna_true": [
+   {
+    "arr": [
+     7
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_ja_ordenado_dois_elementos_retorna_true": [
+   {
+    "arr": [
+     1,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_rotacao_uma_posicao_retorna_true": [
+   {
+    "arr": [
+     2,
+     3,
+     4,
+     5,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_rotacao_meio_do_array_retorna_true": [
+   {
+    "arr": [
+     4,
+     5,
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_rotacao_maxima_retorna_true": [
+   {
+    "arr": [
+     5,
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_nao_ordenavel_por_rotacao_retorna_false": [
+   {
+    "arr": [
+     1,
+     3,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_nao_ordenavel_dois_elementos_retorna_false": [
+   {
+    "arr": [
+     2,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_nao_ordenavel_com_mínimo_no_fim_retorna_false": [
+   {
+    "arr": [
+     1,
+     2,
+     3,
+     5,
+     4
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_nao_ordenavel_todos_invertidos_retorna_false": [
+   {
+    "arr": [
+     5,
+     4,
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_nao_ordenavel_dois_blocos_trocados_retorna_false": [
+   {
+    "arr": [
+     4,
+     5,
+     2,
+     3,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_divergencia_no_primeiro_indice_retorna_false": [
+   {
+    "arr": [
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_divergencia_no_ultimo_indice_retorna_false": [
+   {
+    "arr": [
+     1,
+     2,
+     4,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_divergencia_no_meio_retorna_false": [
+   {
+    "arr": [
+     2,
+     1,
+     4,
+     3,
+     5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_inteiros_grandes_rotacionados_retorna_true": [
+   {
+    "arr": [
+     1000000,
+     2000000,
+     3,
+     4,
+     5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_retorno_e_booleano": [
+   {
+    "arr": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "arr": [
+     2,
+     1
+    ]
+   },
+   {
+    "arr": []
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 8,
+  "equivalentes": 0,
+  "mortos": 8,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

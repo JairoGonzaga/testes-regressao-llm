@@ -1,0 +1,23 @@
+{
+ "run_id": "hef066_digitSum__RA__r1",
+ "funcao": "hef066_digitSum",
+ "condicao": "RA",
+ "repeticao": 1,
+ "piloto": false,
+ "provedor": "anthropic",
+ "modelo": "claude-haiku-5-5",
+ "temperatura": null,
+ "max_chamadas": 3,
+ "versao_prompts": "63328cdf9f",
+ "versao_regressao": "96ca3dde2e",
+ "data": "2026-11-28T23:08:10",
+ "status": "ok",
+ "rodadas": 0,
+ "removidos_total": 0,
+ "aviso": "filtro: SyntaxError: expected '(' (t.py, line 56)",
+ "chamadas": 1,
+ "tokens_entrada": 1049,
+ "tokens_saida": 1704,
+ "tempo_modelo_s": 6.78,
+ "tempo_total_s": 6.79
+}

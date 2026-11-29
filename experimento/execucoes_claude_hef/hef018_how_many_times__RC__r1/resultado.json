@@ -1,0 +1,144 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 16,
+ "n_validos": 16,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_docstring_string_vazia_retorna_zero": "passed",
+  "test_gerado.py::test_r1_docstring_aaa_com_a_retorna_tres": "passed",
+  "test_gerado.py::test_r1_docstring_aaaa_com_aa_retorna_tres": "passed",
+  "test_gerado.py::test_r1_string_e_substring_iguais_retorna_um": "passed",
+  "test_gerado.py::test_r1_substring_mais_longa_que_string_retorna_zero": "passed",
+  "test_gerado.py::test_r1_substring_um_caractere_mais_longa_que_string_retorna_zero": "passed",
+  "test_gerado.py::test_r1_substring_vazia_em_string_nao_vazia_retorna_len_mais_um": "passed",
+  "test_gerado.py::test_r1_string_e_substring_vazias_retorna_um": "passed",
+  "test_gerado.py::test_r1_substring_ausente_retorna_zero": "passed",
+  "test_gerado.py::test_r1_ocorrencia_unica_no_inicio": "passed",
+  "test_gerado.py::test_r1_ocorrencia_unica_no_fim": "passed",
+  "test_gerado.py::test_r1_ocorrencias_nao_sobrepostas_contadas_corretamente": "passed",
+  "test_gerado.py::test_r1_ocorrencias_sobrepostas_de_padrao_com_prefixo_repetido": "passed",
+  "test_gerado.py::test_r1_substring_com_um_caractere_diferente_do_restante": "passed",
+  "test_gerado.py::test_r1_sensivel_a_maiusculas_e_minusculas": "passed",
+  "test_gerado.py::test_r1_substring_maior_com_ocorrencias_sobrepostas_de_tres_caracteres": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_docstring_string_vazia_retorna_zero": [
+   {
+    "string": "",
+    "substring": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_docstring_aaa_com_a_retorna_tres": [
+   {
+    "string": "aaa",
+    "substring": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_docstring_aaaa_com_aa_retorna_tres": [
+   {
+    "string": "aaaa",
+    "substring": "aa"
+   }
+  ],
+  "test_gerado.py::test_r1_string_e_substring_iguais_retorna_um": [
+   {
+    "string": "abc",
+    "substring": "abc"
+   }
+  ],
+  "test_gerado.py::test_r1_substring_mais_longa_que_string_retorna_zero": [
+   {
+    "string": "ab",
+    "substring": "abc"
+   }
+  ],
+  "test_gerado.py::test_r1_substring_um_caractere_mais_longa_que_string_retorna_zero": [
+   {
+    "string": "abc",
+    "substring": "abcd"
+   }
+  ],
+  "test_gerado.py::test_r1_substring_vazia_em_string_nao_vazia_retorna_len_mais_um": [
+   {
+    "string": "abc",
+    "substring": ""
+   }
+  ],
+  "test_gerado.py::test_r1_string_e_substring_vazias_retorna_um": [
+   {
+    "string": "",
+    "substring": ""
+   }
+  ],
+  "test_gerado.py::test_r1_substring_ausente_retorna_zero": [
+   {
+    "string": "abcdef",
+    "substring": "xyz"
+   }
+  ],
+  "test_gerado.py::test_r1_ocorrencia_unica_no_inicio": [
+   {
+    "string": "abcdef",
+    "substring": "abc"
+   }
+  ],
+  "test_gerado.py::test_r1_ocorrencia_unica_no_fim": [
+   {
+    "string": "defabc",
+    "substring": "abc"
+   }
+  ],
+  "test_gerado.py::test_r1_ocorrencias_nao_sobrepostas_contadas_corretamente": [
+   {
+    "string": "abcabcabc",
+    "substring": "abc"
+   }
+  ],
+  "test_gerado.py::test_r1_ocorrencias_sobrepostas_de_padrao_com_prefixo_repetido": [
+   {
+    "string": "ababab",
+    "substring": "abab"
+   }
+  ],
+  "test_gerado.py::test_r1_substring_com_um_caractere_diferente_do_restante": [
+   {
+    "string": "aaab",
+    "substring": "b"
+   }
+  ],
+  "test_gerado.py::test_r1_sensivel_a_maiusculas_e_minusculas": [
+   {
+    "string": "aAaA",
+    "substring": "a"
+   }
+  ],
+  "test_gerado.py::test_r1_substring_maior_com_ocorrencias_sobrepostas_de_tres_caracteres": [
+   {
+    "string": "aaaaa",
+    "substring": "aaa"
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 8,
+  "equivalentes": 2,
+  "mortos": 6,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

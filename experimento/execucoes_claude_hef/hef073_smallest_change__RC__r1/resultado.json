@@ -1,0 +1,359 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 27,
+ "n_validos": 27,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_docstring_oito_elementos": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_sete_elementos": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_ja_palindromo": "passed",
+  "test_gerado.py::test_r1_array_vazio_retorna_zero": "passed",
+  "test_gerado.py::test_r1_um_elemento_retorna_zero": "passed",
+  "test_gerado.py::test_r1_dois_elementos_iguais_retorna_zero": "passed",
+  "test_gerado.py::test_r1_dois_elementos_diferentes_retorna_um": "passed",
+  "test_gerado.py::test_r1_tres_elementos_palindromo_retorna_zero": "passed",
+  "test_gerado.py::test_r1_tres_elementos_extremos_diferentes_retorna_um": "passed",
+  "test_gerado.py::test_r1_tres_elementos_central_diferente_nao_conta": "passed",
+  "test_gerado.py::test_r1_todos_iguais_retorna_zero": "passed",
+  "test_gerado.py::test_r1_todos_pares_diferentes_retorna_metade": "passed",
+  "test_gerado.py::test_r1_um_par_divergente_em_array_par": "passed",
+  "test_gerado.py::test_r1_apenas_primeiro_par_divergente": "passed",
+  "test_gerado.py::test_r1_apenas_ultimo_par_divergente": "passed",
+  "test_gerado.py::test_r1_contagem_de_divergencias_parametrizada[arr0-2]": "passed",
+  "test_gerado.py::test_r1_contagem_de_divergencias_parametrizada[arr1-4]": "passed",
+  "test_gerado.py::test_r1_contagem_de_divergencias_parametrizada[arr2-5]": "passed",
+  "test_gerado.py::test_r1_contagem_de_divergencias_parametrizada[arr3-1]": "passed",
+  "test_gerado.py::test_r1_valores_negativos": "passed",
+  "test_gerado.py::test_r1_zero_e_inteiros_grandes": "passed",
+  "test_gerado.py::test_r1_palindromo_de_mesmo_valor_com_centro_diferente": "passed",
+  "test_gerado.py::test_r1_nao_modifica_a_entrada": "passed",
+  "test_gerado.py::test_r1_none_levanta_type_error": "passed",
+  "test_gerado.py::test_r1_inteiro_levanta_type_error": "passed",
+  "test_gerado.py::test_r1_string_compara_caracteres": "passed",
+  "test_gerado.py::test_r1_lista_com_tipos_mistos_comparada_por_igualdade": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_docstring_oito_elementos": [
+   {
+    "arr": [
+     1,
+     2,
+     3,
+     5,
+     4,
+     7,
+     9,
+     6
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_sete_elementos": [
+   {
+    "arr": [
+     1,
+     2,
+     3,
+     4,
+     3,
+     2,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_ja_palindromo": [
+   {
+    "arr": [
+     1,
+     2,
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_array_vazio_retorna_zero": [
+   {
+    "arr": []
+   }
+  ],
+  "test_gerado.py::test_r1_um_elemento_retorna_zero": [
+   {
+    "arr": [
+     7
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_dois_elementos_iguais_retorna_zero": [
+   {
+    "arr": [
+     4,
+     4
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_dois_elementos_diferentes_retorna_um": [
+   {
+    "arr": [
+     4,
+     5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_tres_elementos_palindromo_retorna_zero": [
+   {
+    "arr": [
+     1,
+     9,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_tres_elementos_extremos_diferentes_retorna_um": [
+   {
+    "arr": [
+     1,
+     9,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_tres_elementos_central_diferente_nao_conta": [
+   {
+    "arr": [
+     3,
+     1,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_todos_iguais_retorna_zero": [
+   {
+    "arr": [
+     5,
+     5,
+     5,
+     5,
+     5,
+     5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_todos_pares_diferentes_retorna_metade": [
+   {
+    "arr": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_um_par_divergente_em_array_par": [
+   {
+    "arr": [
+     1,
+     2,
+     3,
+     3,
+     1,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_apenas_primeiro_par_divergente": [
+   {
+    "arr": [
+     1,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_apenas_ultimo_par_divergente": [
+   {
+    "arr": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_contagem_de_divergencias_parametrizada[arr0-2]": [
+   {
+    "arr": [
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_contagem_de_divergencias_parametrizada[arr1-4]": [
+   {
+    "arr": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_contagem_de_divergencias_parametrizada[arr2-5]": [
+   {
+    "arr": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_contagem_de_divergencias_parametrizada[arr3-1]": [
+   {
+    "arr": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_valores_negativos": [
+   {
+    "arr": [
+     -1,
+     0,
+     -2
+    ]
+   },
+   {
+    "arr": [
+     -3,
+     5,
+     -3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_zero_e_inteiros_grandes": [
+   {
+    "arr": [
+     0,
+     1000000000000,
+     0
+    ]
+   },
+   {
+    "arr": [
+     0,
+     1000000000000,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_palindromo_de_mesmo_valor_com_centro_diferente": [
+   {
+    "arr": [
+     8,
+     8,
+     1,
+     8,
+     8
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_nao_modifica_a_entrada": [
+   {
+    "arr": [
+     1,
+     2,
+     3,
+     5,
+     4,
+     7,
+     9,
+     6
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_none_levanta_type_error": [
+   {
+    "arr": null
+   }
+  ],
+  "test_gerado.py::test_r1_inteiro_levanta_type_error": [
+   {
+    "arr": 5
+   }
+  ],
+  "test_gerado.py::test_r1_string_compara_caracteres": [
+   {
+    "arr": "abcba"
+   },
+   {
+    "arr": "abca"
+   }
+  ],
+  "test_gerado.py::test_r1_lista_com_tipos_mistos_comparada_por_igualdade": [
+   {
+    "arr": [
+     1,
+     "a",
+     1.0
+    ]
+   },
+   {
+    "arr": [
+     1,
+     "a",
+     2
+    ]
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 9,
+  "equivalentes": 0,
+  "mortos": 9,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

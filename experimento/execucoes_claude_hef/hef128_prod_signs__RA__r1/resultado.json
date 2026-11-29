@@ -1,0 +1,389 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 39,
+ "n_validos": 39,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_docstring_misto_com_negativo": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_zero_presente": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_lista_vazia_retorna_none": "passed",
+  "test_gerado.py::test_r1_lista_vazia_retorna_none_identidade": "passed",
+  "test_gerado.py::test_r1_if_not_arr_verdadeiro_lista_vazia_tupla_nao_tratada_como_none": "passed",
+  "test_gerado.py::test_r1_if_not_arr_falso_lista_nao_vazia_nao_retorna_none": "passed",
+  "test_gerado.py::test_r1_zero_unico_retorna_zero": "passed",
+  "test_gerado.py::test_r1_zero_com_negativos_retorna_zero": "passed",
+  "test_gerado.py::test_r1_zero_com_positivos_retorna_zero": "passed",
+  "test_gerado.py::test_r1_multiplos_zeros_retorna_zero": "passed",
+  "test_gerado.py::test_r1_zero_no_inicio_retorna_zero": "passed",
+  "test_gerado.py::test_r1_zero_no_fim_retorna_zero": "passed",
+  "test_gerado.py::test_r1_sem_zero_so_positivos_sinal_positivo": "passed",
+  "test_gerado.py::test_r1_sem_zero_um_negativo_sinal_negativo": "passed",
+  "test_gerado.py::test_r1_sem_zero_dois_negativos_sinal_positivo": "passed",
+  "test_gerado.py::test_r1_sem_zero_tres_negativos_sinal_negativo": "passed",
+  "test_gerado.py::test_r1_sem_zero_quatro_negativos_sinal_positivo": "passed",
+  "test_gerado.py::test_r1_limite_zero_negativos_paridade_par": "passed",
+  "test_gerado.py::test_r1_limite_um_negativo_paridade_impar": "passed",
+  "test_gerado.py::test_r1_limite_dois_negativos_paridade_par": "passed",
+  "test_gerado.py::test_r1_soma_magnitudes_com_negativos_misturados": "passed",
+  "test_gerado.py::test_r1_magnitude_de_negativo_eh_positiva_na_soma": "passed",
+  "test_gerado.py::test_r1_magnitude_com_todos_negativos_par": "passed",
+  "test_gerado.py::test_r1_magnitude_com_todos_negativos_impar": "passed",
+  "test_gerado.py::test_r1_elemento_unico_positivo": "passed",
+  "test_gerado.py::test_r1_elemento_unico_negativo": "passed",
+  "test_gerado.py::test_r1_elemento_unico_zero": "passed",
+  "test_gerado.py::test_r1_valor_um_positivo_limite": "passed",
+  "test_gerado.py::test_r1_valor_menos_um_limite": "passed",
+  "test_gerado.py::test_r1_valor_grande_positivo": "passed",
+  "test_gerado.py::test_r1_valor_grande_negativo": "passed",
+  "test_gerado.py::test_r1_floats_sem_zero_sinal_e_magnitude": "passed",
+  "test_gerado.py::test_r1_float_zero_ativa_ramo_zero": "passed",
+  "test_gerado.py::test_r1_entrada_none_levanta_type_error": "passed",
+  "test_gerado.py::test_r1_entrada_string_nao_vazia_levanta_erro": "passed",
+  "test_gerado.py::test_r1_elemento_nao_numerico_levanta_type_error": "passed",
+  "test_gerado.py::test_r1_entrada_inteiro_nao_iteravel_levanta_type_error": "passed",
+  "test_gerado.py::test_r1_ordem_invariante_com_negativos": "passed",
+  "test_gerado.py::test_r1_ordem_invariante_com_zero": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_docstring_misto_com_negativo": [
+   {
+    "arr": [
+     1,
+     2,
+     2,
+     -4
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_zero_presente": [
+   {
+    "arr": [
+     0,
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_lista_vazia_retorna_none": [
+   {
+    "arr": []
+   }
+  ],
+  "test_gerado.py::test_r1_lista_vazia_retorna_none_identidade": [
+   {
+    "arr": []
+   }
+  ],
+  "test_gerado.py::test_r1_if_not_arr_verdadeiro_lista_vazia_tupla_nao_tratada_como_none": [
+   {
+    "arr": []
+   }
+  ],
+  "test_gerado.py::test_r1_if_not_arr_falso_lista_nao_vazia_nao_retorna_none": [
+   {
+    "arr": [
+     5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_zero_unico_retorna_zero": [
+   {
+    "arr": [
+     0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_zero_com_negativos_retorna_zero": [
+   {
+    "arr": [
+     0,
+     -1,
+     -2,
+     -3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_zero_com_positivos_retorna_zero": [
+   {
+    "arr": [
+     3,
+     0,
+     7
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_multiplos_zeros_retorna_zero": [
+   {
+    "arr": [
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_zero_no_inicio_retorna_zero": [
+   {
+    "arr": [
+     0,
+     5,
+     -5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_zero_no_fim_retorna_zero": [
+   {
+    "arr": [
+     5,
+     -5,
+     0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_sem_zero_so_positivos_sinal_positivo": [
+   {
+    "arr": [
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_sem_zero_um_negativo_sinal_negativo": [
+   {
+    "arr": [
+     -1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_sem_zero_dois_negativos_sinal_positivo": [
+   {
+    "arr": [
+     -1,
+     -2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_sem_zero_tres_negativos_sinal_negativo": [
+   {
+    "arr": [
+     -1,
+     -2,
+     -3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_sem_zero_quatro_negativos_sinal_positivo": [
+   {
+    "arr": [
+     -1,
+     -2,
+     -3,
+     -4
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_limite_zero_negativos_paridade_par": [
+   {
+    "arr": [
+     4
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_limite_um_negativo_paridade_impar": [
+   {
+    "arr": [
+     -4
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_limite_dois_negativos_paridade_par": [
+   {
+    "arr": [
+     -4,
+     -4
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_soma_magnitudes_com_negativos_misturados": [
+   {
+    "arr": [
+     1,
+     2,
+     2,
+     -4
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_magnitude_de_negativo_eh_positiva_na_soma": [
+   {
+    "arr": [
+     -10
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_magnitude_com_todos_negativos_par": [
+   {
+    "arr": [
+     -2,
+     -3
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_magnitude_com_todos_negativos_impar": [
+   {
+    "arr": [
+     -2,
+     -3,
+     -5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_elemento_unico_positivo": [
+   {
+    "arr": [
+     7
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_elemento_unico_negativo": [
+   {
+    "arr": [
+     -7
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_elemento_unico_zero": [
+   {
+    "arr": [
+     0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_valor_um_positivo_limite": [
+   {
+    "arr": [
+     1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_valor_menos_um_limite": [
+   {
+    "arr": [
+     -1
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_valor_grande_positivo": [
+   {
+    "arr": [
+     1000000
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_valor_grande_negativo": [
+   {
+    "arr": [
+     -1000000
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_floats_sem_zero_sinal_e_magnitude": [
+   {
+    "arr": [
+     1.5,
+     -2.5
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_float_zero_ativa_ramo_zero": [
+   {
+    "arr": [
+     0.0,
+     3.0
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_none_levanta_type_error": [
+   {
+    "arr": null
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_string_nao_vazia_levanta_erro": [
+   {
+    "arr": [
+     "a",
+     "b"
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_elemento_nao_numerico_levanta_type_error": [
+   {
+    "arr": [
+     1,
+     "x",
+     2
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_inteiro_nao_iteravel_levanta_type_error": [
+   {
+    "arr": 5
+   }
+  ],
+  "test_gerado.py::test_r1_ordem_invariante_com_negativos": [
+   {
+    "arr": [
+     -4,
+     2,
+     2,
+     1
+    ]
+   },
+   {
+    "arr": [
+     1,
+     2,
+     2,
+     -4
+    ]
+   }
+  ],
+  "test_gerado.py::test_r1_ordem_invariante_com_zero": [
+   {
+    "arr": [
+     5,
+     0,
+     -3
+    ]
+   },
+   {
+    "arr": [
+     -3,
+     5,
+     0
+    ]
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 9,
+  "equivalentes": 2,
+  "mortos": 7,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

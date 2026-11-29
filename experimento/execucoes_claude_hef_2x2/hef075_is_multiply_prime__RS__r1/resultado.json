@@ -1,0 +1,164 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 22,
+ "n_validos": 22,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_is_prime_rejeita_composto_via_divisor_menor": "passed",
+  "test_gerado.py::test_r1_is_prime_aceita_primo_pequeno_como_fator": "passed",
+  "test_gerado.py::test_r1_caso_exemplo_docstring_30_true": "passed",
+  "test_gerado.py::test_r1_retorna_false_quando_nao_ha_triplo_primo": "passed",
+  "test_gerado.py::test_r1_retorna_false_para_produto_de_dois_primos": "passed",
+  "test_gerado.py::test_r1_retorna_false_para_primo_simples": "passed",
+  "test_gerado.py::test_r1_retorna_false_para_zero": "passed",
+  "test_gerado.py::test_r1_retorna_false_para_negativo": "passed",
+  "test_gerado.py::test_r1_limite_inferior_produto_minimo_2_2_2_true": "passed",
+  "test_gerado.py::test_r1_limite_abaixo_do_minimo_7_false": "passed",
+  "test_gerado.py::test_r1_limite_superior_99_false_ou_true_conforme_codigo": "passed",
+  "test_gerado.py::test_r1_valor_maior_que_100_nao_representavel_false": "passed",
+  "test_gerado.py::test_r1_produto_maximo_representavel_true": "passed",
+  "test_gerado.py::test_r1_fator_composto_ignorado_12_false": "passed",
+  "test_gerado.py::test_r1_composto_nao_gera_resultado_falso_positivo_4_false": "passed",
+  "test_gerado.py::test_r1_composto_em_segundo_fator_nao_contamina_resultado": "passed",
+  "test_gerado.py::test_r1_composto_em_terceiro_fator_nao_contamina_resultado": "passed",
+  "test_gerado.py::test_r1_retorno_true_imediato_ao_encontrar_triplo": "passed",
+  "test_gerado.py::test_r1_triplo_repetido_primo_true": "passed",
+  "test_gerado.py::test_r1_triplo_com_mesmo_primo_2_2_3_true": "passed",
+  "test_gerado.py::test_r1_float_inteiro_equivalente_30_0_true": "passed",
+  "test_gerado.py::test_r1_float_nao_inteiro_false": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_is_prime_rejeita_composto_via_divisor_menor": [
+   {
+    "a": 60
+   }
+  ],
+  "test_gerado.py::test_r1_is_prime_aceita_primo_pequeno_como_fator": [
+   {
+    "a": 8
+   }
+  ],
+  "test_gerado.py::test_r1_caso_exemplo_docstring_30_true": [
+   {
+    "a": 30
+   }
+  ],
+  "test_gerado.py::test_r1_retorna_false_quando_nao_ha_triplo_primo": [
+   {
+    "a": 1
+   }
+  ],
+  "test_gerado.py::test_r1_retorna_false_para_produto_de_dois_primos": [
+   {
+    "a": 6
+   }
+  ],
+  "test_gerado.py::test_r1_retorna_false_para_primo_simples": [
+   {
+    "a": 7
+   }
+  ],
+  "test_gerado.py::test_r1_retorna_false_para_zero": [
+   {
+    "a": 0
+   }
+  ],
+  "test_gerado.py::test_r1_retorna_false_para_negativo": [
+   {
+    "a": -30
+   }
+  ],
+  "test_gerado.py::test_r1_limite_inferior_produto_minimo_2_2_2_true": [
+   {
+    "a": 8
+   }
+  ],
+  "test_gerado.py::test_r1_limite_abaixo_do_minimo_7_false": [
+   {
+    "a": 7
+   }
+  ],
+  "test_gerado.py::test_r1_limite_superior_99_false_ou_true_conforme_codigo": [
+   {
+    "a": 99
+   }
+  ],
+  "test_gerado.py::test_r1_valor_maior_que_100_nao_representavel_false": [
+   {
+    "a": 101
+   }
+  ],
+  "test_gerado.py::test_r1_produto_maximo_representavel_true": [
+   {
+    "a": 716539
+   }
+  ],
+  "test_gerado.py::test_r1_fator_composto_ignorado_12_false": [
+   {
+    "a": 12
+   }
+  ],
+  "test_gerado.py::test_r1_composto_nao_gera_resultado_falso_positivo_4_false": [
+   {
+    "a": 4
+   }
+  ],
+  "test_gerado.py::test_r1_composto_em_segundo_fator_nao_contamina_resultado": [
+   {
+    "a": 24
+   }
+  ],
+  "test_gerado.py::test_r1_composto_em_terceiro_fator_nao_contamina_resultado": [
+   {
+    "a": 54
+   }
+  ],
+  "test_gerado.py::test_r1_retorno_true_imediato_ao_encontrar_triplo": [
+   {
+    "a": 30
+   }
+  ],
+  "test_gerado.py::test_r1_triplo_repetido_primo_true": [
+   {
+    "a": 125
+   }
+  ],
+  "test_gerado.py::test_r1_triplo_com_mesmo_primo_2_2_3_true": [
+   {
+    "a": 12
+   }
+  ],
+  "test_gerado.py::test_r1_float_inteiro_equivalente_30_0_true": [
+   {
+    "a": 30.0
+   }
+  ],
+  "test_gerado.py::test_r1_float_nao_inteiro_false": [
+   {
+    "a": 30.5
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 20,
+  "equivalentes": 4,
+  "mortos": 16,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

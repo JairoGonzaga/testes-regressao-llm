@@ -1,0 +1,12 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_r1_negativos_todos_negativos_false",
+   "test_r1_entrada_bool_false"
+  ],
+  "erro": null,
+  "mutantes_retorno": 5,
+  "sobreviventes_retorno": []
+ }
+]

@@ -1,0 +1,16 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_r1_espaco_duplo_gera_token_vazio_ignorado",
+   "test_r1_espaco_no_inicio_ignorado",
+   "test_r1_espaco_no_fim_ignorado",
+   "test_r1_espaco_no_inicio_e_fim_com_repeticao"
+  ],
+  "erro": null,
+  "mutantes_retorno": 4,
+  "sobreviventes_retorno": [
+   "m008"
+  ]
+ }
+]

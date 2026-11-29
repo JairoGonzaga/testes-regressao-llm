@@ -1,0 +1,110 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 13,
+ "n_validos": 13,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_no_boredoms_in_plain_sentence": "passed",
+  "test_gerado.py::test_r1_one_boredom_after_other_sentences": "passed",
+  "test_gerado.py::test_r1_boredom_as_first_sentence": "passed",
+  "test_gerado.py::test_r1_multiple_boredoms_separated_by_period": "passed",
+  "test_gerado.py::test_r1_question_mark_delimits_sentence": "passed",
+  "test_gerado.py::test_r1_exclamation_mark_delimits_sentence": "passed",
+  "test_gerado.py::test_r1_all_delimiters_mixed": "passed",
+  "test_gerado.py::test_r1_word_starting_with_i_is_not_boredom": "passed",
+  "test_gerado.py::test_r1_lowercase_i_is_not_boredom": "passed",
+  "test_gerado.py::test_r1_word_i_not_at_sentence_start_is_not_counted": "passed",
+  "test_gerado.py::test_r1_empty_string_returns_zero": "passed",
+  "test_gerado.py::test_r1_boredom_after_delimiter_without_space_context": "passed",
+  "test_gerado.py::test_r1_only_delimiters_returns_zero": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_no_boredoms_in_plain_sentence": [
+   {
+    "S": "Hello world"
+   }
+  ],
+  "test_gerado.py::test_r1_one_boredom_after_other_sentences": [
+   {
+    "S": "The sky is blue. The sun is shining. I love this weather"
+   }
+  ],
+  "test_gerado.py::test_r1_boredom_as_first_sentence": [
+   {
+    "S": "I am bored. The sky is blue."
+   }
+  ],
+  "test_gerado.py::test_r1_multiple_boredoms_separated_by_period": [
+   {
+    "S": "I am tired. I want to sleep. The night is long."
+   }
+  ],
+  "test_gerado.py::test_r1_question_mark_delimits_sentence": [
+   {
+    "S": "Are you there? I am bored"
+   }
+  ],
+  "test_gerado.py::test_r1_exclamation_mark_delimits_sentence": [
+   {
+    "S": "Wow! I cannot believe it. Yes"
+   }
+  ],
+  "test_gerado.py::test_r1_all_delimiters_mixed": [
+   {
+    "S": "I start here! I ask why? I end. The end"
+   }
+  ],
+  "test_gerado.py::test_r1_word_starting_with_i_is_not_boredom": [
+   {
+    "S": "Iron is strong. Island is far. It is fine."
+   }
+  ],
+  "test_gerado.py::test_r1_lowercase_i_is_not_boredom": [
+   {
+    "S": "i am bored. the sky is blue."
+   }
+  ],
+  "test_gerado.py::test_r1_word_i_not_at_sentence_start_is_not_counted": [
+   {
+    "S": "The sky is blue and I am happy. The sun shines."
+   }
+  ],
+  "test_gerado.py::test_r1_empty_string_returns_zero": [
+   {
+    "S": ""
+   }
+  ],
+  "test_gerado.py::test_r1_boredom_after_delimiter_without_space_context": [
+   {
+    "S": "Sky is blue.I am here"
+   }
+  ],
+  "test_gerado.py::test_r1_only_delimiters_returns_zero": [
+   {
+    "S": "...!!!???"
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": null,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 5,
+  "equivalentes": 0,
+  "mortos": 5,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

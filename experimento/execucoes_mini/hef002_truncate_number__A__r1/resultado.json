@@ -1,0 +1,98 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 9,
+ "n_validos": 9,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_da_docstring_3_5_retorna_0_5": "passed",
+  "test_gerado.py::test_r1_parte_decimal_de_numero_com_varias_casas": "passed",
+  "test_gerado.py::test_r1_parte_decimal_pequena": "passed",
+  "test_gerado.py::test_r1_resultado_sempre_menor_que_1": "passed",
+  "test_gerado.py::test_r1_numero_inteiro_positivo_tem_parte_decimal_zero": "passed",
+  "test_gerado.py::test_r1_zero_fronteira_inferior": "passed",
+  "test_gerado.py::test_r1_numero_entre_0_e_1": "passed",
+  "test_gerado.py::test_r1_resultado_mais_parte_inteira_reconstroi_o_numero": "passed",
+  "test_gerado.py::test_r1_numero_grande_com_decimal": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_da_docstring_3_5_retorna_0_5": [
+   {
+    "number": 3.5
+   }
+  ],
+  "test_gerado.py::test_r1_parte_decimal_de_numero_com_varias_casas": [
+   {
+    "number": 1.75
+   }
+  ],
+  "test_gerado.py::test_r1_parte_decimal_pequena": [
+   {
+    "number": 12.125
+   }
+  ],
+  "test_gerado.py::test_r1_resultado_sempre_menor_que_1": [
+   {
+    "number": 0.1
+   },
+   {
+    "number": 2.9
+   },
+   {
+    "number": 7.999
+   },
+   {
+    "number": 100.42
+   },
+   {
+    "number": 1234.5678
+   }
+  ],
+  "test_gerado.py::test_r1_numero_inteiro_positivo_tem_parte_decimal_zero": [
+   {
+    "number": 5.0
+   }
+  ],
+  "test_gerado.py::test_r1_zero_fronteira_inferior": [
+   {
+    "number": 0.0
+   }
+  ],
+  "test_gerado.py::test_r1_numero_entre_0_e_1": [
+   {
+    "number": 0.42
+   }
+  ],
+  "test_gerado.py::test_r1_resultado_mais_parte_inteira_reconstroi_o_numero": [
+   {
+    "number": 9.875
+   }
+  ],
+  "test_gerado.py::test_r1_numero_grande_com_decimal": [
+   {
+    "number": 1000000.25
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": null,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 1,
+  "equivalentes": 0,
+  "mortos": 1,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

@@ -1,0 +1,290 @@
+{
+ "utilizavel": true,
+ "motivo": null,
+ "n_testes": 32,
+ "n_validos": 32,
+ "falsos_alarmes": 0.0,
+ "testes_referencia": {
+  "test_gerado.py::test_r1_exemplo_docstring_true_5_2_7": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_false_3_2_2": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_true_3_neg2_1": "passed",
+  "test_gerado.py::test_r1_exemplo_docstring_false_floats": "passed",
+  "test_gerado.py::test_r1_caminho_z_soma_de_x_e_y_true": "passed",
+  "test_gerado.py::test_r1_caminho_z_soma_de_x_e_y_limite_valor_menos_um_false": "passed",
+  "test_gerado.py::test_r1_caminho_z_soma_de_x_e_y_limite_valor_mais_um_false": "passed",
+  "test_gerado.py::test_r1_caminho_y_soma_de_x_e_z_true": "passed",
+  "test_gerado.py::test_r1_caminho_y_soma_de_x_e_z_limite_menos_um_false": "passed",
+  "test_gerado.py::test_r1_caminho_y_soma_de_x_e_z_limite_mais_um_false": "passed",
+  "test_gerado.py::test_r1_caminho_x_soma_de_y_e_z_true": "passed",
+  "test_gerado.py::test_r1_caminho_x_soma_de_y_e_z_limite_menos_um_false": "passed",
+  "test_gerado.py::test_r1_caminho_x_soma_de_y_e_z_limite_mais_um_false": "passed",
+  "test_gerado.py::test_r1_caminho_nenhuma_igualdade_false": "passed",
+  "test_gerado.py::test_r1_caminho_todos_iguais_false": "passed",
+  "test_gerado.py::test_r1_caminho_zeros_true": "passed",
+  "test_gerado.py::test_r1_negativos_soma_resulta_no_terceiro_true": "passed",
+  "test_gerado.py::test_r1_negativos_x_negativo_soma_true": "passed",
+  "test_gerado.py::test_r1_entrada_float_inteiro_equivalente_false": "passed",
+  "test_gerado.py::test_r1_entrada_um_float_entre_inteiros_false": "passed",
+  "test_gerado.py::test_r1_entrada_float_no_terceiro_false": "passed",
+  "test_gerado.py::test_r1_entrada_float_nao_inteiro_false": "passed",
+  "test_gerado.py::test_r1_entrada_string_false": "passed",
+  "test_gerado.py::test_r1_entrada_string_em_um_argumento_false": "passed",
+  "test_gerado.py::test_r1_entrada_none_false": "passed",
+  "test_gerado.py::test_r1_entrada_lista_false": "passed",
+  "test_gerado.py::test_r1_entrada_bool_todos_false": "passed",
+  "test_gerado.py::test_r1_entrada_complex_false": "passed",
+  "test_gerado.py::test_r1_entrada_nan_false": "passed",
+  "test_gerado.py::test_r1_entrada_infinito_false": "passed",
+  "test_gerado.py::test_r1_inteiros_grandes_true": "passed",
+  "test_gerado.py::test_r1_inteiros_grandes_limite_false": "passed"
+ },
+ "mensagens_referencia": {},
+ "chamadas_por_teste": {
+  "test_gerado.py::test_r1_exemplo_docstring_true_5_2_7": [
+   {
+    "x": 5,
+    "y": 2,
+    "z": 7
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_false_3_2_2": [
+   {
+    "x": 3,
+    "y": 2,
+    "z": 2
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_true_3_neg2_1": [
+   {
+    "x": 3,
+    "y": -2,
+    "z": 1
+   }
+  ],
+  "test_gerado.py::test_r1_exemplo_docstring_false_floats": [
+   {
+    "x": 3.6,
+    "y": -2.2,
+    "z": 2
+   }
+  ],
+  "test_gerado.py::test_r1_caminho_z_soma_de_x_e_y_true": [
+   {
+    "x": 2,
+    "y": 3,
+    "z": 5
+   }
+  ],
+  "test_gerado.py::test_r1_caminho_z_soma_de_x_e_y_limite_valor_menos_um_false": [
+   {
+    "x": 2,
+    "y": 3,
+    "z": 4
+   }
+  ],
+  "test_gerado.py::test_r1_caminho_z_soma_de_x_e_y_limite_valor_mais_um_false": [
+   {
+    "x": 2,
+    "y": 3,
+    "z": 6
+   }
+  ],
+  "test_gerado.py::test_r1_caminho_y_soma_de_x_e_z_true": [
+   {
+    "x": 2,
+    "y": 5,
+    "z": 3
+   }
+  ],
+  "test_gerado.py::test_r1_caminho_y_soma_de_x_e_z_limite_menos_um_false": [
+   {
+    "x": 2,
+    "y": 4,
+    "z": 3
+   }
+  ],
+  "test_gerado.py::test_r1_caminho_y_soma_de_x_e_z_limite_mais_um_false": [
+   {
+    "x": 2,
+    "y": 6,
+    "z": 3
+   }
+  ],
+  "test_gerado.py::test_r1_caminho_x_soma_de_y_e_z_true": [
+   {
+    "x": 5,
+    "y": 2,
+    "z": 3
+   }
+  ],
+  "test_gerado.py::test_r1_caminho_x_soma_de_y_e_z_limite_menos_um_false": [
+   {
+    "x": 4,
+    "y": 2,
+    "z": 3
+   }
+  ],
+  "test_gerado.py::test_r1_caminho_x_soma_de_y_e_z_limite_mais_um_false": [
+   {
+    "x": 6,
+    "y": 2,
+    "z": 3
+   }
+  ],
+  "test_gerado.py::test_r1_caminho_nenhuma_igualdade_false": [
+   {
+    "x": 1,
+    "y": 2,
+    "z": 10
+   }
+  ],
+  "test_gerado.py::test_r1_caminho_todos_iguais_false": [
+   {
+    "x": 2,
+    "y": 2,
+    "z": 2
+   }
+  ],
+  "test_gerado.py::test_r1_caminho_zeros_true": [
+   {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   }
+  ],
+  "test_gerado.py::test_r1_negativos_soma_resulta_no_terceiro_true": [
+   {
+    "x": 3,
+    "y": -2,
+    "z": 1
+   }
+  ],
+  "test_gerado.py::test_r1_negativos_x_negativo_soma_true": [
+   {
+    "x": -5,
+    "y": 2,
+    "z": -7
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_float_inteiro_equivalente_false": [
+   {
+    "x": 2.0,
+    "y": 3.0,
+    "z": 5.0
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_um_float_entre_inteiros_false": [
+   {
+    "x": 2,
+    "y": 3.0,
+    "z": 5
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_float_no_terceiro_false": [
+   {
+    "x": 2,
+    "y": 3,
+    "z": 5.0
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_float_nao_inteiro_false": [
+   {
+    "x": 3.6,
+    "y": -2.2,
+    "z": 2
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_string_false": [
+   {
+    "x": "2",
+    "y": "3",
+    "z": "5"
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_string_em_um_argumento_false": [
+   {
+    "x": 2,
+    "y": "3",
+    "z": 5
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_none_false": [
+   {
+    "x": null,
+    "y": 2,
+    "z": 3
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_lista_false": [
+   {
+    "x": [
+     2
+    ],
+    "y": 3,
+    "z": 5
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_bool_todos_false": [
+   {
+    "x": true,
+    "y": true,
+    "z": true
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_complex_false": [
+   {
+    "x": "(1+0j)",
+    "y": 2,
+    "z": 3
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_nan_false": [
+   {
+    "x": NaN,
+    "y": 2,
+    "z": 3
+   }
+  ],
+  "test_gerado.py::test_r1_entrada_infinito_false": [
+   {
+    "x": Infinity,
+    "y": 2,
+    "z": 3
+   }
+  ],
+  "test_gerado.py::test_r1_inteiros_grandes_true": [
+   {
+    "x": 1000000000000000000000000000000,
+    "y": 1000000000000000000000000000000,
+    "z": 2000000000000000000000000000000
+   }
+  ],
+  "test_gerado.py::test_r1_inteiros_grandes_limite_false": [
+   {
+    "x": 1000000000000000000000000000000,
+    "y": 1000000000000000000000000000000,
+    "z": 2000000000000000000000000000001
+   }
+  ]
+ },
+ "fronteiras": {
+  "total": 0,
+  "cobertas": [],
+  "nao_cobertas": [],
+  "taxa": null
+ },
+ "cobertura_fronteiras": null,
+ "cobertura_ramos": 1.0,
+ "cobertura_linhas": 1.0,
+ "defeitos": {
+  "d1_humanevalfix": true
+ },
+ "deteccao_defeitos": 1.0,
+ "mutantes": {
+  "total": 11,
+  "equivalentes": 0,
+  "mortos": 11,
+  "sobreviventes": []
+ },
+ "mutation_score": 1.0
+}

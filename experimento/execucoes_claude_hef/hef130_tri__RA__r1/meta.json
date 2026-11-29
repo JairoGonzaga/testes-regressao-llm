@@ -1,0 +1,22 @@
+{
+ "run_id": "hef130_tri__RA__r1",
+ "funcao": "hef130_tri",
+ "condicao": "RA",
+ "repeticao": 1,
+ "piloto": false,
+ "provedor": "anthropic",
+ "modelo": "claude-haiku-5-5",
+ "temperatura": null,
+ "max_chamadas": 3,
+ "versao_prompts": "63328cdf9f",
+ "versao_regressao": "96ca3dde2e",
+ "data": "2026-11-28T23:26:45",
+ "status": "ok",
+ "rodadas": 0,
+ "removidos_total": 3,
+ "chamadas": 1,
+ "tokens_entrada": 1650,
+ "tokens_saida": 2295,
+ "tempo_modelo_s": 8.35,
+ "tempo_total_s": 51.15
+}

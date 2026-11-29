@@ -1,0 +1,32 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_r1_duplicatas_em_ordem_crescente",
+   "test_r1_valores_grandes_crescente"
+  ],
+  "erro": null,
+  "mutantes_retorno": 4,
+  "sobreviventes_retorno": [
+   "m005"
+  ]
+ },
+ {
+  "rodada": 1,
+  "removidos": [],
+  "erro": null,
+  "mutantes_retorno": 4,
+  "sobreviventes_retorno": [
+   "m005"
+  ]
+ },
+ {
+  "rodada": 2,
+  "removidos": [],
+  "erro": null,
+  "mutantes_retorno": 4,
+  "sobreviventes_retorno": [
+   "m005"
+  ]
+ }
+]

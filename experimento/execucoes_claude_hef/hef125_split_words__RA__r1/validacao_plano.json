@@ -1,0 +1,12 @@
+[
+ {
+  "rodada": 0,
+  "removidos": [
+   "test_r1_tab_sem_espaco_nao_ativa_caminho_espaco",
+   "test_invalido_lista_levanta_type_error"
+  ],
+  "erro": null,
+  "mutantes_retorno": 5,
+  "sobreviventes_retorno": []
+ }
+]
